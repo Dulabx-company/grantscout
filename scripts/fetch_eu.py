@@ -99,7 +99,7 @@ def _encode(payload: dict) -> bytes:
     return body
 
 
-def fetch(pages: int = 3, timeout: int = 60) -> dict:
+def fetch(pages: int = 15, timeout: int = 60) -> dict:
     results: list[dict] = []
     for page in range(1, pages + 1):
         url = f"{API}?apiKey=SEDIA&text=***&pageSize=100&pageNumber={page}"
