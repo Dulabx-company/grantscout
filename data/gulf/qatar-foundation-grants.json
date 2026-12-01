@@ -1,0 +1,11 @@
+{
+  "id": "qatar-foundation-grants",
+  "title": "Qatar Foundation Research Grants",
+  "funder": "Qatar Foundation",
+  "region": "Qatar",
+  "sectors": ["research", "education", "science", "technology", "health"],
+  "deadline": "rolling",
+  "url": "https://www.qf.org.qa/research",
+  "summary": "Qatar Foundation's research funding programmes including QNRF (Qatar National Research Fund) grants: NPRP (National Priorities Research Program), UREP (Undergraduate Research Experience Program), MUREP (Medical Undergraduate Research Experience Program), and other thematic calls. Supports research aligned with Qatar National Vision 2030.",
+  "source": "curated"
+}

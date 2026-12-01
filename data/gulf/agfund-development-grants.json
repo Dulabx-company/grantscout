@@ -1,0 +1,11 @@
+{
+  "id": "agfund-development-grants",
+  "title": "AGFUND Project Funding",
+  "funder": "Arab Gulf Programme for Development (AGFUND)",
+  "region": "GCC",
+  "sectors": ["sustainable development", "poverty alleviation", "health", "education", "women empowerment"],
+  "deadline": "rolling",
+  "url": "https://www.agfund.org/en/Funding",
+  "summary": "Funding for sustainable development projects from eligible organizations across Arab Gulf and developing countries. Evaluation based on alignment with AGFUND mission, organizational capacity, feasibility, financial soundness, and measurable development impact. Priority: projects creating lasting impact for target communities.",
+  "source": "curated"
+}
