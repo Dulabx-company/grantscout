@@ -1,0 +1,56 @@
+name: agent-merge
+
+# Agents push only agent/<name>/<topic> branches (their deploy keys cannot push main, which needs a PR).
+# This runs the same checks as deploy.yml, opens the PR and merges it only when every check passes,
+# then redeploys (pushes made with GITHUB_TOKEN do not start other workflows, a dispatch does).
+on:
+  push:
+    branches: ["agent/**"]
+
+concurrency:
+  group: agent-merge-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest
+      - run: python -m pytest -q tests/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node --test tests/filter.test.mjs
+      - run: npx --yes html-validate@8 public/index.html
+      - name: Data entries are valid
+        run: python scripts/validate.py
+
+  merge:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      BRANCH: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Open the pull request
+        run: |
+          gh pr view "$BRANCH" --json number >/dev/null 2>&1 || \
+            gh pr create --base main --head "$BRANCH" --title "$(git log -1 --format=%s)" \
+              --body "Opened automatically for agent branch \`$BRANCH\`. All checks passed on $(git rev-parse --short HEAD)."
+      - name: Merge it
+        run: gh pr merge "$BRANCH" --squash --delete-branch
+      - name: Redeploy
+        run: gh workflow run deploy.yml --ref main
