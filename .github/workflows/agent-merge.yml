@@ -45,12 +45,23 @@ jobs:
       BRANCH: ${{ github.ref_name }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Skip branches with nothing new
+        id: ahead
+        run: |
+          n=$(git rev-list --count origin/main..HEAD)
+          echo "count=$n" >> "$GITHUB_OUTPUT"
+          if [ "$n" = 0 ]; then git push origin --delete "$BRANCH" || true; fi
       - name: Open the pull request
+        if: steps.ahead.outputs.count != '0'
         run: |
           gh pr view "$BRANCH" --json number >/dev/null 2>&1 || \
             gh pr create --base main --head "$BRANCH" --title "$(git log -1 --format=%s)" \
               --body "Opened automatically for agent branch \`$BRANCH\`. All checks passed on $(git rev-parse --short HEAD)."
       - name: Merge it
+        if: steps.ahead.outputs.count != '0'
         run: gh pr merge "$BRANCH" --squash --delete-branch
       - name: Redeploy
+        if: steps.ahead.outputs.count != '0'
         run: gh workflow run deploy.yml --ref main
