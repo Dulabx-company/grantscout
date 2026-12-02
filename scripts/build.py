@@ -40,10 +40,14 @@ def collect(root: Path) -> list[dict]:
     return unique
 
 
+_URGENCY_ORDER = {"critical": 0, "urgent": 1}
+
+
 def sort_key(e):
-    """Deadline ascending, 'rolling' last, then title."""
+    """Deadline ascending, urgency critical-before-urgent at same date, rolling last, then title."""
     deadline = e["deadline"]
-    return (deadline == "rolling", deadline if deadline != "rolling" else "", e["title"])
+    urgency = _URGENCY_ORDER.get(e.get("urgency", ""), 2)
+    return (deadline == "rolling", deadline if deadline != "rolling" else "", urgency, e["title"])
 
 
 def enrich_urgency(entries: list[dict], now: datetime | None = None) -> list[dict]:
