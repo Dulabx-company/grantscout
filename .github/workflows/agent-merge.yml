@@ -1,11 +1,12 @@
 name: agent-merge
 
-# Agents push only agent/<name>/<topic> branches (their deploy keys cannot push main, which needs a PR).
+# Agents push branches (agent/<name>/<topic> by convention) (their deploy keys cannot push main, which needs a PR).
 # This runs the same checks as deploy.yml, opens the PR and merges it only when every check passes,
 # then redeploys (pushes made with GITHUB_TOKEN do not start other workflows, a dispatch does).
 on:
   push:
-    branches: ["agent/**"]
+    # every branch but main: an agent's work must never be stranded by a branch name
+    branches-ignore: ["main", "gh-pages", "dependabot/**"]
 
 concurrency:
   group: agent-merge-${{ github.ref }}
