@@ -73,6 +73,16 @@ def test_sorting_puts_rolling_last(tmp_path):
     assert [e["id"] for e in ordered] == ["dated-early", "dated-late", "rolling-one"]
 
 
+def test_sorting_puts_critical_before_urgent_at_same_deadline():
+    entries = [
+        {**BASE_ENTRY, "id": "normal-same", "title": "Normal", "deadline": "2026-12-10"},
+        {**BASE_ENTRY, "id": "critical-same", "title": "Critical", "deadline": "2026-12-10", "urgency": "critical"},
+        {**BASE_ENTRY, "id": "urgent-same", "title": "Urgent", "deadline": "2026-12-10", "urgency": "urgent"},
+    ]
+    ordered = sorted(entries, key=build.sort_key)
+    assert [e["id"] for e in ordered] == ["critical-same", "urgent-same", "normal-same"]
+
+
 def test_atom_parses_one_entry_per_grant_and_escapes(tmp_path):
     entries = [
         {**BASE_ENTRY, "id": "nasty", "title": "title with <script>&", "url": "https://example.org/a"},
