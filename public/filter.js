@@ -1,9 +1,10 @@
 // Pure filter/sort/export helpers. No DOM.
 
-export function filterGrants(grants, { region = "", text = "", before = "" } = {}) {
+export function filterGrants(grants, { region = "", text = "", before = "", sector = "" } = {}) {
   const words = text.toLowerCase().split(/\s+/).filter(Boolean);
   return grants.filter((g) => {
     if (region && g.region !== region) return false;
+    if (sector && !(g.sectors || []).includes(sector)) return false;
     if (words.length) {
       const hay = [g.title, g.summary, g.funder, ...(g.sectors || [])]
         .join(" ")

@@ -1,9 +1,11 @@
 import { filterGrants, sortGrants, toCSV } from "./filter.js";
 
 const REGIONS = ["EU", "UAE", "Qatar", "Saudi Arabia", "GCC"];
+const SECTORS = []; // populated from grants.json at runtime
 
 const els = {
   region: document.querySelector("#region"),
+  sector: document.querySelector("#sector"),
   q: document.querySelector("#q"),
   before: document.querySelector("#before"),
   results: document.querySelector("#results"),
@@ -22,17 +24,19 @@ for (const r of REGIONS) {
 // Reflect the URL query string into the controls.
 const params = new URLSearchParams(location.search);
 els.region.value = params.get("region") || "";
+els.sector.value = params.get("sector") || "";
 els.q.value = params.get("q") || "";
 els.before.value = params.get("before") || "";
 
 function currentFilters() {
-  return { region: els.region.value, text: els.q.value, before: els.before.value };
+  return { region: els.region.value, sector: els.sector.value, text: els.q.value, before: els.before.value };
 }
 
 function syncURL() {
   const p = new URLSearchParams();
-  const { region, text, before } = currentFilters();
+  const { region, sector, text, before } = currentFilters();
   if (region) p.set("region", region);
+  if (sector) p.set("sector", sector);
   if (text) p.set("q", text);
   if (before) p.set("before", before);
   const qs = p.toString();
@@ -71,6 +75,7 @@ function render() {
 }
 
 els.region.addEventListener("change", render);
+els.sector.addEventListener("change", render);
 els.q.addEventListener("input", render);
 els.before.addEventListener("change", render);
 
@@ -92,6 +97,14 @@ fetch("grants.json")
   })
   .then((data) => {
     allGrants = data;
+    // Populate sector <select> from actual grant data, sorted alphabetically.
+    const uniqueSectors = [...new Set(data.flatMap((g) => g.sectors || []))].sort();
+    for (const s of uniqueSectors) {
+      const opt = document.createElement("option");
+      opt.value = s;
+      opt.textContent = s;
+      els.sector.append(opt);
+    }
     render();
   })
   .catch(() => {
