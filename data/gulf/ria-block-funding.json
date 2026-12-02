@@ -1,0 +1,11 @@
+{
+  "id": "ria-block-funding",
+  "title": "RIA Block Funding Programme",
+  "funder": "Research and Innovation Authority (Oman)",
+  "region": "Oman",
+  "sectors": ["research", "innovation"],
+  "deadline": "rolling",
+  "url": "https://orp.moheri.gov.om/?lang=en",
+  "summary": "Oman Research Portal programme funding short and medium-term research projects aligned with Oman Vision 2040. Three sub-programs: Research Grants, Graduate Research Grants, Undergraduate Research Grants. Submissions via RIMS.",
+  "source": "curated"
+}

@@ -9,7 +9,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-REGIONS = {"EU", "UAE", "Qatar", "Saudi Arabia", "GCC"}
+REGIONS = {"EU", "UAE", "Qatar", "Saudi Arabia", "GCC", "Kuwait", "Oman", "Bahrain"}
 SOURCES = {"eu-ft-api", "curated"}
 ID_RE = re.compile(r"^[a-z0-9-]+$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
