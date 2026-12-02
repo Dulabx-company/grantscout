@@ -3,6 +3,7 @@
 import json
 import sys
 import xml.dom.minidom
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent.parent / "scripts"))
@@ -10,6 +11,8 @@ sys.path.insert(0, str(Path(__file__).parent.parent / "scripts"))
 import build  # noqa: E402
 
 UPDATED = "2026-12-01T00:00:00Z"
+
+NOW = datetime(2026, 12, 2, 12, 0, 0, tzinfo=timezone.utc)
 
 BASE_ENTRY = {
     "id": "test-grant",
@@ -37,7 +40,6 @@ def test_collect_merges_gulf_and_eu_and_dedupes(tmp_path):
     eu.mkdir(parents=True)
 
     write_entry(gulf / "a.json", id="gulf-one")
-    # duplicate id in eu list: first (gulf) wins
     dupe = {**BASE_ENTRY, "id": "gulf-one", "title": "Duplicate"}
     eu_entry = {**BASE_ENTRY, "id": "eu-one", "region": "EU", "source": "eu-ft-api"}
     (eu / "eu.json").write_text(json.dumps([dupe, eu_entry]), encoding="utf-8")
@@ -79,7 +81,7 @@ def test_atom_parses_one_entry_per_grant_and_escapes(tmp_path):
     ]
     feed = build.atom(entries, UPDATED)
 
-    assert "<script>" not in feed  # raw markup never leaks
+    assert "<script>" not in feed
     assert "&lt;script&gt;&amp;" in feed
 
     doc = xml.dom.minidom.parseString(feed.encode("utf-8"))
@@ -91,6 +93,88 @@ def test_atom_parses_one_entry_per_grant_and_escapes(tmp_path):
     feed_title = root.getElementsByTagNameNS(build.ATOM, "title")[0].firstChild.data
     assert feed_title == "GrantScout — open grants"
 
-    # summary format
     summaries = [n.firstChild.data for n in doc.getElementsByTagNameNS(build.ATOM, "summary")]
     assert any(s == "F · UAE · deadline rolling. S" for s in summaries)
+
+
+# ---- enrich_urgency tests ----
+
+def test_enrich_urgency_critical_within_three_days():
+    critical_deadline = (NOW + timedelta(days=2)).strftime("%Y-%m-%d")
+    entry = {**BASE_ENTRY, "deadline": critical_deadline}
+    result = build.enrich_urgency([entry], now=NOW)
+    assert result[0].get("urgency") == "critical"
+
+
+def test_enrich_urgency_urgent_within_seven_days():
+    urgent_deadline = (NOW + timedelta(days=5)).strftime("%Y-%m-%d")
+    entry = {**BASE_ENTRY, "deadline": urgent_deadline}
+    result = build.enrich_urgency([entry], now=NOW)
+    assert result[0].get("urgency") == "urgent"
+
+
+def test_enrich_urgency_none_beyond_seven_days():
+    far_deadline = (NOW + timedelta(days=30)).strftime("%Y-%m-%d")
+    entry = {**BASE_ENTRY, "deadline": far_deadline}
+    result = build.enrich_urgency([entry], now=NOW)
+    assert "urgency" not in result[0]
+
+
+def test_enrich_urgency_none_for_rolling():
+    entry = {**BASE_ENTRY, "deadline": "rolling"}
+    result = build.enrich_urgency([entry], now=NOW)
+    assert "urgency" not in result[0]
+
+
+def test_enrich_urgency_boundary_exactly_three_days():
+    boundary = (NOW + timedelta(days=3)).strftime("%Y-%m-%d")
+    entry = {**BASE_ENTRY, "deadline": boundary}
+    result = build.enrich_urgency([entry], now=NOW)
+    assert result[0].get("urgency") == "critical"
+
+
+def test_enrich_urgency_boundary_exactly_seven_days():
+    boundary = (NOW + timedelta(days=7)).strftime("%Y-%m-%d")
+    entry = {**BASE_ENTRY, "deadline": boundary}
+    result = build.enrich_urgency([entry], now=NOW)
+    assert result[0].get("urgency") == "urgent"
+
+
+def test_enrich_urgency_preserves_other_fields():
+    entry = {**BASE_ENTRY, "deadline": (NOW + timedelta(days=1)).strftime("%Y-%m-%d")}
+    result = build.enrich_urgency([entry], now=NOW)
+    assert result[0]["id"] == BASE_ENTRY["id"]
+    assert result[0]["title"] == BASE_ENTRY["title"]
+    assert result[0]["funder"] == BASE_ENTRY["funder"]
+    assert result[0]["urgency"] == "critical"
+
+
+def test_enrich_urgency_multiple_entries_mixed():
+    d_critical = (NOW + timedelta(days=1)).strftime("%Y-%m-%d")
+    d_urgent = (NOW + timedelta(days=5)).strftime("%Y-%m-%d")
+    d_normal = (NOW + timedelta(days=30)).strftime("%Y-%m-%d")
+    entries = [
+        {**BASE_ENTRY, "id": "c", "deadline": d_critical},
+        {**BASE_ENTRY, "id": "u", "deadline": d_urgent},
+        {**BASE_ENTRY, "id": "n", "deadline": d_normal},
+        {**BASE_ENTRY, "id": "r", "deadline": "rolling"},
+    ]
+    result = build.enrich_urgency(entries, now=NOW)
+    by_id = {e["id"]: e for e in result}
+    assert by_id["c"].get("urgency") == "critical"
+    assert by_id["u"].get("urgency") == "urgent"
+    assert "urgency" not in by_id["n"]
+    assert "urgency" not in by_id["r"]
+
+
+def test_atom_summary_includes_urgency_label():
+    entries = [{**BASE_ENTRY, "deadline": "2026-12-04", "urgency": "critical"}]
+    feed = build.atom(entries, UPDATED)
+    assert "[critical]" in feed
+
+
+def test_atom_summary_no_label_when_no_urgency():
+    entries = [{**BASE_ENTRY, "deadline": "2027-01-31"}]
+    feed = build.atom(entries, UPDATED)
+    assert "[critical]" not in feed
+    assert "[urgent]" not in feed
