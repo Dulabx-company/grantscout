@@ -15,7 +15,7 @@ def base() -> dict:
 
 def test_gulf_entries_are_valid():
     entries = validate.load_dir(GULF)
-    assert [entry["id"] for entry in entries] == ["khalifa-fund", "mbrif", "qrdi"]
+    assert [entry["id"] for entry in entries] == ["eu-gcc-green-transition", "eu-gcc-outreach-facility", "khalifa-fund", "mbrif", "qrdi"]
     for entry in entries:
         assert validate.validate(entry) == []
 
