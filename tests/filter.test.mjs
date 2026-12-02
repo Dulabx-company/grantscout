@@ -65,3 +65,10 @@ test("CSV quoting doubles inner quotes and escapes commas", () => {
   );
   assert.equal(csv.split("\r\n").length, 2);
 });
+
+test("sector filter keeps only matching sector", () => {
+  const out = filterGrants(grants, { sector: "innovation" });
+  assert.equal(out.length, 1);
+  assert.equal(out[0].id, "b");
+  assert.deepEqual(filterGrants(grants, { sector: "nonexistent" }), []);
+});

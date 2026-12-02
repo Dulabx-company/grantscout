@@ -6,6 +6,7 @@ const els = {
   region: document.querySelector("#region"),
   q: document.querySelector("#q"),
   before: document.querySelector("#before"),
+  sector: document.querySelector("#sector"),
   results: document.querySelector("#results"),
   count: document.querySelector("#count"),
   export: document.querySelector("#export"),
@@ -24,17 +25,24 @@ const params = new URLSearchParams(location.search);
 els.region.value = params.get("region") || "";
 els.q.value = params.get("q") || "";
 els.before.value = params.get("before") || "";
+els.sector.value = params.get("sector") || "";
 
 function currentFilters() {
-  return { region: els.region.value, text: els.q.value, before: els.before.value };
+  return {
+    region: els.region.value,
+    text: els.q.value,
+    before: els.before.value,
+    sector: els.sector.value,
+  };
 }
 
 function syncURL() {
   const p = new URLSearchParams();
-  const { region, text, before } = currentFilters();
+  const { region, text, before, sector } = currentFilters();
   if (region) p.set("region", region);
   if (text) p.set("q", text);
   if (before) p.set("before", before);
+  if (sector) p.set("sector", sector);
   const qs = p.toString();
   history.replaceState(null, "", qs ? `?${qs}` : location.pathname);
 }
@@ -45,6 +53,13 @@ function render() {
   const filtered = sortGrants(filterGrants(allGrants, currentFilters()));
   els.count.textContent = `${filtered.length} grants`;
   els.results.textContent = "";
+
+  // Populate sector dropdown with unique sectors from all grants
+  const uniqueSectors = [...new Set(
+    (allGrants || []).map(g => g.sectors || [])
+  )].sort();
+  els.sector.innerHTML = '<option value="">All</option>' + uniqueSectors.map(s => `<option value="${s}">${s}</option>`).join('');
+  els.sector.value = params.get("sector") || "";
 
   for (const g of filtered) {
     const article = document.createElement("article");
@@ -73,6 +88,7 @@ function render() {
 els.region.addEventListener("change", render);
 els.q.addEventListener("input", render);
 els.before.addEventListener("change", render);
+els.sector.addEventListener("change", render);
 
 els.export.addEventListener("click", () => {
   const csv = toCSV(sortGrants(filterGrants(allGrants, currentFilters())));
