@@ -2496,16 +2496,127 @@
   "source": "eu-ft-api"
  },
  {
-  "id": "eu-europeaid-172802-id-act-rs",
-  "title": "Support to the Ministry of Public Administration and Local Self-Government in modernizing the personnel planning procedure for State Administration and harmonizing the Catalogue of titles in State administration and Local Self-Governments",
-  "funder": "European Commission",
-  "region": "EU",
-  "sectors": [
-   "EU programme"
-  ],
-  "deadline": "rolling",
-  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/172802EN",
-  "summary": "Support to the Ministry of Public Administration and Local Self-Government in modernizing the personnel planning procedure for State Administration and harmonizing the Catalogue of titles in State administration and Local Self-Governments",
-  "source": "eu-ft-api"
+   "id": "eu-europeaid-172802-id-act-rs",
+   "title": "Support to the Ministry of Public Administration and Local Self-Government in modernizing the personnel planning procedure for State Administration and harmonizing the Catalogue of titles in State administration and Local Self-Governments",
+   "funder": "European Commission",
+   "region": "EU",
+   "sectors": [
+    "EU programme"
+   ],
+   "deadline": "rolling",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/172802EN",
+   "summary": "Support to the Ministry of Public Administration and Local Self-Government in modernizing the personnel planning procedure for State Administration and harmonizing the Catalogue of titles in State administration and Local Self-Governments",
+   "source": "eu-ft-api"
+ },
+ {
+   "id": "eu-horizon-europe-2026-2027",
+   "title": "Horizon Europe Framework Programme 2026-2027",
+   "funder": "European Commission",
+   "region": "EU",
+   "sectors": [
+    "biotech",
+    "health",
+    "digital",
+    "clean tech",
+    "industrial biotechnology"
+   ],
+   "deadline": "continuous",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/programmes/horizon",
+   "summary": "EU's €95.5B research & innovation framework programme (2021-2027). Biotech focus in Cluster 1 (Health), Cluster 4 (Digital/Industry), Cluster 6 (Bioeconomy). Consortia of 3+ entities from EU/Associated Countries.",
+   "source": "curated"
+ },
+ {
+   "id": "eu-eic-pathfinder-2026",
+   "title": "EIC Pathfinder 2026",
+   "funder": "European Innovation Council",
+   "region": "EU",
+   "sectors": [
+    "deep tech",
+    "biotech",
+    "breakthrough technology"
+   ],
+   "deadline": "2026-10-28",
+   "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en",
+   "summary": "Grants up to €4M for early-stage breakthrough tech (TRL 1-4). Consortia of 3+ entities (Challenges: smaller consortia/single applicants). 2026 Challenges: Biotechnology for Healthy Ageing, Advanced Materials, DeepRAP. Deadline 28 Oct 2026 (Challenges).",
+   "source": "curated"
+ },
+ {
+   "id": "eu-eic-transition-2026",
+   "title": "EIC Transition 2026",
+   "funder": "European Innovation Council",
+   "region": "EU",
+   "sectors": [
+    "deep tech",
+    "biotech",
+    "technology validation"
+   ],
+   "deadline": "2026-09-16",
+   "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-transition_en",
+   "summary": "Grants up to €2.5M to validate/demonstrate tech in application-relevant environment (TRL 3→5/6). Single applicants or small consortia (2-5 entities). Deadline 16 Sep 2026.",
+   "source": "curated"
+ },
+ {
+   "id": "eu-eic-accelerator-2026",
+   "title": "EIC Accelerator 2026",
+   "funder": "European Innovation Council",
+   "region": "EU",
+   "sectors": [
+    "biotech",
+    "deep tech",
+    "scale-up"
+   ],
+   "deadline": "continuous",
+   "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
+   "summary": "Grant up to €2.5M + Investment up to €10M (blended finance) for TRL 6-8. Single SMEs/start-ups from EU/Associated Countries. Continuous submission with batches: 7 Jan, 4 Mar, 6 May, 8 Jul, 2 Sep, 4 Nov 2026. 2026 Challenge: Biotech for Regenerating Agricultural Soils.",
+   "source": "curated"
+ },
+ {
+   "id": "eu-eic-step-scaleup-2026",
+   "title": "EIC STEP Scale Up 2026",
+   "funder": "European Innovation Council",
+   "region": "EU",
+   "sectors": [
+    "biotech",
+    "deep tech",
+    "clean tech",
+    "digital"
+   ],
+   "deadline": "quarterly",
+   "url": "https://eic.ec.europa.eu/eic-funding-opportunities/step-scale_en",
+   "summary": "Equity investment €10-30M for scaling breakthrough innovations in digital, deep tech, clean tech & biotech. Single startups/SMEs/small mid-caps from EU/Associated Countries (excl. UK). Quarterly batches: 11 Feb, 6 May, 9 Sep, 25 Nov 2026.",
+   "source": "curated"
+ },
+ {
+   "id": "eu-eurostars-3-call12",
+   "title": "Eurostars-3 Call 12",
+   "funder": "EUREKA Network / European Commission",
+   "region": "EU",
+   "sectors": [
+    "biotech",
+    "health",
+    "deep tech",
+    "international R&D"
+   ],
+   "deadline": "2027-03-04",
+   "url": "https://www.eurekanetwork.org/programmes/eurostars",
+   "summary": "Joint transnational call for innovative SMEs — R&D projects. Consortia with ≥2 SMEs from different Eurostars countries. Opens 17 Dec 2026, deadline 4 Mar 2027. Funding per national rules (typically 40-60% of eligible costs).",
+   "source": "curated"
+ },
+ {
+   "id": "eu-ihi-ju",
+   "title": "Innovative Health Initiative (IHI JU)",
+   "funder": "Innovative Health Initiative Joint Undertaking",
+   "region": "EU",
+   "sectors": [
+    "health",
+    "biotech",
+    "medtech",
+    "digital health",
+    "pharma"
+   ],
+   "deadline": "dated",
+   "url": "https://www.ihi.europa.eu",
+   "summary": "Public-private partnership for cross-sectoral health R&D. Calls address unmet health needs. Consortia with industry + academia/clinical partners. Focus: pharma, biotech, medtech, digital health.",
+   "source": "curated"
  }
-]
+ ]
