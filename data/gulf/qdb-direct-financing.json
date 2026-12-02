@@ -1,0 +1,11 @@
+{
+  "id": "qdb-direct-financing",
+  "title": "QDB Direct Financing and Advisory",
+  "funder": "Qatar Development Bank",
+  "region": "Qatar",
+  "sectors": ["smes", "manufacturing", "logistics", "it", "tourism", "advisory"],
+  "deadline": "rolling",
+  "url": "https://www.qdb.qa/Financing-And-Funding/Direct-Financing",
+  "summary": "QDB provides direct financing (up to 60% of project cost), advisory bundles, and programme-specific grants including the Go Digital transformation grant, M&A sell-side advisory grant, trademark registration grant (Oqood), and certification export grant. Also runs the Reyada portal integrating enterprise development and training services.",
+  "source": "curated"
+}

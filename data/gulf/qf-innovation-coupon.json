@@ -1,0 +1,11 @@
+{
+  "id": "qf-innovation-coupon",
+  "title": "Innovation Coupon (Qatar Foundation RDI)",
+  "funder": "Qatar Foundation — Research, Development and Innovation",
+  "region": "Qatar",
+  "sectors": ["early-stage", "proof-of-concept", "startup", "smes"],
+  "deadline": "rolling",
+  "url": "https://www.qf.org.qa/innovation-coupon",
+  "summary": "Three time-limited tiers from idea to market: Tier 1 (up to QAR 50,000, individuals only, proof-of-concept); Tier 2 (up to QAR 100,000, individuals/startups/SMEs, 25% matching funds required); Tier 3 (up to QAR 200,000, demo-product stage, 50% matching funds). Qatar-based startups need 20%+ Qatari ownership; applications via innovation.coupon@qf.org.qa.",
+  "source": "curated"
+}
