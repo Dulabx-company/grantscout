@@ -46,6 +46,38 @@ def sort_key(e):
     return (deadline == "rolling", deadline if deadline != "rolling" else "", e["title"])
 
 
+def enrich_urgency(entries: list[dict], now: datetime | None = None) -> list[dict]:
+    """Add urgency labels to entries with near-term deadlines.
+
+    For each non-rolling entry, compute days until deadline.
+    - critical: <= 3 days remaining
+    - urgent:   <= 7 days remaining
+    - (none):   > 7 days or rolling
+    """
+    if now is None:
+        now = datetime.now(timezone.utc)
+    enriched: list[dict] = []
+    for entry in entries:
+        deadline_str = entry.get("deadline", "")
+        if deadline_str == "rolling":
+            enriched.append(entry)
+            continue
+        try:
+            deadline_date = datetime.strptime(deadline_str, "%Y-%m-%d").replace(tzinfo=timezone.utc)
+        except ValueError:
+            enriched.append(entry)
+            continue
+        delta = (deadline_date - now).days
+        if delta <= 3:
+            new_entry = {**entry, "urgency": "critical"}
+        elif delta <= 7:
+            new_entry = {**entry, "urgency": "urgent"}
+        else:
+            new_entry = entry
+        enriched.append(new_entry)
+    return enriched
+
+
 def atom(entries, updated: str) -> str:
     """Return an Atom 1.0 feed as a UTF-8 string with XML declaration."""
     ET.register_namespace("", ATOM)
@@ -62,19 +94,23 @@ def atom(entries, updated: str) -> str:
         ET.SubElement(node, f"{{{ATOM}}}id").text = url
         ET.SubElement(node, f"{{{ATOM}}}link", {"href": url})
         ET.SubElement(node, f"{{{ATOM}}}updated").text = updated
+        urgency = entry.get("urgency", "")
+        urgency_label = f"[{urgency}] " if urgency else ""
         ET.SubElement(node, f"{{{ATOM}}}summary").text = (
-            f"{entry['funder']} · {entry['region']} · deadline {entry['deadline']}. {entry['summary']}"
+            f"{urgency_label}{entry['funder']} · {entry['region']} · deadline {entry['deadline']}. {entry['summary']}"
         )
 
     ET.indent(root)
     body = ET.tostring(root, encoding="unicode")
-    return '<?xml version="1.0" encoding="UTF-8"?>\n' + body + "\n"
+    return '<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n' + body + "\n"
 
 
 def main() -> int:
     root = Path(__file__).resolve().parent.parent
+    now = datetime.now(timezone.utc)
     entries = sorted(collect(root), key=sort_key)
-    updated = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    entries = enrich_urgency(entries, now=now)
+    updated = now.strftime("%Y-%m-%dT%H:%M:%SZ")
 
     public = root / "public"
     public.mkdir(parents=True, exist_ok=True)
