@@ -53,6 +53,21 @@ test("sort puts rolling last, then by deadline, then title", () => {
   assert.deepEqual(tie, ["Ann", "Zed"]);
 });
 
+test("sector filter keeps only matching sector", () => {
+  const out = filterGrants(grants, { sector: "health" });
+  assert.equal(out.length, 2);
+  assert.ok(out.some((g) => g.id === "a"));
+  assert.ok(out.some((g) => g.id === "c"));
+  assert.equal(filterGrants(grants, { sector: "nonexistent" }).length, 0);
+  assert.deepEqual(filterGrants(grants, {}), grants);
+});
+
+test("combined region + sector filter works", () => {
+  const out = filterGrants(grants, { region: "EU", sector: "health" });
+  assert.equal(out.length, 1);
+  assert.equal(out[0].id, "a");
+});
+
 test("CSV quoting doubles inner quotes and escapes commas", () => {
   const csv = toCSV([{
     title: 'Say "Hello", World', funder: 'X "Y"', region: "EU",
