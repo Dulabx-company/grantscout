@@ -1,0 +1,11 @@
+{
+  "id": "bdb-sme-fund",
+  "title": "BDB SME Fund",
+  "funder": "Bahrain Development Bank",
+  "region": "GCC",
+  "sectors": ["SME financing", "working capital", "fixed assets", "Sharia-compliant credit"],
+  "deadline": "rolling",
+  "url": "https://www.bdb-bh.com/financial-services/sme-fund/",
+  "summary": "A national initiative under TeamBahrain, the BDB SME Fund provides Sharia-compliant financing up to five-year tenor for registered Bahraini SMEs across key sectors. Applications open periodically at BDB branches.",
+  "source": "curated"
+}

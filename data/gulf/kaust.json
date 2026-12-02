@@ -1,0 +1,11 @@
+{
+  "id": "kaust",
+  "title": "KAUST Innovation Programmes",
+  "funder": "King Abdullah University of Science and Technology",
+  "region": "Saudi Arabia",
+  "sectors": ["accelerator", "deeptech", "r&d grants", "industry 4.0", "non-dilutive funding", "equity investment"],
+  "deadline": "rolling",
+  "url": "https://www.kaust.edu.sa/en/innovate",
+  "summary": "KAUST runs: TAQADAM Accelerator (6-mo, $40K + up to $100K follow-on, non-dilutive); NextEra R&D grants for deep-tech startups/SMEs (non-dilutive); KIV equity $100K–$700K for startups in/relocating to KSA; K4IR Center for Industry 4.0. Internal KRF funding for KAUST PIs.",
+  "source": "curated"
+}

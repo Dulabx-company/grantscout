@@ -1,0 +1,11 @@
+{
+  "id": "eic-pathfinder",
+  "title": "European Innovation Council (EIC) Pathfinder",
+  "funder": "European Commission",
+  "region": "EU",
+  "sectors": ["early-stage research", "breakthrough technology", "high-risk high-gain", "interdisciplinary", "tvl 1-4"],
+  "deadline": "rolling",
+  "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en",
+  "summary": "EIC Pathfinder funds early-stage, high-risk/high-gain interdisciplinary research towards breakthrough technologies (TRL 1–4). Grants up to €3–4M for consortia of ≥3 entities from ≥3 EU/HE countries. Two channels: Pathfinder Open (any field) and Pathfinder Challenges (targeted topics). Annual calls with single deadline. Apply via EU Funding & Tenders Portal.",
+  "source": "curated"
+}

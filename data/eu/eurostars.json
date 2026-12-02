@@ -1,0 +1,11 @@
+{
+  "id": "eurostars",
+  "title": "Eurostars Programme",
+  "funder": "EUREKA / European Commission",
+  "region": "EU",
+  "sectors": ["international r&d", "sme collaboration", "market-driven innovation", "bottom-up"],
+  "deadline": "rolling",
+  "url": "https://www.eurostars-eureka.eu/",
+  "summary": "Eurostars funds international collaborative R&D projects led by research-performing SMEs. Bottom-up, market-driven — any technology/ sector. Consortia of ≥2 entities from ≥2 Eurostars countries (EU + associated). National funding rules apply; EU top-up ~33% of eligible costs. Rolling submission with regular cut-offs. Apply via Eurostars portal; national bodies evaluate.",
+  "source": "curated"
+}

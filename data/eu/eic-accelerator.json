@@ -1,0 +1,11 @@
+{
+  "id": "eic-accelerator",
+  "title": "European Innovation Council (EIC) Accelerator",
+  "funder": "European Commission",
+  "region": "EU",
+  "sectors": ["deeptech", "breakthrough innovation", "scale-up", "blended finance", "grant", "equity"],
+  "deadline": "rolling",
+  "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
+  "summary": "EIC Accelerator supports high-risk, high-impact deep-tech startups and SMEs with blended finance: grant up to €2.5M (non-dilutive) for innovation development + equity investment up to €15M (via EIC Fund) for scale-up. Open to single EU/HE-associated country SMEs. Cut-off dates apply (typically 3-4 per year). Apply via EU Funding & Tenders Portal.",
+  "source": "curated"
+}

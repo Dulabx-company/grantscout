@@ -1,0 +1,11 @@
+{
+  "id": "bdb-sanad",
+  "title": "BDB Sanad Financing",
+  "funder": "Bahrain Development Bank",
+  "region": "GCC",
+  "sectors": ["working capital", "SME liquidity", "cash-flow support"],
+  "deadline": "rolling",
+  "url": "https://www.bdb-bh.com/financial-services/sanad-financing/",
+  "summary": "Sanad is BDB working-capital facility offering up to 12-month grace period and repayments over up to 5 years to registered Bahraini SMEs for operational expenses, payroll and supplier payments. Limited application windows apply.",
+  "source": "curated"
+}

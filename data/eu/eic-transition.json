@@ -1,0 +1,11 @@
+{
+  "id": "eic-transition",
+  "title": "European Innovation Council (EIC) Transition",
+  "funder": "European Commission",
+  "region": "EU",
+  "sectors": ["technology validation", "tvl 3-5", "pathfinder follow-on", "commercialization", "spin-out"],
+  "deadline": "rolling",
+  "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-transition_en",
+  "summary": "EIC Transition funds maturation of Pathfinder (or ERC PoC) results towards innovation (TRL 3–5). Grants up to €2.5M for consortia of ≥2 entities from ≥2 EU/HE countries. Validates technology, explores commercialization, prepares for EIC Accelerator. Annual calls. Apply via EU Funding & Tenders Portal.",
+  "source": "curated"
+}

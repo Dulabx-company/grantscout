@@ -1,0 +1,11 @@
+{
+  "id": "tamkeen",
+  "title": "Tamkeen Labour Fund programmes",
+  "funder": "Labour Fund (Tamkeen)",
+  "region": "GCC",
+  "sectors": ["employment", "SME finance", "workforce development", "digital transformation", "AI training"],
+  "deadline": "rolling",
+  "url": "https://tamkeen.bh/en/programs/",
+  "summary": "Tamkeen runs wage-support, financing and upskilling programmes for Bahraini enterprises and jobseekers. Enterprise options include Digital Enablement, Riyada accelerator, and Sharia-compliant Financing Support; talent options cover AI training, apprenticeships and nursing specialisations.",
+  "source": "curated"
+}

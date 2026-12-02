@@ -1,0 +1,11 @@
+{
+  "id": "ntdp",
+  "title": "National Technology Development Program (NTDP)",
+  "funder": "Ministry of Communications and Information Technology",
+  "region": "Saudi Arabia",
+  "sectors": ["deeptech", "cloud computing", "gpu", "founder support", "international expansion", "venture debt", "accelerator enablement", "guarantee financing"],
+  "deadline": "rolling",
+  "url": "https://ntdp.gov.sa/en",
+  "summary": "MCIT umbrella for Saudi tech ecosystem. Products: Nextera deep-tech R&D up to SAR 5M; Transform+ cloud/GPU subsidies up to SAR 1M; Boost founder salary up to SAR 25K/mo; Bridge expansion up to SAR 5M; MVPLab grants up to SAR 150K; Tamkeen tech staff incentives up to SAR 86K/emp; LendTech venture debt; guarantees up to SAR 15M. Apply via ntdp.gov.sa.",
+  "source": "curated"
+}

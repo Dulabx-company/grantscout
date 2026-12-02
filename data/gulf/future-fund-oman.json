@@ -1,0 +1,11 @@
+{
+  "id": "future-fund-oman",
+  "title": "Future Fund Oman",
+  "funder": "Oman Investment Authority",
+  "region": "GCC",
+  "sectors": ["venture capital", "ideation", "pre-seed", "seed", "sme equity", "sme debt", "climate tech", "deeptech", "fintech", "ai", "robotics", "mobility", "cybersecurity", "iot", "big data", "5g", "direct investment"],
+  "deadline": "rolling",
+  "url": "https://www.futurefund.om/FutureFund/Process",
+  "summary": "OIA sovereign fund (OMR 2B over 5 years). Three tracks: VC ideation (OMR 4K–40K) and pre-seed/seed (OMR 20K–100K) for climate tech, deeptech, fintech, AI, robotics, cybersecurity; SME equity OMR 250K–5M and debt OMR 100K–500K no collateral; direct projects up to OMR 100M (max 40%). Applications via futurefund.om portal.",
+  "source": "curated"
+}
