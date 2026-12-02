@@ -1,0 +1,11 @@
+{
+  "id": "saudiminds",
+  "title": "SaudiMinds Portal — Central Grant Application Hub",
+  "funder": "Research, Development and Innovation Authority",
+  "region": "Saudi Arabia",
+  "sectors": ["grant portal", "application hub"],
+  "deadline": "rolling",
+  "url": "https://saudiminds.sa",
+  "summary": "Single entry point for all RDIA/KACST grant applications in Saudi Arabia. Required for all Saudi national research grant submissions.",
+  "source": "curated"
+}

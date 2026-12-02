@@ -1,0 +1,11 @@
+{
+  "id": "kacst",
+  "title": "KACST Researchers Grants Program",
+  "funder": "King Abdulaziz City for Science and Technology",
+  "region": "Saudi Arabia",
+  "sectors": ["basic science", "applied research", "technology", "emerging investigator"],
+  "deadline": "rolling",
+  "url": "https://kacst.gov.sa",
+  "summary": "Saudi national funder for basic science, applied research, technology, emerging investigator, and flagship programmes. Grant applications now via SaudiMinds portal (https://saudiminds.sa).",
+  "source": "curated"
+}

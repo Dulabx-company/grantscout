@@ -1,0 +1,11 @@
+{
+  "id": "rdia",
+  "title": "RDIA Research and Innovation Funding",
+  "funder": "Research, Development and Innovation Authority",
+  "region": "Saudi Arabia",
+  "sectors": ["basic science", "applied research", "technology", "emerging investigator", "flagship"],
+  "deadline": "rolling",
+  "url": "https://rdia.gov.sa",
+  "summary": "Primary Saudi national funder since superseding KACST's granting role. Programmes: Basic Science, Applied Research & Technology, Emerging Investigator, Flagship. Applications via SaudiMinds portal (https://saudiminds.sa).",
+  "source": "curated"
+}
