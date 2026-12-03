@@ -23,6 +23,10 @@ button:hover{border-color:var(--accent)}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .bar{display:flex;align-items:center;gap:1rem;margin-bottom:.5rem}
 .bar a{color:var(--accent)}
+.btn{background:var(--surface);border:1px solid #223;border-radius:6px;padding:.4rem .5rem;font:inherit;color:var(--text);cursor:pointer;text-decoration:none}
+.btn:hover{border-color:var(--accent)}
+.btn.dim{opacity:.55}
+.hint{color:var(--muted);font-size:.8rem;margin:.25rem 0 .5rem}
 .grant{background:var(--surface);border-radius:8px;padding:.8rem 1rem;margin-bottom:.8rem}
 .grant a{color:var(--accent);font-weight:600;text-decoration:none}
 .grant a:hover{text-decoration:underline}
@@ -54,9 +58,12 @@ footer{color:var(--muted);font-size:.85rem;padding-top:2rem}
   </div>
   <div class="bar">
     <span id="count"></span>
+    <a class="btn" id="alert" href="mailto:">Email me alerts</a>
     <button id="export" type="button">Export CSV</button>
     <a href="feed.xml">Follow the Atom feed</a>
   </div>
+  <p class="hint" id="alert-note"></p>
+  <p class="hint">Alerts open in your own mail app with the grants closing in the next 7 days prefilled — no account, no server, nothing to pay.</p>
   <div id="results"></div>
 </main>
 <footer>GrantScout — grant radar for the Gulf and Europe.</footer>

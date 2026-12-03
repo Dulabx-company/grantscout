@@ -1,4 +1,4 @@
-import { filterGrants, sortGrants, toCSV } from "./filter.js";
+import { filterGrants, sortGrants, toCSV, alertsMailto, expiringWithin } from "./filter.js";
 
 const REGIONS = ["EU", "UAE", "Qatar", "Saudi Arabia", "GCC"];
 const SECTORS = []; // populated from grants.json at runtime
@@ -11,6 +11,8 @@ const els = {
   results: document.querySelector("#results"),
   count: document.querySelector("#count"),
   export: document.querySelector("#export"),
+  alertBtn: document.querySelector("#alert"),
+  alertNote: document.querySelector("#alert-note"),
 };
 
 // Populate the region <select>: All + the 5 regions.
@@ -79,6 +81,24 @@ els.sector.addEventListener("change", render);
 els.q.addEventListener("input", render);
 els.before.addEventListener("change", render);
 
+// Expiring-grant alert: a mailto: link prefilled with the next 7 days. Kept as
+// a button rather than an auto-submitted form so it needs no server, no key and
+// no third-party service; the alert is sent from the reader's own address.
+function updateAlert() {
+  if (!els.alertBtn) return;
+  const picked = expiringWithin(allGrants, 7);
+  els.alertNote.textContent = picked.length
+    ? `${picked.length} grant${picked.length === 1 ? "" : "s"} close in the next 7 days`
+    : "No grants close in the next 7 days";
+  els.alertBtn.href = alertsMailto(allGrants, { days: 7 });
+  els.alertBtn.classList.toggle("dim", picked.length === 0);
+}
+els.alertBtn.addEventListener("click", (e) => {
+  // A disabled-looking link must still be obvious; without a mail client the
+  // href is the only fallback, so let it be followed normally.
+  if (!allGrants.length) e.preventDefault();
+});
+
 els.export.addEventListener("click", () => {
   const csv = toCSV(sortGrants(filterGrants(allGrants, currentFilters())));
   const blob = new Blob([csv], { type: "text/csv;charset=utf-8" });
@@ -106,6 +126,7 @@ fetch("grants.json")
       els.sector.append(opt);
     }
     render();
+    updateAlert();
   })
   .catch(() => {
     els.count.textContent = "";
