@@ -17,15 +17,45 @@ export function filterGrants(grants, { region = "", text = "", before = "", sect
   });
 }
 
-export function sortGrants(grants) {
+export const SORT_OPTIONS = [
+  { value: "deadline-asc", label: "Soonest deadline first" },
+  { value: "deadline-desc", label: "Latest deadline first" },
+  { value: "funder", label: "Funder (A–Z)" },
+  { value: "title", label: "Title (A–Z)" },
+  { value: "region", label: "Region then deadline" },
+];
+
+export function sortGrants(grants, sort = "deadline-asc") {
   return [...grants].sort((a, b) => {
-    const ar = a.deadline === "rolling";
-    const br = b.deadline === "rolling";
-    if (ar && br) return a.title.localeCompare(b.title);
-    if (ar) return 1;
-    if (br) return -1;
-    if (a.deadline !== b.deadline) return a.deadline < b.deadline ? -1 : 1;
-    return a.title.localeCompare(b.title);
+    switch (sort) {
+      case "deadline-desc": {
+        const ar = a.deadline === "rolling";
+        const br = b.deadline === "rolling";
+        if (ar && br) return a.title.localeCompare(b.title);
+        if (ar) return -1;
+        if (br) return 1;
+        if (a.deadline !== b.deadline) return a.deadline > b.deadline ? -1 : 1;
+        return a.title.localeCompare(b.title);
+      }
+      case "funder":
+        return a.funder.localeCompare(b.funder) || a.title.localeCompare(b.title);
+      case "title":
+        return a.title.localeCompare(b.title);
+      case "region":
+        return a.region.localeCompare(b.region) ||
+          (a.deadline === "rolling" ? 1 : -1) ||
+          a.title.localeCompare(b.title);
+      case "deadline-asc":
+      default: {
+        const ar = a.deadline === "rolling";
+        const br = b.deadline === "rolling";
+        if (ar && br) return a.title.localeCompare(b.title);
+        if (ar) return 1;
+        if (br) return -1;
+        if (a.deadline !== b.deadline) return a.deadline < b.deadline ? -1 : 1;
+        return a.title.localeCompare(b.title);
+      }
+    }
   });
 }
 

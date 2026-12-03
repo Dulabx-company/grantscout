@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { filterGrants, sortGrants, toCSV } from "../public/filter.js";
+import { filterGrants, sortGrants, toCSV, SORT_OPTIONS } from "../public/filter.js";
 
 const grants = [
   {
@@ -108,4 +108,51 @@ test("CSV quoting doubles inner quotes and escapes commas", () => {
     '"Say ""Hello"", World","X ""Y""","EU","a,b","rolling","https://example.com/?a=1,2"',
   );
   assert.equal(csv.split("\r\n").length, 2);
+});
+
+test("SORT_OPTIONS exports all sort modes", () => {
+  assert.deepEqual(SORT_OPTIONS.map((o) => o.value), [
+    "deadline-asc",
+    "deadline-desc",
+    "funder",
+    "title",
+    "region",
+  ]);
+  assert.ok(SORT_OPTIONS.every((o) => o.label && typeof o.label === "string"));
+});
+
+test("sortGrants deadline-asc puts rolling last, then by deadline, then title", () => {
+  const out = sortGrants(grants, "deadline-asc").map((g) => g.id);
+  assert.deepEqual(out, ["c", "a", "b"]);
+  const tie = sortGrants(
+    [
+      { title: "Zed", deadline: "rolling" },
+      { title: "Ann", deadline: "rolling" },
+    ],
+    "deadline-asc"
+  ).map((g) => g.title);
+  assert.deepEqual(tie, ["Ann", "Zed"]);
+});
+
+test("sortGrants deadline-desc puts rolling first, then by deadline desc, then title", () => {
+  const out = sortGrants(grants, "deadline-desc").map((g) => g.id);
+  // rolling first (b), then latest deadline (a 2025-06-01), then earliest (c 2025-01-15)
+  assert.deepEqual(out, ["b", "a", "c"]);
+});
+
+test("sortGrants funder sorts by funder then title", () => {
+  const out = sortGrants(grants, "funder").map((g) => g.funder);
+  // Acme Foundation, Gulf Trust, Qatar Fund
+  assert.deepEqual(out, ["Acme Foundation", "Gulf Trust", "Qatar Fund"]);
+});
+
+test("sortGrants title sorts by title", () => {
+  const out = sortGrants(grants, "title").map((g) => g.title);
+  assert.deepEqual(out, ["Alpha Research Fund", "Beta Innovation Grant", "Gamma Health Programme"]);
+});
+
+test("sortGrants region sorts by region then deadline then title", () => {
+  const out = sortGrants(grants, "region").map((g) => g.region);
+  // EU, Qatar, UAE (only one EU grant in test data)
+  assert.deepEqual(out, ["EU", "Qatar", "UAE"]);
 });
