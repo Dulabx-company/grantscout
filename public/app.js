@@ -11,6 +11,8 @@ const els = {
   results: document.querySelector("#results"),
   count: document.querySelector("#count"),
   export: document.querySelector("#export"),
+  copyLink: document.querySelector("#copy-link"),
+  clearFilters: document.querySelector("#clear-filters"),
 };
 
 // Populate the region <select>: All + the 5 regions.
@@ -113,6 +115,29 @@ els.export.addEventListener("click", () => {
   a.click();
   URL.revokeObjectURL(url);
 });
+
+els.copyLink.addEventListener("click", async () => {
+  const url = location.href;
+  try {
+    await navigator.clipboard.writeText(url);
+    const original = els.copyLink.textContent;
+    els.copyLink.textContent = "Copied!";
+    setTimeout(() => { els.copyLink.textContent = original; }, 1500);
+  } catch {
+    // Clipboard API failed (e.g., not secure context); fallback to prompt
+    prompt("Copy this link:", url);
+  }
+});
+
+function clearAllFilters() {
+  els.region.value = "";
+  for (const o of els.sector.options) o.selected = false;
+  els.q.value = "";
+  els.before.value = "";
+  render();
+}
+
+els.clearFilters.addEventListener("click", clearAllFilters);
 
 fetch("grants.json")
   .then((res) => {
