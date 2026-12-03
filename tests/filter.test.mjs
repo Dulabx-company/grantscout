@@ -68,15 +68,44 @@ test("combined region + sector filter works", () => {
   assert.equal(out[0].id, "a");
 });
 
+test("multi-sector filter matches any selected sector", () => {
+  const out = filterGrants(grants, { sectors: ["health", "innovation"] });
+  assert.deepEqual(out.map((g) => g.id).sort(), ["a", "b", "c"]);
+  const some = filterGrants(grants, { sectors: ["innovation"] });
+  assert.equal(some.length, 1);
+  assert.equal(some[0].id, "b");
+  // no sectors selected -> no sector filtering
+  assert.deepEqual(filterGrants(grants, { sectors: [] }), grants);
+  // unknown sectors only -> nothing matches
+  assert.equal(filterGrants(grants, { sectors: ["nope"] }).length, 0);
+  // combined with region
+  assert.equal(filterGrants(grants, { region: "EU", sectors: ["health", "innovation"] }).length, 1);
+});
+
+test("CSV includes sectors column joined with a separator", () => {
+  const csv = toCSV([{
+    title: "Alpha", funder: "Acme", region: "EU",
+    sectors: ["research", "health"], deadline: "rolling", url: "https://example.com/a",
+  }]);
+  assert.equal(csv.split("\r\n")[0], '"title","funder","region","sectors","deadline","url"');
+  assert.equal(
+    csv.split("\r\n")[1],
+    '"Alpha","Acme","EU","research; health","rolling","https://example.com/a"',
+  );
+  // grants with no sectors still export cleanly
+  const bare = toCSV([{ title: "B", funder: "F", region: "EU", deadline: "rolling", url: "https://e.co" }]);
+  assert.equal(bare.split("\r\n")[1], '"B","F","EU","","rolling","https://e.co"');
+});
+
 test("CSV quoting doubles inner quotes and escapes commas", () => {
   const csv = toCSV([{
     title: 'Say "Hello", World', funder: 'X "Y"', region: "EU",
-    deadline: "rolling", url: "https://example.com/?a=1,2",
+    sectors: ["a,b"], deadline: "rolling", url: "https://example.com/?a=1,2",
   }]);
-  assert.equal(csv.split("\r\n")[0], '"title","funder","region","deadline","url"');
+  assert.equal(csv.split("\r\n")[0], '"title","funder","region","sectors","deadline","url"');
   assert.equal(
     csv.split("\r\n")[1],
-    '"Say ""Hello"", World","X ""Y""","EU","rolling","https://example.com/?a=1,2"',
+    '"Say ""Hello"", World","X ""Y""","EU","a,b","rolling","https://example.com/?a=1,2"',
   );
   assert.equal(csv.split("\r\n").length, 2);
 });
