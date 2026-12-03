@@ -1,11 +1,11 @@
 {
   "id": "rdia-sigp",
-  "title": "Saudi Innovation Grant Program (SIGP)",
+  "title": "RDIA Saudi Innovation Grants Program (SIGP)",
   "funder": "Research, Development and Innovation Authority",
   "region": "Saudi Arabia",
-  "sectors": ["SME", "innovation", "commercialization"],
+  "sectors": ["basic science", "applied research", "technology", "innovation"],
   "deadline": "rolling",
-  "url": "https://saudiminds.rdia.gov.sa/account/sigp-about",
-  "summary": "Funds SMEs and entrepreneurs in Saudi research centers and universities to transform ideas into solutions for national challenges. Financial support up to SAR 4 million per project across health, sustainability, energy, and future economies.",
+  "url": "https://rdia.gov.sa",
+  "summary": "Innovation grants of up to SAR 4 million per project under the RDIA Saudi Innovation Grants Program. Designed to support technology-driven innovation and applied research with commercial potential in Saudi Arabia. Applications submitted via the SaudiMinds portal.",
   "source": "curated"
 }
