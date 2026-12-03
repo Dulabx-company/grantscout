@@ -24,19 +24,35 @@ for (const r of REGIONS) {
 // Reflect the URL query string into the controls.
 const params = new URLSearchParams(location.search);
 els.region.value = params.get("region") || "";
-els.sector.value = params.get("sector") || "";
 els.q.value = params.get("q") || "";
 els.before.value = params.get("before") || "";
 
+function selectedSectors() {
+  return [...els.sector.selectedOptions].map((o) => o.value).filter(Boolean);
+}
+
+function applySectors(list) {
+  const valid = new Set([...els.sector.options].map((o) => o.value));
+  const wanted = new Set((list || []).filter((s) => valid.has(s)));
+  for (const o of els.sector.options) o.selected = wanted.has(o.value);
+}
+
+applySectors(params.getAll("sector"));
+
 function currentFilters() {
-  return { region: els.region.value, sector: els.sector.value, text: els.q.value, before: els.before.value };
+  return {
+    region: els.region.value,
+    sectors: selectedSectors(),
+    text: els.q.value,
+    before: els.before.value,
+  };
 }
 
 function syncURL() {
   const p = new URLSearchParams();
-  const { region, sector, text, before } = currentFilters();
+  const { region, sectors, text, before } = currentFilters();
   if (region) p.set("region", region);
-  if (sector) p.set("sector", sector);
+  for (const s of sectors) p.append("sector", s);
   if (text) p.set("q", text);
   if (before) p.set("before", before);
   const qs = p.toString();
@@ -62,7 +78,15 @@ function render() {
 
     const meta = document.createElement("p");
     meta.className = "meta";
-    meta.textContent = `${g.funder} · ${g.region} · ${g.deadline}`;
+    const sectors = g.sectors && g.sectors.length ? `${g.sectors.join(" · ")} · ` : "";
+    meta.textContent = `${sectors}${g.funder} · ${g.region} · ${g.deadline}`;
+
+    if (g.urgency) {
+      const badge = document.createElement("strong");
+      badge.className = `urgency urgency-${g.urgency}`;
+      badge.textContent = g.urgency;
+      meta.append(" ", badge);
+    }
 
     const summary = document.createElement("p");
     summary.className = "summary";

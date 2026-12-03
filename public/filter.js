@@ -1,10 +1,11 @@
 // Pure filter/sort/export helpers. No DOM.
 
-export function filterGrants(grants, { region = "", text = "", before = "", sector = "" } = {}) {
+export function filterGrants(grants, { region = "", text = "", before = "", sector = "", sectors = [] } = {}) {
   const words = text.toLowerCase().split(/\s+/).filter(Boolean);
+  const want = sectors.length ? sectors : sector ? [sector] : [];
   return grants.filter((g) => {
     if (region && g.region !== region) return false;
-    if (sector && !(g.sectors || []).includes(sector)) return false;
+    if (want.length && !want.some((s) => (g.sectors || []).includes(s))) return false;
     if (words.length) {
       const hay = [g.title, g.summary, g.funder, ...(g.sectors || [])]
         .join(" ")
@@ -30,9 +31,10 @@ export function sortGrants(grants) {
 
 export function toCSV(grants) {
   const cell = (v) => `"${String(v).replace(/"/g, '""')}"`;
-  const rows = [["title", "funder", "region", "deadline", "url"].map(cell).join(",")];
+  const rows = [["title", "funder", "region", "sectors", "deadline", "url"].map(cell).join(",")];
   for (const g of grants) {
-    rows.push([g.title, g.funder, g.region, g.deadline, g.url].map(cell).join(","));
+    const sectors = Array.isArray(g.sectors) ? g.sectors.join("; ") : "";
+    rows.push([g.title, g.funder, g.region, sectors, g.deadline, g.url].map(cell).join(","));
   }
   return rows.join("\r\n");
 }
