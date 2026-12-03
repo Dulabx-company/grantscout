@@ -1,4 +1,4 @@
-import { filterGrants, sortGrants, toCSV } from "./filter.js";
+import { filterGrants, sortGrants, toCSV, SORT_OPTIONS } from "./filter.js";
 
 const REGIONS = ["EU", "UAE", "Qatar", "Saudi Arabia", "GCC"];
 const SECTORS = []; // populated from grants.json at runtime
@@ -6,6 +6,7 @@ const SECTORS = []; // populated from grants.json at runtime
 const els = {
   region: document.querySelector("#region"),
   sector: document.querySelector("#sector"),
+  sort: document.querySelector("#sort"),
   q: document.querySelector("#q"),
   before: document.querySelector("#before"),
   results: document.querySelector("#results"),
@@ -23,9 +24,18 @@ for (const r of REGIONS) {
   els.region.append(opt);
 }
 
+// Populate the sort <select> from SORT_OPTIONS.
+for (const o of SORT_OPTIONS) {
+  const opt = document.createElement("option");
+  opt.value = o.value;
+  opt.textContent = o.label;
+  els.sort.append(opt);
+}
+
 // Reflect the URL query string into the controls.
 const params = new URLSearchParams(location.search);
 els.region.value = params.get("region") || "";
+els.sort.value = params.get("sort") || "deadline-asc";
 els.q.value = params.get("q") || "";
 els.before.value = params.get("before") || "";
 
@@ -47,16 +57,18 @@ function currentFilters() {
     sectors: selectedSectors(),
     text: els.q.value,
     before: els.before.value,
+    sort: els.sort.value,
   };
 }
 
 function syncURL() {
   const p = new URLSearchParams();
-  const { region, sectors, text, before } = currentFilters();
+  const { region, sectors, text, before, sort } = currentFilters();
   if (region) p.set("region", region);
   for (const s of sectors) p.append("sector", s);
   if (text) p.set("q", text);
   if (before) p.set("before", before);
+  if (sort && sort !== "deadline-asc") p.set("sort", sort);
   const qs = p.toString();
   history.replaceState(null, "", qs ? `?${qs}` : location.pathname);
 }
@@ -64,7 +76,8 @@ function syncURL() {
 let allGrants = [];
 
 function render() {
-  const filtered = sortGrants(filterGrants(allGrants, currentFilters()));
+  const filters = currentFilters();
+  const filtered = sortGrants(filterGrants(allGrants, filters), filters.sort);
   els.count.textContent = `${filtered.length} grants`;
   els.results.textContent = "";
 
@@ -104,9 +117,11 @@ els.region.addEventListener("change", render);
 els.sector.addEventListener("change", render);
 els.q.addEventListener("input", render);
 els.before.addEventListener("change", render);
+els.sort.addEventListener("change", render);
 
 els.export.addEventListener("click", () => {
-  const csv = toCSV(sortGrants(filterGrants(allGrants, currentFilters())));
+  const filters = currentFilters();
+  const csv = toCSV(sortGrants(filterGrants(allGrants, filters), filters.sort));
   const blob = new Blob([csv], { type: "text/csv;charset=utf-8" });
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
@@ -132,6 +147,7 @@ els.copyLink.addEventListener("click", async () => {
 function clearAllFilters() {
   els.region.value = "";
   for (const o of els.sector.options) o.selected = false;
+  els.sort.value = "deadline-asc";
   els.q.value = "";
   els.before.value = "";
   render();
