@@ -1,0 +1,11 @@
+{
+  "id": "sme-bank-agency-model",
+  "title": "SME Bank Agency Model",
+  "funder": "Small and Medium Enterprises Bank (SME Bank)",
+  "region": "Saudi Arabia",
+  "sectors": ["smes", "startups", "fintech", "e-commerce", "debt-crowdfunding"],
+  "deadline": "rolling",
+  "url": "https://www.smebank.gov.sa/en/media-center/news/small-and-medium-enterprises-bank-launches-second-phase-agency-model-target-sar-240-million-2025",
+  "summary": "SME Bank's Agency Model uses debt crowdfunding (Manafa, Lendo, Tameed) to finance SMEs. Phase 2 targets SAR 240M for 2025. Financing SAR 50K–1M, repayment up to 12 months, grace period up to 3 months. Phase 1 delivered SAR 88M+. Apply via Financing Gateway at tamweel.smebank.gov.sa.",
+  "source": "curated"
+}

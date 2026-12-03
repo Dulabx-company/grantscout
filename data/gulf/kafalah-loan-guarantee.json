@@ -1,0 +1,11 @@
+{
+  "id": "kafalah-loan-guarantee",
+  "title": "Kafalah Loan Guarantee Program",
+  "funder": "Small and Medium Enterprises Bank (SME Bank)",
+  "region": "Saudi Arabia",
+  "sectors": ["smes", "startups", "loan-guarantee", "financing"],
+  "deadline": "rolling",
+  "url": "https://www.smebank.gov.sa/en/services/programs/loan-guarantee",
+  "summary": "Kafalah provides government-backed loan guarantees up to 90% (up to SAR 15M medium, SAR 5M small, SAR 2.5M micro) via participating banks. Products: Regular, Start-Up (90% for enterprises ≤3 years), and sector-specific (Non-Profit, Entertainment, Cultural, Tourism, Export, Consulting, Dentistry). SAR 100B+ guarantees issued, 28K+ SMEs served. Apply via financiers or SME Bank Financing Gateway.",
+  "source": "curated"
+}
