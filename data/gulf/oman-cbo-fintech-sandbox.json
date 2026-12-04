@@ -1,0 +1,11 @@
+{
+  "id": "oman-cbo-fintech-sandbox",
+  "title": "CBO Fintech Regulatory Sandbox",
+  "funder": "Central Bank of Oman",
+  "region": "GCC",
+  "sectors": ["fintech", "innovation", "regulatory", "sandbox"],
+  "deadline": "rolling",
+  "url": "https://cbo.gov.om/fintechregulatorysandbox",
+  "summary": "Fintech Regulatory Sandbox (FRS) enables live testing of financial products in a controlled environment with regulator relaxations. Covers digital payments, DLT/blockchain, alternative finance, open banking. First cohort 2020. Rolling applications. Minimum 6-month testing. Registered companies with valid Commercial Registration required.",
+  "source": "curated"
+}
