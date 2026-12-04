@@ -1,0 +1,11 @@
+{
+  "id": "kuwait-national-fund-sme-financing",
+  "title": "National Fund for SME Development — SME Financing",
+  "funder": "National Fund for Small and Medium Enterprises Development",
+  "region": "GCC",
+  "sectors": ["sme", "financing", "manufacturing", "services", "commerce", "crafts", "industrial", "agricultural"],
+  "deadline": "rolling",
+  "url": "https://nationalfund.gov.kw/en/about-us/our-services/",
+  "summary": "Govt fund (Law 98/2013, KD 2bn) finances up to 80% of project capital for Kuwaiti SMEs (max KD 400k). Eligible: Kuwaiti citizens 21+, full-time, capital <= KD 500k. Covers production, services, commerce, crafts, professional (excl. real estate, stocks). One-time 2% fee, Sharia-compliant. Apply online via National Fund website.",
+  "source": "curated"
+}
