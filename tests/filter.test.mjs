@@ -1,6 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { filterGrants, sortGrants, toCSV, SORT_OPTIONS } from "../public/filter.js";
+import "./links.test.mjs";
 
 const grants = [
   {
