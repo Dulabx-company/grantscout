@@ -12,6 +12,8 @@ const els = {
   q: document.querySelector("#q"),
   before: document.querySelector("#before"),
   results: document.querySelector("#results"),
+  empty: document.querySelector("#empty"),
+  emptyClear: document.querySelector("#empty-clear"),
   count: document.querySelector("#count"),
   lastUpdated: document.querySelector("#last-updated"),
   export: document.querySelector("#export"),
@@ -83,6 +85,7 @@ function render() {
   const filtered = sortGrants(filterGrants(allGrants, filters), filters.sort);
   els.count.textContent = `${filtered.length} grants`;
   els.results.textContent = "";
+  els.empty.hidden = filtered.length > 0;
 
   for (const g of filtered) {
     const article = document.createElement("article");
@@ -164,6 +167,7 @@ function clearAllFilters() {
 }
 
 els.clearFilters.addEventListener("click", clearAllFilters);
+els.emptyClear.addEventListener("click", clearAllFilters);
 
 // Keyboard shortcuts for power users.
 // Ignore when the user is typing in an input, textarea, or select.
