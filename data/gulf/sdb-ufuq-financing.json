@@ -1,0 +1,11 @@
+{
+  "id": "sdb-ufuq-financing",
+  "title": "SDB Ufuq Financing (Afaq Financing)",
+  "funder": "Social Development Bank (SDB)",
+  "region": "Saudi Arabia",
+  "sectors": ["smes", "established-businesses", "growth-financing", "working-capital"],
+  "deadline": "rolling",
+  "url": "https://www.sdb.gov.sa/en/facilities-financing/horizon-financing",
+  "summary": "Digital financing for existing companies ≥3 years old with annual revenues SAR 3M–40M. Financing SAR 300K–10M, duration up to 60 months, grace period up to 12 months. Flexible repayment (monthly, quarterly, semi-annually, annually, or bullet). Admin fees 10%, annual service fees 3.5%. Fully digital, no branch visits. Guarantees: fines/solidarity or real estate.",
+  "source": "curated"
+}

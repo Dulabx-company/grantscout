@@ -1,0 +1,11 @@
+{
+  "id": "saudi-exim-pre-export-financing",
+  "title": "Saudi EXIM Bank Pre-Export Financing",
+  "funder": "Saudi Export-Import Bank (Saudi EXIM Bank)",
+  "region": "Saudi Arabia",
+  "sectors": ["export", "manufacturing", "trade", "working-capital", "smes"],
+  "deadline": "rolling",
+  "url": "https://www.monshaat.gov.sa/en/catalyst-listing",
+  "summary": "Short-term financing for local exporters to purchase production inputs pre-export. Up to 90% of supplier invoices. After purchase order with international buyer, Saudi EXIM disburses to suppliers. Exporter assigns export proceeds to Saudi EXIM; buyer pays Saudi EXIM which remits to exporter net of financing. All sectors eligible. Fully digital via Saudi EXIM portal.",
+  "source": "curated"
+}
