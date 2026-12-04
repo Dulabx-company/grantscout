@@ -1,6 +1,24 @@
 // Pure filter/sort/export helpers. No DOM.
 
-export function filterGrants(grants, { region = "", text = "", before = "", sector = "", sectors = [] } = {}) {
+export function isClosed(grant) {
+  return grant.deadline !== "rolling" && deadlineMs(grant.deadline) < startOfToday();
+}
+
+function startOfToday() {
+  const d = new Date();
+  d.setHours(0, 0, 0, 0);
+  return d.getTime();
+}
+
+function deadlineMs(deadline) {
+  return new Date(`${deadline}T00:00:00Z`).getTime();
+}
+
+export function daysLeftMs(deadline) {
+  return Math.ceil((deadlineMs(deadline) - startOfToday()) / 86400000);
+}
+
+export function filterGrants(grants, { region = "", text = "", before = "", sector = "", sectors = [], hideClosed = false } = {}) {
   const words = text.toLowerCase().split(/\s+/).filter(Boolean);
   const want = sectors.length ? sectors : sector ? [sector] : [];
   return grants.filter((g) => {
@@ -13,6 +31,7 @@ export function filterGrants(grants, { region = "", text = "", before = "", sect
       if (!words.every((w) => hay.includes(w))) return false;
     }
     if (before && g.deadline !== "rolling" && g.deadline > before) return false;
+    if (hideClosed && isClosed(g)) return false;
     return true;
   });
 }

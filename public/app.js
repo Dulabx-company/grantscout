@@ -19,6 +19,7 @@ const els = {
   export: document.querySelector("#export"),
   copyLink: document.querySelector("#copy-link"),
   clearFilters: document.querySelector("#clear-filters"),
+  hideClosed: document.querySelector("#hide-closed"),
 };
 
 // Populate the region <select>: All + the 5 regions.
@@ -43,6 +44,7 @@ els.region.value = params.get("region") || "";
 els.sort.value = params.get("sort") || "deadline-asc";
 els.q.value = params.get("q") || "";
 els.before.value = params.get("before") || "";
+els.hideClosed.checked = params.get("hide-closed") === "1";
 
 function selectedSectors() {
   return [...els.sector.selectedOptions].map((o) => o.value).filter(Boolean);
@@ -63,6 +65,7 @@ function currentFilters() {
     text: els.q.value,
     before: els.before.value,
     sort: els.sort.value,
+    hideClosed: els.hideClosed.checked,
   };
 }
 
@@ -74,6 +77,7 @@ function syncURL() {
   if (text) p.set("q", text);
   if (before) p.set("before", before);
   if (sort && sort !== "deadline-asc") p.set("sort", sort);
+  if (hideClosed) p.set("hide-closed", "1");
   const qs = p.toString();
   history.replaceState(null, "", qs ? `?${qs}` : location.pathname);
 }
@@ -131,6 +135,7 @@ els.sector.addEventListener("change", render);
 els.q.addEventListener("input", render);
 els.before.addEventListener("change", render);
 els.sort.addEventListener("change", render);
+els.hideClosed.addEventListener("change", render);
 
 els.export.addEventListener("click", () => {
   const filters = currentFilters();
@@ -163,6 +168,7 @@ function clearAllFilters() {
   els.sort.value = "deadline-asc";
   els.q.value = "";
   els.before.value = "";
+  els.hideClosed.checked = false;
   render();
 }
 
