@@ -234,3 +234,22 @@ def test_main_writes_last_updated_file(tmp_path, monkeypatch):
 
     content = (public / "last-updated.txt").read_text(encoding="utf-8")
     assert content == "2026-12-01T12:00:00Z"
+
+
+def test_atom_feed_custom_title_and_url():
+    entries = [{**BASE_ENTRY, "id": "e1", "title": "EU Grant", "region": "EU"}]
+    feed = build.atom_feed(entries, "EU grants only", "https://example.com/eu.xml", UPDATED)
+    assert "EU grants only" in feed
+    assert "feed-eu.xml" not in feed
+    assert "https://example.com/eu.xml" in feed
+    doc = xml.dom.minidom.parseString(feed.encode("utf-8"))
+    ns_entries = doc.getElementsByTagNameNS(build.ATOM, "entry")
+    assert len(ns_entries) == 1
+
+
+def test_atom_feed_escapes_special_chars():
+    entries = [{**BASE_ENTRY, "id": "x", "title": "A & B <c>", "url": "https://ex.org?a=1&b=2"}]
+    feed = build.atom_feed(entries, "Test", "https://ex.org/feed.xml", UPDATED)
+    assert "&amp;" in feed
+    assert "&lt;c&gt;" in feed
+    assert "<script>" not in feed

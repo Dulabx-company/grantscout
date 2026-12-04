@@ -38,6 +38,9 @@ button:hover{border-color:var(--accent)}
 .days-left-closed{background:#1a1a2e;color:#8a97ad;border:1px solid #223}
 footer{color:var(--muted);font-size:.85rem;padding-top:2rem}
 .last-updated{color:var(--muted);font-size:.8rem;margin-left:1rem}
+.region-feeds{font-size:.8rem;color:var(--muted)}
+.region-feeds a{color:var(--accent);margin-left:.3rem;text-decoration:none}
+.region-feeds a:hover{text-decoration:underline}
 .by img.brand{vertical-align:middle;border-radius:4px}
 </style>
 </head>
@@ -71,7 +74,8 @@ footer{color:var(--muted);font-size:.85rem;padding-top:2rem}
     <button id="export" type="button" title="Export CSV (press E)">Export CSV</button>
     <button id="copy-link" type="button" title="Copy current filter link (press C)">Copy link</button>
     <button id="clear-filters" type="button" title="Clear all filters (press Escape)">Clear filters</button>
-    <a href="feed.xml">Follow the Atom feed</a>
+    <a href="feed.xml">Atom feed</a>
+    <span id="region-feeds"></span>
   </div>
   <div id="results"></div>
 </main>
