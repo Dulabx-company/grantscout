@@ -1,5 +1,6 @@
 import { filterGrants, sortGrants, toCSV, SORT_OPTIONS } from "./filter.js";
 import { daysLeft } from "./daysleft.js";
+import { openInNewTab } from "./links.js";
 
 const REGIONS = ["EU", "UAE", "Qatar", "Saudi Arabia", "GCC", "Bahrain", "Kuwait", "Oman"];
 const SECTORS = []; // populated from grants.json at runtime
@@ -89,8 +90,7 @@ function render() {
 
     const a = document.createElement("a");
     a.href = g.url;
-    a.target = "_blank";
-    a.rel = "noopener";
+    openInNewTab(a);
     a.textContent = g.title;
 
     const meta = document.createElement("p");
