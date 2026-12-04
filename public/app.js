@@ -11,6 +11,7 @@ const els = {
   before: document.querySelector("#before"),
   results: document.querySelector("#results"),
   count: document.querySelector("#count"),
+  lastUpdated: document.querySelector("#last-updated"),
   export: document.querySelector("#export"),
   copyLink: document.querySelector("#copy-link"),
   clearFilters: document.querySelector("#clear-filters"),
@@ -175,4 +176,23 @@ fetch("grants.json")
   .catch(() => {
     els.count.textContent = "";
     els.results.textContent = "Could not load grants.";
+  });
+
+// Fetch and display the last-updated timestamp.
+fetch("last-updated.txt")
+  .then((res) => {
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return res.text();
+  })
+  .then((ts) => {
+    const d = new Date(ts.trim());
+    if (!isNaN(d.getTime())) {
+      els.lastUpdated.textContent = `Last updated: ${d.toLocaleString(undefined, {
+        dateStyle: "medium",
+        timeStyle: "short",
+      })} UTC`;
+    }
+  })
+  .catch(() => {
+    // Silently ignore if the file is missing or unparsable.
   });
