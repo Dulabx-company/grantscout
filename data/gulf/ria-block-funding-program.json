@@ -1,0 +1,11 @@
+{
+  "id": "ria-block-funding-program",
+  "title": "Block Funding Program",
+  "funder": "Research and Innovation Authority (RIA)",
+  "region": "Oman",
+  "sectors": ["research", "grants", "graduate-research", "undergraduate-research", "academia"],
+  "deadline": "rolling",
+  "url": "https://orp.moheri.gov.om/section/research?id=block_funding_program",
+  "summary": "RIA Block Funding Program enhances Omani research production through three sub-programmes: Research Grants (RG), Graduate Research Grants (GRG), and Undergraduate Research Grants (URG). Guidelines available in Arabic and English. Supports research across scientific, social, economic, and cultural fields aligned with Oman Vision 2040.",
+  "source": "curated"
+}
