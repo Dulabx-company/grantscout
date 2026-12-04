@@ -1,16 +1,18 @@
 {
   "id": "interreg-germany-poland-cross-border-2026",
-  "title": "Interreg Germany\u2013Poland Cross-Border Programme 2026",
-  "funder": "Interreg VA Germany\u2013Poland / ERDF",
+  "title": "Interreg VI-A Mecklenburg-Vorpommern / Brandenburg / Poland — Calls 6 and 8",
+  "funder": "Interreg VI-A Mecklenburg-Vorpommern / Brandenburg / Polska 2021-2027",
   "region": "EU",
   "sectors": [
     "cross-border-cooperation",
     "climate",
     "innovation",
-    "biodiversity"
+    "biodiversity",
+    "education",
+    "culture"
   ],
-  "deadline": "rolling",
-  "url": "https://interreg.eu/calls-for-projects/interreg-germanymecklenburg-western-pomeraniabrandenburg-poland-call-for-projects-is-open",
-  "summary": "EUR 23.96M ERDF for priorities 2 and 3: climate adaptation, clean energy, biodiversity conservation, and cross-border innovation between Mecklenburg-Vorpommern, Brandenburg and Poland.",
+  "deadline": "2026-11-30",
+  "url": "https://www.interreg6a.net/calls/",
+  "summary": "Calls 6 and 8 for regular projects close 30 November 2026, 16:00. Call 6 funds Priority 2 (RSO2.4 climate adaptation, RSO2.7 nature and biodiversity, about EUR 3.98M) and Priority 3 (RSO4.2 education, about EUR 5.05M). Call 8 funds Priority 1 (RSO1.1 research and innovation), Priority 3 (RSO4.6 culture and sustainable tourism) and Priority 4 (RSO6.1 cooperation capacity, about EUR 2.94M).",
   "source": "curated"
 }
