@@ -36,6 +36,8 @@ button:hover{border-color:var(--accent)}
 .days-left-critical{background:#3a1220;color:#ff8fa3}
 .days-left-urgent{background:#3a2a12;color:#ffcf7a}
 .days-left-closed{background:#1a1a2e;color:#8a97ad;border:1px solid #223}
+#empty{background:var(--surface);border-left:3px solid var(--accent);border-radius:8px;padding:1rem;margin-bottom:.8rem}
+.empty-msg{margin:0 0 .5rem;color:var(--muted)}
 footer{color:var(--muted);font-size:.85rem;padding-top:2rem}
 .last-updated{color:var(--muted);font-size:.8rem;margin-left:1rem}
 .region-feeds{font-size:.8rem;color:var(--muted)}
@@ -76,6 +78,10 @@ footer{color:var(--muted);font-size:.85rem;padding-top:2rem}
     <button id="clear-filters" type="button" title="Clear all filters (press Escape)">Clear filters</button>
     <a href="feed.xml">Atom feed</a>
     <span id="region-feeds"></span>
+  </div>
+  <div id="empty" hidden>
+    <p class="empty-msg">No grants to show. Adjust your filters or clear them.</p>
+    <button id="empty-clear" type="button">Clear filters and show all grants</button>
   </div>
   <div id="results"></div>
 </main>
