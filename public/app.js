@@ -156,6 +156,47 @@ function clearAllFilters() {
 
 els.clearFilters.addEventListener("click", clearAllFilters);
 
+// Keyboard shortcuts for power users.
+// Ignore when the user is typing in an input, textarea, or select.
+function isTypingTarget(el) {
+  return (
+    el.tagName === "INPUT" ||
+    el.tagName === "TEXTAREA" ||
+    el.tagName === "SELECT" ||
+    el.isContentEditable
+  );
+}
+
+document.addEventListener("keydown", (e) => {
+  if (isTypingTarget(e.target)) return;
+
+  switch (e.key) {
+    case "/": {
+      e.preventDefault();
+      els.q.focus();
+      els.q.select();
+      break;
+    }
+    case "Escape": {
+      e.preventDefault();
+      clearAllFilters();
+      break;
+    }
+    case "e":
+    case "E": {
+      e.preventDefault();
+      els.export.click();
+      break;
+    }
+    case "c":
+    case "C": {
+      e.preventDefault();
+      els.copyLink.click();
+      break;
+    }
+  }
+});
+
 fetch("grants.json")
   .then((res) => {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
