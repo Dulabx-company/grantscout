@@ -33,6 +33,7 @@ button:hover{border-color:var(--accent)}
 .urgency-critical{background:#3a1220;color:#ff8fa3;border:1px solid #ff8fa3}
 .urgency-urgent{background:#3a2a12;color:#ffcf7a;border:1px solid #ffcf7a}
 footer{color:var(--muted);font-size:.85rem;padding-top:2rem}
+.last-updated{color:var(--muted);font-size:.8rem;margin-left:1rem}
 .by img.brand{vertical-align:middle;border-radius:4px}
 </style>
 </head>
@@ -62,6 +63,7 @@ footer{color:var(--muted);font-size:.85rem;padding-top:2rem}
   </div>
   <div class="bar">
     <span id="count"></span>
+    <span id="last-updated" class="last-updated" aria-live="polite"></span>
     <button id="export" type="button">Export CSV</button>
     <button id="copy-link" type="button" title="Copy current filter link">Copy link</button>
     <button id="clear-filters" type="button" title="Clear all filters">Clear filters</button>

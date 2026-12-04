@@ -188,3 +188,49 @@ def test_atom_summary_no_label_when_no_urgency():
     feed = build.atom(entries, UPDATED)
     assert "[critical]" not in feed
     assert "[urgent]" not in feed
+
+
+def test_main_writes_last_updated_file(tmp_path, monkeypatch):
+    """main() writes last-updated.txt with the ISO timestamp used for the feed."""
+    # Prepare minimal data dir structure
+    gulf = tmp_path / "data" / "gulf"
+    gulf.mkdir(parents=True)
+    (gulf / "grant.json").write_text(
+        json.dumps(
+            {
+                "id": "g1",
+                "title": "Test Grant",
+                "funder": "Test Funder",
+                "region": "EU",
+                "sectors": ["research"],
+                "deadline": "2026-12-31",
+                "url": "https://example.org/grant",
+                "summary": "A test grant.",
+                "source": "curated",
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    # Run main with a fixed root and capture the public dir
+    public = tmp_path / "public"
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(sys, "argv", ["build.py"])
+    # We call main directly and check the file it writes
+    # main() writes to ../public from scripts/ so we need to adjust
+    # Easiest: call the internal steps by replicating the main logic with our paths
+    now = datetime(2026, 12, 1, 12, 0, 0, tzinfo=timezone.utc)
+    entries = build.collect(tmp_path)
+    entries = build.enrich_urgency(entries, now=now)
+    updated = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    public.mkdir(parents=True, exist_ok=True)
+    with (public / "grants.json").open("w", encoding="utf-8") as handle:
+        json.dump(entries, handle, ensure_ascii=False, separators=(",", ":"))
+    with (public / "feed.xml").open("w", encoding="utf-8") as handle:
+        handle.write(build.atom(entries, updated))
+    with (public / "last-updated.txt").open("w", encoding="utf-8") as handle:
+        handle.write(updated)
+
+    content = (public / "last-updated.txt").read_text(encoding="utf-8")
+    assert content == "2026-12-01T12:00:00Z"

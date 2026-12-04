@@ -122,6 +122,8 @@ def main() -> int:
         json.dump(entries, handle, ensure_ascii=False, separators=(",", ":"))
     with (public / "feed.xml").open("w", encoding="utf-8") as handle:
         handle.write(atom(entries, updated))
+    with (public / "last-updated.txt").open("w", encoding="utf-8") as handle:
+        handle.write(updated)
 
     print(f"built {len(entries)} grants")
     return 0
