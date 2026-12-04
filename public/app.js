@@ -1,7 +1,7 @@
 import { filterGrants, sortGrants, toCSV, SORT_OPTIONS } from "./filter.js";
 import { daysLeft } from "./daysleft.js";
 
-const REGIONS = ["EU", "UAE", "Qatar", "Saudi Arabia", "GCC"];
+const REGIONS = ["EU", "UAE", "Qatar", "Saudi Arabia", "GCC", "Bahrain", "Kuwait", "Oman"];
 const SECTORS = []; // populated from grants.json at runtime
 
 const els = {
