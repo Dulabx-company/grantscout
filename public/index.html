@@ -18,6 +18,7 @@ header .by a{color:var(--accent)}
 .notice{background:var(--surface);border-left:3px solid var(--accent);padding:.6rem .8rem;color:var(--muted);font-size:.9rem;margin:.5rem 0 1rem}
 .controls{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1rem}
 .controls label{display:flex;flex-direction:column;font-size:.8rem;color:var(--muted);gap:.25rem}
+.controls label.check{flex-direction:row;align-items:center;gap:.4rem;align-self:end;padding:.4rem 0}
 input,select,button{font:inherit;background:var(--surface);color:var(--text);border:1px solid #223;border-radius:6px;padding:.4rem .5rem}
 button{cursor:pointer}
 button:hover{border-color:var(--accent)}
@@ -68,6 +69,9 @@ footer{color:var(--muted);font-size:.85rem;padding-top:2rem}
     </label>
     <label>Deadline before
       <input id="before" type="date">
+    </label>
+    <label class="check">
+      <input id="hide-closed" type="checkbox"> Hide closed grants
     </label>
   </div>
   <div class="bar">
