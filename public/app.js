@@ -246,3 +246,28 @@ fetch("last-updated.txt")
   .catch(() => {
     // Silently ignore if the file is missing or unparsable.
   });
+
+// Fetch and display per-region Atom feed links.
+fetch("feeds.json")
+  .then((res) => {
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return res.json();
+  })
+  .then((map) => {
+    const container = document.getElementById("region-feeds");
+    if (!container || Object.keys(map).length === 0) return;
+    const span = document.createElement("span");
+    span.className = "region-feeds";
+    span.textContent = "Region feeds:";
+    for (const [region, filename] of Object.entries(map).sort()) {
+      const a = document.createElement("a");
+      a.href = filename;
+      a.title = `Atom feed for ${region} grants`;
+      a.textContent = region;
+      span.append(a);
+    }
+    container.append(span);
+  })
+  .catch(() => {
+    // Silently ignore if feeds.json is missing.
+  });

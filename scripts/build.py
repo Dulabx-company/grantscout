@@ -87,12 +87,21 @@ def enrich_urgency(entries: list[dict], now: datetime | None = None) -> list[dic
 
 def atom(entries, updated: str) -> str:
     """Return an Atom 1.0 feed as a UTF-8 string with XML declaration."""
+    return _atom_feed(entries, "GrantScout — open grants", FEED_URL, updated)
+
+
+def atom_feed(entries, title: str, feed_url: str, updated: str) -> str:
+    """Return a custom Atom 1.0 feed (e.g. per-region)."""
+    return _atom_feed(entries, title, feed_url, updated)
+
+
+def _atom_feed(entries, title: str, feed_url: str, updated: str) -> str:
     ET.register_namespace("", ATOM)
     root = ET.Element(f"{{{ATOM}}}feed")
-    ET.SubElement(root, f"{{{ATOM}}}title").text = "GrantScout — open grants"
+    ET.SubElement(root, f"{{{ATOM}}}title").text = title
     ET.SubElement(root, f"{{{ATOM}}}id").text = SITE
     ET.SubElement(root, f"{{{ATOM}}}updated").text = updated
-    ET.SubElement(root, f"{{{ATOM}}}link", {"href": FEED_URL, "rel": "self"})
+    ET.SubElement(root, f"{{{ATOM}}}link", {"href": feed_url, "rel": "self"})
 
     for entry in sorted(entries, key=sort_key)[:MAX_ENTRIES]:
         url = entry["url"]
@@ -125,6 +134,27 @@ def main() -> int:
         json.dump(entries, handle, ensure_ascii=False, separators=(",", ":"))
     with (public / "feed.xml").open("w", encoding="utf-8") as handle:
         handle.write(atom(entries, updated))
+
+    # Per-region feeds.
+    from collections import Counter
+    region_counts = Counter(e["region"] for e in entries)
+    region_entries: dict[str, list[dict]] = {}
+    for e in entries:
+        region_entries.setdefault(e["region"], []).append(e)
+
+    region_feed_map: dict[str, str] = {}
+    for region, region_entries_list in sorted(region_entries.items()):
+        safe_region = region.replace(" ", "-").lower()
+        filename = f"feed-{safe_region}.xml"
+        url = SITE + filename
+        region_feed_map[region] = filename
+        with (public / filename).open("w", encoding="utf-8") as handle:
+            handle.write(atom_feed(region_entries_list, f"GrantScout — {region} grants", url, updated))
+
+    # Write a JSON map of region -> feed filename for the UI.
+    with (public / "feeds.json").open("w", encoding="utf-8") as handle:
+        json.dump(region_feed_map, handle, ensure_ascii=False, separators=(",", ":"))
+
     with (public / "last-updated.txt").open("w", encoding="utf-8") as handle:
         handle.write(updated)
 
