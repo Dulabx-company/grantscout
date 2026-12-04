@@ -1,0 +1,11 @@
+{
+  "id": "sme-bank-revolving-credit",
+  "title": "SME Bank Revolving Credit Facility Financing",
+  "funder": "Small and Medium Enterprises Bank (SME Bank)",
+  "region": "Saudi Arabia",
+  "sectors": ["smes", "startups", "working-capital", "short-term-financing"],
+  "deadline": "rolling",
+  "url": "https://www.monshaat.gov.sa/en/catalyst-listing",
+  "summary": "Short-term revolving credit facility for SMEs allowing businesses to reuse financing within the approved credit limit after repayment throughout the year. Targets Operations & Growth stage SMEs across all activities. Apply via SME Bank's Financing Gateway at tamweel.smebank.gov.sa.",
+  "source": "curated"
+}

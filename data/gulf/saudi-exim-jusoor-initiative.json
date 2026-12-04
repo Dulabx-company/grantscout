@@ -1,0 +1,11 @@
+{
+  "id": "saudi-exim-jusoor-initiative",
+  "title": "Saudi EXIM Bank Jusoor Initiative (Bridges Initiative)",
+  "funder": "Saudi Export-Import Bank (Saudi EXIM Bank)",
+  "region": "Saudi Arabia",
+  "sectors": ["import", "manufacturing", "supply-chain", "trade-credit-insurance", "industrial"],
+  "deadline": "rolling",
+  "url": "https://saudiexim.gov.sa/en/Services/Pages/Jusoor.aspx",
+  "summary": "Strategic initiative for manufacturers to access global supply chain financing via trade credit insurance. Reinsurance with 70+ countries' ECAs/insurers. Manufacturer submits form to Saudi EXIM; supplier's ECA insures; Saudi EXIM reinsures. Covers raw materials, equipment, capital goods for strategic industries (mining, automotive, aviation, renewables). All sectors except crude oil.",
+  "source": "curated"
+}
