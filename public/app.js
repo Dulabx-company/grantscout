@@ -1,4 +1,5 @@
 import { filterGrants, sortGrants, toCSV, SORT_OPTIONS } from "./filter.js";
+import { daysLeft } from "./daysleft.js";
 
 const REGIONS = ["EU", "UAE", "Qatar", "Saudi Arabia", "GCC"];
 const SECTORS = []; // populated from grants.json at runtime
@@ -96,6 +97,14 @@ function render() {
     meta.className = "meta";
     const sectors = g.sectors && g.sectors.length ? `${g.sectors.join(" · ")} · ` : "";
     meta.textContent = `${sectors}${g.funder} · ${g.region} · ${g.deadline}`;
+
+    const dl = daysLeft(g.deadline);
+    if (dl) {
+      const span = document.createElement("span");
+      span.className = `days-left days-left-${dl.cls}`;
+      span.textContent = dl.text;
+      meta.append(" ", span);
+    }
 
     if (g.urgency) {
       const badge = document.createElement("strong");
