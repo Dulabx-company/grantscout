@@ -51,12 +51,13 @@ def sort_key(e):
 
 
 def enrich_urgency(entries: list[dict], now: datetime | None = None) -> list[dict]:
-    """Add urgency labels to entries with near-term deadlines.
+    """Add urgency labels to entries with near-term deadlines. Exclude past-deadline entries.
 
     For each non-rolling entry, compute days until deadline.
     - critical: <= 3 days remaining
     - urgent:   <= 7 days remaining
     - (none):   > 7 days or rolling
+    Past-deadline entries are dropped from the output.
     """
     if now is None:
         now = datetime.now(timezone.utc)
@@ -72,6 +73,8 @@ def enrich_urgency(entries: list[dict], now: datetime | None = None) -> list[dic
             enriched.append(entry)
             continue
         delta = (deadline_date - now).days
+        if delta < 0:
+            continue  # drop past-deadline entries
         if delta <= 3:
             new_entry = {**entry, "urgency": "critical"}
         elif delta <= 7:
