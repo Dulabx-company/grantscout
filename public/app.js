@@ -281,3 +281,28 @@ fetch("feeds.json")
   .catch(() => {
     // Silently ignore if feeds.json is missing.
   });
+
+// Fetch and display per-sector Atom feed links.
+fetch("sector-feeds.json")
+  .then((res) => {
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return res.json();
+  })
+  .then((map) => {
+    const container = document.getElementById("sector-feeds");
+    if (!container || Object.keys(map).length === 0) return;
+    const span = document.createElement("span");
+    span.className = "sector-feeds";
+    span.textContent = "Sector feeds:";
+    for (const [sector, filename] of Object.entries(map).sort()) {
+      const a = document.createElement("a");
+      a.href = filename;
+      a.title = `Atom feed for ${sector} grants`;
+      a.textContent = sector;
+      span.append(a);
+    }
+    container.append(span);
+  })
+  .catch(() => {
+    // Silently ignore if sector-feeds.json is missing.
+  });

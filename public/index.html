@@ -41,9 +41,9 @@ button:hover{border-color:var(--accent)}
 .empty-msg{margin:0 0 .5rem;color:var(--muted)}
 footer{color:var(--muted);font-size:.85rem;padding-top:2rem}
 .last-updated{color:var(--muted);font-size:.8rem;margin-left:1rem}
-.region-feeds{font-size:.8rem;color:var(--muted)}
-.region-feeds a{color:var(--accent);margin-left:.3rem;text-decoration:none}
-.region-feeds a:hover{text-decoration:underline}
+.region-feeds,.sector-feeds{font-size:.8rem;color:var(--muted)}
+.region-feeds a,.sector-feeds a{color:var(--accent);margin-left:.3rem;text-decoration:none}
+.region-feeds a:hover,.sector-feeds a:hover{text-decoration:underline}
 .by img.brand{vertical-align:middle;border-radius:4px}
 </style>
 </head>
@@ -82,6 +82,7 @@ footer{color:var(--muted);font-size:.85rem;padding-top:2rem}
     <button id="clear-filters" type="button" title="Clear all filters (press Escape)">Clear filters</button>
     <a href="feed.xml">Atom feed</a>
     <span id="region-feeds"></span>
+    <span id="sector-feeds"></span>
   </div>
   <div id="empty" hidden>
     <p class="empty-msg">No grants to show. Adjust your filters or clear them.</p>
