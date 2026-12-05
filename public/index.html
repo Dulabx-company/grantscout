@@ -41,6 +41,7 @@ button:hover{border-color:var(--accent)}
 .empty-msg{margin:0 0 .5rem;color:var(--muted)}
 footer{color:var(--muted);font-size:.85rem;padding-top:2rem}
 .last-updated{color:var(--muted);font-size:.8rem;margin-left:1rem}
+.hint{font-size:.8rem;color:var(--muted);margin-top:.25rem}
 .region-feeds,.sector-feeds{font-size:.8rem;color:var(--muted)}
 .region-feeds a,.sector-feeds a{color:var(--accent);margin-left:.3rem;text-decoration:none}
 .region-feeds a:hover,.sector-feeds a:hover{text-decoration:underline}
@@ -62,7 +63,8 @@ footer{color:var(--muted);font-size:.85rem;padding-top:2rem}
       <select id="sort"></select>
     </label>
     <label>Sectors (hold Cmd/Ctrl to pick several)
-      <select id="sector" multiple size="4"></select>
+      <select id="sector" multiple size="10"></select>
+      <span id="sector-count" class="hint" aria-live="polite"></span>
     </label>
     <label>Search
       <input id="q" type="search" placeholder="keyword… (press / to focus)">
