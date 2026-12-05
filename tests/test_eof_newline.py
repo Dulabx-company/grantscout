@@ -1,11 +1,10 @@
-"""Every published data file must end with a trailing newline.
+"""Every published data file and test file must end with a trailing newline.
 
 A missing final newline breaks POSIX-line tooling (grep, wc, diff --stat) and
-made the raw files on the origin look unparsed. This guards all data dirs,
-not just the ones that regressed.
+made the raw files on the origin look unparsed. This guards all data dirs and
+the test suite itself, not just the ones that regressed.
 """
 
-import sys
 from pathlib import Path
 
 ROOT = Path(__file__).parent.parent
@@ -16,6 +15,12 @@ def all_data_files():
     files = []
     for directory in DATA_DIRS:
         files.extend(sorted(directory.glob("*.json")))
+    return files
+
+
+def all_test_files():
+    files = sorted((ROOT / "tests").glob("*.py"))
+    files.extend(sorted((ROOT / "tests").glob("*.mjs")))
     return files
 
 
@@ -32,3 +37,11 @@ def test_data_files_are_json_parseable():
 
     for path in all_data_files():
         json.loads(path.read_text(encoding="utf-8"))
+
+
+def test_test_files_end_with_newline():
+    offenders = []
+    for path in all_test_files():
+        if not path.read_bytes().endswith(b"\n"):
+            offenders.append(str(path.relative_to(ROOT)))
+    assert not offenders, f"missing trailing newline: {', '.join(offenders)}"

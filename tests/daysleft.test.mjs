@@ -87,3 +87,4 @@ test("daysLeft handles single day correctly", () => {
     assert.equal(r.text, "1 day left");
   });
 });
+
