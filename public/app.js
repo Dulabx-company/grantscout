@@ -128,6 +128,14 @@ function render() {
     els.results.append(article);
   }
   syncURL();
+
+  // Announce how many sectors are selected, live, so keyboard users
+  // holding Cmd/Ctrl always know how much they have picked.
+  const sc = document.getElementById("sector-count");
+  if (sc) {
+    const sel = selectedSectors().length;
+    sc.textContent = sel ? `${sel} selected` : "";
+  }
 }
 
 els.region.addEventListener("change", render);
