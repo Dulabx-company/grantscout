@@ -253,3 +253,69 @@ def test_atom_feed_escapes_special_chars():
     assert "&amp;" in feed
     assert "&lt;c&gt;" in feed
     assert "<script>" not in feed
+
+
+# ---- sector feed tests ----
+
+def entry_with_sectors(sector_id: str, sectors: list[str]) -> dict:
+    return {**BASE_ENTRY, "id": sector_id, "title": f"Grant {sector_id}", "sectors": sectors}
+
+
+def test_sector_feed_map_requires_two_grants(tmp_path):
+    entries = [
+        entry_with_sectors("a", ["research"]),
+        entry_with_sectors("b", ["research"]),
+        entry_with_sectors("c", ["solo"]),
+    ]
+    assert build.sector_feed_map(entries) == {"research": "feed-sector-research.xml"}
+
+
+def test_sector_feed_map_case_folds_and_slugs():
+    entries = [
+        entry_with_sectors("a", ["AI"]),
+        entry_with_sectors("b", ["ai"]),
+        entry_with_sectors("c", ["Food Tech"]),
+        entry_with_sectors("d", ["food tech"]),
+    ]
+    assert build.sector_feed_map(entries) == {
+        "ai": "feed-sector-ai.xml",
+        "food tech": "feed-sector-food-tech.xml",
+    }
+
+
+def test_sector_feed_map_skips_blank_sectors():
+    entries = [
+        entry_with_sectors("a", ["", "  "]),
+        entry_with_sectors("b", [""]),
+    ]
+    assert build.sector_feed_map(entries) == {}
+
+
+def test_sector_feeds_writes_one_feed_per_sector(tmp_path):
+    entries = [
+        entry_with_sectors("a", ["research", "ai"]),
+        entry_with_sectors("b", ["AI"]),
+        entry_with_sectors("c", ["research"]),
+        entry_with_sectors("d", ["solo"]),
+    ]
+    feed_map = build.sector_feeds(entries, tmp_path, UPDATED)
+
+    assert feed_map == {"ai": "feed-sector-ai.xml", "research": "feed-sector-research.xml"}
+    ai_feed = (tmp_path / "feed-sector-ai.xml").read_text(encoding="utf-8")
+    research_feed = (tmp_path / "feed-sector-research.xml").read_text(encoding="utf-8")
+
+    doc = xml.dom.minidom.parseString(ai_feed.encode("utf-8"))
+    titles = [n.firstChild.data for n in doc.getElementsByTagNameNS(build.ATOM, "title")]
+    assert "GrantScout — ai grants" in titles
+    entries_out = doc.getElementsByTagNameNS(build.ATOM, "entry")
+    assert len(entries_out) == 2
+
+    assert "GrantScout — research grants" in research_feed
+    # No feed for the singleton sector.
+    assert not (tmp_path / "feed-sector-solo.xml").exists()
+
+
+def test_sector_feeds_empty_when_no_qualifying_sector(tmp_path):
+    entries = [entry_with_sectors("a", ["solo"])]
+    assert build.sector_feeds(entries, tmp_path, UPDATED) == {}
+    assert list(tmp_path.iterdir()) == []

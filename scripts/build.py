@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import json
+import re
 import sys
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -95,6 +96,43 @@ def atom_feed(entries, title: str, feed_url: str, updated: str) -> str:
     return _atom_feed(entries, title, feed_url, updated)
 
 
+def sector_feed_map(entries: list[dict]) -> dict[str, str]:
+    """Map sector key -> feed filename for sectors with 2+ grants.
+
+    Sector keys are case-folded and trimmed so 'AI' and 'ai' share one feed.
+    Singleton sectors are skipped; the feed filename slug keeps only
+    lowercase alphanumerics and hyphens.
+    """
+    keys: dict[str, int] = {}
+    for entry in entries:
+        for sector in entry.get("sectors", []):
+            key = sector.strip().lower()
+            if key:
+                keys[key] = keys.get(key, 0) + 1
+    return {
+        key: f"feed-sector-{re.sub(r'[^a-z0-9]+', '-', key).strip('-')}.xml"
+        for key, count in keys.items()
+        if count >= 2
+    }
+
+
+def sector_feeds(entries: list[dict], public: Path, updated: str) -> dict[str, str]:
+    """Write one Atom feed per sector listed in sector_feed_map; return the map."""
+    feed_map = sector_feed_map(entries)
+    for key, filename in sorted(feed_map.items()):
+        sector_entries = [e for e in entries if key in [s.strip().lower() for s in e.get("sectors", [])]]
+        with (public / filename).open("w", encoding="utf-8") as handle:
+            handle.write(
+                atom_feed(
+                    sector_entries,
+                    f"GrantScout — {key} grants",
+                    SITE + filename,
+                    updated,
+                )
+            )
+    return feed_map
+
+
 def _atom_feed(entries, title: str, feed_url: str, updated: str) -> str:
     ET.register_namespace("", ATOM)
     root = ET.Element(f"{{{ATOM}}}feed")
@@ -154,6 +192,11 @@ def main() -> int:
     # Write a JSON map of region -> feed filename for the UI.
     with (public / "feeds.json").open("w", encoding="utf-8") as handle:
         json.dump(region_feed_map, handle, ensure_ascii=False, separators=(",", ":"))
+
+    # Per-sector Atom feeds (sectors with 2+ grants) plus the UI map.
+    sector_feed_map = sector_feeds(entries, public, updated)
+    with (public / "sector-feeds.json").open("w", encoding="utf-8") as handle:
+        json.dump(sector_feed_map, handle, ensure_ascii=False, separators=(",", ":"))
 
     with (public / "last-updated.txt").open("w", encoding="utf-8") as handle:
         handle.write(updated)
