@@ -114,6 +114,7 @@ test("CSV quoting doubles inner quotes and escapes commas", () => {
 
 test("SORT_OPTIONS exports all sort modes", () => {
   assert.deepEqual(SORT_OPTIONS.map((o) => o.value), [
+    "closing-soon",
     "deadline-asc",
     "deadline-desc",
     "funder",
@@ -121,6 +122,53 @@ test("SORT_OPTIONS exports all sort modes", () => {
     "region",
   ]);
   assert.ok(SORT_OPTIONS.every((o) => o.label && typeof o.label === "string"));
+});
+
+test("sortGrants closing-soon puts open grants first by deadline, then rolling, then closed", () => {
+  const today = new Date();
+  const todayStr = today.toISOString().slice(0, 10);
+  const tomorrow = new Date(today);
+  tomorrow.setDate(tomorrow.getDate() + 1);
+  const tomorrowStr = tomorrow.toISOString().slice(0, 10);
+  const nextMonth = new Date(today);
+  nextMonth.setDate(nextMonth.getDate() + 31);
+  const nextMonthStr = nextMonth.toISOString().slice(0, 10);
+  const yesterday = new Date(today);
+  yesterday.setDate(yesterday.getDate() - 1);
+  const yesterdayStr = yesterday.toISOString().slice(0, 10);
+
+  const grants = [
+    { title: "Open Soon", deadline: tomorrowStr },
+    { title: "Open Later", deadline: nextMonthStr },
+    { title: "Rolling", deadline: "rolling" },
+    { title: "Closed", deadline: yesterdayStr },
+  ];
+  const out = sortGrants(grants, "closing-soon").map((g) => g.title);
+  assert.deepEqual(out, ["Open Soon", "Open Later", "Rolling", "Closed"]);
+});
+
+test("sortGrants closing-soon keeps alphabetical title order as tie-breaker", () => {
+  const today = new Date();
+  const todayStr = today.toISOString().slice(0, 10);
+  const grants = [
+    { title: "Zebra", deadline: todayStr },
+    { title: "Alpha", deadline: todayStr },
+  ];
+  const out = sortGrants(grants, "closing-soon").map((g) => g.title);
+  assert.deepEqual(out, ["Alpha", "Zebra"]);
+});
+
+test("sortGrants closing-soon treats rolling and closed correctly", () => {
+  const today = new Date();
+  const todayStr = today.toISOString().slice(0, 10);
+  const grants = [
+    { title: "Rolling A", deadline: "rolling" },
+    { title: "Rolling B", deadline: "rolling" },
+    { title: "Closed A", deadline: "2020-01-01" },
+    { title: "Closed B", deadline: "2020-01-01" },
+  ];
+  const out = sortGrants(grants, "closing-soon").map((g) => g.title);
+  assert.deepEqual(out, ["Rolling A", "Rolling B", "Closed A", "Closed B"]);
 });
 
 test("sortGrants deadline-asc puts rolling last, then by deadline, then title", () => {

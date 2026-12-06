@@ -36,6 +36,7 @@ export function filterGrants(grants, { region = "", text = "", before = "", sect
 }
 
 export const SORT_OPTIONS = [
+  { value: "closing-soon", label: "Closing soonest (open first)" },
   { value: "deadline-asc", label: "Soonest deadline first" },
   { value: "deadline-desc", label: "Latest deadline first" },
   { value: "funder", label: "Funder (A–Z)" },
@@ -46,6 +47,20 @@ export const SORT_OPTIONS = [
 export function sortGrants(grants, sort = "deadline-asc") {
   return [...grants].sort((a, b) => {
     switch (sort) {
+      case "closing-soon": {
+        // Open grants by soonest deadline; closed grants sink to the bottom,
+        // and rolling (never-closing) grants sit between them.
+        const ac = isClosed(a);
+        const bc = isClosed(b);
+        if (ac !== bc) return ac ? 1 : -1;
+        const ar = a.deadline === "rolling";
+        const br = b.deadline === "rolling";
+        if (ac && ar && br) return a.title.localeCompare(b.title);
+        if (ar) return 1;
+        if (br) return -1;
+        if (a.deadline !== b.deadline) return a.deadline < b.deadline ? -1 : 1;
+        return a.title.localeCompare(b.title);
+      }
       case "deadline-desc": {
         const ar = a.deadline === "rolling";
         const br = b.deadline === "rolling";
