@@ -86,3 +86,20 @@ export function toCSV(grants) {
   }
   return rows.join("\r\n");
 }
+
+/**
+ * Build the shared-view query string from a filter object (same shape as
+ * filterGrants). Empty values are omitted; sort only appears when it is not
+ * the default "deadline-asc". Returns "" when nothing is set.
+ */
+export function buildQueryParams(filters = {}) {
+  const p = new URLSearchParams();
+  const { region = "", sectors = [], text = "", before = "", sort = "", hideClosed = false } = filters;
+  if (region) p.set("region", region);
+  for (const s of sectors) p.append("sector", s);
+  if (text) p.set("q", text);
+  if (before) p.set("before", before);
+  if (sort && sort !== "deadline-asc") p.set("sort", sort);
+  if (hideClosed) p.set("hide-closed", "1");
+  return p.toString();
+}
