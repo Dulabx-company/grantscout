@@ -94,3 +94,43 @@ test("daysLeftMs matches daysLeft boundaries", () => {
   });
 });
 
+test("isClosed and daysLeftMs stay on the UTC day for a UTC-5 process", () => {
+  // Simulates a viewer/process whose local clock is 02:00 UTC Dec 15 =
+  // 21:00 Dec 14 local (America/New_York in winter). The old startOfToday
+  // used local date components, so "today" drifted to Dec 14 and a grant
+  // closing that UTC day read as "1 day left" in the filter while the
+  // badge (daysleft.js, UTC) said "Closes today". Overriding the local
+  // getters makes this deterministic no matter which timezone the test
+  // runner itself is in.
+  const OFFSET_HOURS = -5;
+  const fakeNow = new ORIG_DATE(ORIG_DATE.UTC(2026, 11, 15, 2, 0, 0));
+  const local = (d) => new ORIG_DATE(d.getTime() + OFFSET_HOURS * 3600e3);
+  globalThis.Date = class extends ORIG_DATE {
+    constructor(...args) {
+      if (args.length === 0) super(fakeNow.getTime());
+      else super(...args);
+    }
+    getFullYear() { return local(this).getUTCFullYear(); }
+    getMonth() { return local(this).getUTCMonth(); }
+    getDate() { return local(this).getUTCDate(); }
+    static now() { return fakeNow.getTime(); }
+    static UTC(...a) { return ORIG_DATE.UTC(...a); }
+    static parse(s) { return ORIG_DATE.parse(s); }
+  };
+  try {
+    assert.equal(isClosed({ deadline: "2026-12-15" }), false);
+    assert.equal(isClosed({ deadline: "2026-12-14" }), true);
+    assert.equal(daysLeftMs("2026-12-15"), 0);
+    assert.equal(daysLeftMs("2026-12-14"), -1);
+    assert.equal(
+      filterGrants(
+        [{ deadline: "2026-12-15" }, { deadline: "2026-12-14" }],
+        { hideClosed: true },
+      ).length,
+      1,
+    );
+  } finally {
+    globalThis.Date = ORIG_DATE;
+  }
+});
+
