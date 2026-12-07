@@ -106,3 +106,19 @@ export function buildQueryParams(filters = {}) {
   if (hideClosed) p.set("hide-closed", "1");
   return p.toString();
 }
+
+/**
+ * Count how many filter criteria are currently active.
+ * Considers non-empty region, non-empty sectors array, non-empty search text,
+ * non-empty deadline before filter, and hideClosed toggle.
+ */
+export function countActiveFilters(filters = {}) {
+  const { region = "", sectors = [], text = "", before = "", hideClosed = false } = filters;
+  let count = 0;
+  if (region) count++;
+  if (Array.isArray(sectors) && sectors.length > 0) count++;
+  if (text && text.trim()) count++;
+  if (before) count++;
+  if (hideClosed) count++;
+  return count;
+}
