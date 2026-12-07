@@ -88,3 +88,26 @@ test("daysLeft handles single day correctly", () => {
   });
 });
 
+test("daysLeft counts UTC calendar days, not local-midnight days", () => {
+  // Clock reads 02:00 UTC = 05:00 local for a Gulf user (UTC+3). A
+  // local-midnight implementation rolls "today" back a day whenever the
+  // local timezone is ahead of UTC, so the badge would say "1 day left"
+  // on the actual closing day.
+  const fakeNow = new ORIG_DATE(ORIG_DATE.UTC(2026, 11, 15, 2, 0, 0));
+  globalThis.Date = class extends ORIG_DATE {
+    constructor(...args) {
+      if (args.length === 0) super(fakeNow.getTime());
+      else super(...args);
+    }
+    static now() { return fakeNow.getTime(); }
+    static UTC(...a) { return ORIG_DATE.UTC(...a); }
+    static parse(s) { return ORIG_DATE.parse(s); }
+  };
+  try {
+    assert.equal(daysLeft("2026-12-15").text, "Closes today");
+    assert.equal(daysLeft("2026-12-18").text, "3 days left");
+  } finally {
+    globalThis.Date = ORIG_DATE;
+  }
+});
+
