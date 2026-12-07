@@ -1,4 +1,4 @@
-import { filterGrants, sortGrants, toCSV, SORT_OPTIONS } from "./filter.js";
+import { filterGrants, sortGrants, toCSV, buildQueryParams, SORT_OPTIONS } from "./filter.js";
 import { daysLeft } from "./daysleft.js";
 import { openInNewTab } from "./links.js";
 
@@ -70,15 +70,7 @@ function currentFilters() {
 }
 
 function syncURL() {
-  const p = new URLSearchParams();
-  const { region, sectors, text, before, sort } = currentFilters();
-  if (region) p.set("region", region);
-  for (const s of sectors) p.append("sector", s);
-  if (text) p.set("q", text);
-  if (before) p.set("before", before);
-  if (sort && sort !== "deadline-asc") p.set("sort", sort);
-  if (hideClosed) p.set("hide-closed", "1");
-  const qs = p.toString();
+  const qs = buildQueryParams(currentFilters());
   history.replaceState(null, "", qs ? `?${qs}` : location.pathname);
 }
 

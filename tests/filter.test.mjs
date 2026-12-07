@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { filterGrants, sortGrants, toCSV, SORT_OPTIONS } from "../public/filter.js";
+import { filterGrants, sortGrants, toCSV, buildQueryParams, SORT_OPTIONS } from "../public/filter.js";
 import "./links.test.mjs";
 import "./hideclosed.test.mjs";
 
@@ -157,4 +157,40 @@ test("sortGrants region sorts by region then deadline then title", () => {
   const out = sortGrants(grants, "region").map((g) => g.region);
   // EU, Qatar, UAE (only one EU grant in test data)
   assert.deepEqual(out, ["EU", "Qatar", "UAE"]);
+});
+
+test("buildQueryParams omits empty values and defaults", () => {
+  assert.equal(buildQueryParams(), "");
+  assert.equal(
+    buildQueryParams({ region: "", sectors: [], text: "", before: "", sort: "deadline-asc", hideClosed: false }),
+    "",
+  );
+});
+
+test("buildQueryParams regression: hide-closed flag is written (PR 37 broke syncURL)", () => {
+  assert.equal(buildQueryParams({ hideClosed: true }), "hide-closed=1");
+});
+
+test("buildQueryParams builds the full shared-view URL params", () => {
+  const qs = buildQueryParams({
+    region: "UAE",
+    sectors: ["health", "innovation"],
+    text: "deep tech",
+    before: "2026-12-31",
+    sort: "funder",
+    hideClosed: true,
+  });
+  const p = new URLSearchParams(qs);
+  assert.equal(p.get("region"), "UAE");
+  assert.deepEqual(p.getAll("sector"), ["health", "innovation"]);
+  assert.equal(p.get("q"), "deep tech");
+  assert.equal(p.get("before"), "2026-12-31");
+  assert.equal(p.get("sort"), "funder");
+  assert.equal(p.get("hide-closed"), "1");
+});
+
+test("buildQueryParams leaves the default sort out of the URL", () => {
+  const p = new URLSearchParams(buildQueryParams({ sort: "deadline-asc", region: "EU" }));
+  assert.equal(p.get("sort"), null);
+  assert.equal(p.get("region"), "EU");
 });
