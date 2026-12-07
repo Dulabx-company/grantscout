@@ -1,9 +1,13 @@
 // Days-left helper: returns { text, cls } for a deadline string.
+// "Today" is the UTC calendar day, matching filter.js (startOfToday /
+// isClosed). Local-midnight math made the badge off by one day for users
+// in timezones ahead of UTC — the whole Gulf audience (UTC+3/+4) saw a
+// grant closing today as "1 day left".
 export function daysLeft(deadline) {
   if (deadline === "rolling") return null;
-  const today = new Date();
-  today.setHours(0, 0, 0, 0);
-  const dest = new Date(deadline + "T00:00:00Z");
+  const now = new Date();
+  const today = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+  const dest = Date.parse(`${deadline}T00:00:00Z`);
   const diff = Math.ceil((dest - today) / 86400000);
   if (diff < 0) return { text: "Closed", cls: "closed" };
   if (diff === 0) return { text: "Closes today", cls: "critical" };
