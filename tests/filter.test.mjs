@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { filterGrants, sortGrants, toCSV, buildQueryParams, SORT_OPTIONS } from "../public/filter.js";
+import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, SORT_OPTIONS } from "../public/filter.js";
 import "./links.test.mjs";
 import "./hideclosed.test.mjs";
 
@@ -194,3 +194,24 @@ test("buildQueryParams leaves the default sort out of the URL", () => {
   assert.equal(p.get("sort"), null);
   assert.equal(p.get("region"), "EU");
 });
+
+test("countActiveFilters counts active non-default filter controls", () => {
+  assert.equal(countActiveFilters(), 0);
+  assert.equal(countActiveFilters({ region: "", sectors: [], text: "", before: "", hideClosed: false }), 0);
+  assert.equal(countActiveFilters({ region: "EU" }), 1);
+  assert.equal(countActiveFilters({ sectors: ["health"] }), 1);
+  assert.equal(countActiveFilters({ text: "  tech  " }), 1);
+  assert.equal(countActiveFilters({ before: "2026-12-31" }), 1);
+  assert.equal(countActiveFilters({ hideClosed: true }), 1);
+  assert.equal(
+    countActiveFilters({
+      region: "EU",
+      sectors: ["health", "innovation"],
+      text: "AI",
+      before: "2026-12-31",
+      hideClosed: true,
+    }),
+    5,
+  );
+});
+

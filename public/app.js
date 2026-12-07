@@ -1,4 +1,4 @@
-import { filterGrants, sortGrants, toCSV, buildQueryParams, SORT_OPTIONS } from "./filter.js";
+import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, SORT_OPTIONS } from "./filter.js";
 import { daysLeft } from "./daysleft.js";
 import { openInNewTab } from "./links.js";
 
@@ -19,6 +19,7 @@ const els = {
   export: document.querySelector("#export"),
   copyLink: document.querySelector("#copy-link"),
   clearFilters: document.querySelector("#clear-filters"),
+  filterCount: document.querySelector("#filter-count"),
   hideClosed: document.querySelector("#hide-closed"),
 };
 
@@ -127,6 +128,16 @@ function render() {
   if (sc) {
     const sel = selectedSectors().length;
     sc.textContent = sel ? `${sel} selected` : "";
+  }
+
+  // Announce how many filter criteria are active, live next to the
+  // clear button, so a user who scrolled away still knows what is
+  // narrowing the list. The text node "Clear filters" must survive, so
+  // only the #filter-count span is rewritten.
+  const fc = els.filterCount;
+  if (fc) {
+    const n = countActiveFilters(filters);
+    fc.textContent = n ? `(${n})` : "";
   }
 }
 
