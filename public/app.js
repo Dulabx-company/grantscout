@@ -1,6 +1,7 @@
 import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, SORT_OPTIONS } from "./filter.js";
 import { daysLeft } from "./daysleft.js";
 import { openInNewTab } from "./links.js";
+import { loadFilters, saveFilters, clearSavedFilters } from "./prefs.js";
 
 const REGIONS = ["EU", "UAE", "Qatar", "Saudi Arabia", "GCC", "Bahrain", "Kuwait", "Oman"];
 const SECTORS = []; // populated from grants.json at runtime
@@ -39,13 +40,22 @@ for (const o of SORT_OPTIONS) {
   els.sort.append(opt);
 }
 
-// Reflect the URL query string into the controls.
+// Reflect the URL query string into the controls; a shared link always wins.
+// With no query string, fall back to the filter set this browser remembered.
+let savedFilters = {};
+try {
+  savedFilters = loadFilters(window.localStorage) || {};
+} catch {
+  savedFilters = {};
+}
+
 const params = new URLSearchParams(location.search);
-els.region.value = params.get("region") || "";
-els.sort.value = params.get("sort") || "deadline-asc";
-els.q.value = params.get("q") || "";
-els.before.value = params.get("before") || "";
-els.hideClosed.checked = params.get("hide-closed") === "1";
+els.region.value = params.get("region") || savedFilters.region || "";
+els.sort.value = params.get("sort") || savedFilters.sort || "deadline-asc";
+els.q.value = params.get("q") || savedFilters.text || "";
+els.before.value = params.get("before") || savedFilters.before || "";
+els.hideClosed.checked =
+  params.get("hide-closed") === "1" || savedFilters.hideClosed === true;
 
 function selectedSectors() {
   return [...els.sector.selectedOptions].map((o) => o.value).filter(Boolean);
@@ -57,7 +67,10 @@ function applySectors(list) {
   for (const o of els.sector.options) o.selected = wanted.has(o.value);
 }
 
-applySectors(params.getAll("sector"));
+// A shared link wins; otherwise restore the sector picks this browser saved
+// (the list is still empty here — the sector options arrive with grants.json).
+const urlSectors = params.getAll("sector");
+const stickySectors = urlSectors.length ? urlSectors : (savedFilters.sectors || []);
 
 function currentFilters() {
   return {
@@ -121,6 +134,7 @@ function render() {
     els.results.append(article);
   }
   syncURL();
+  saveFilters(window.localStorage, filters);
 
   // Announce how many sectors are selected, live, so keyboard users
   // holding Cmd/Ctrl always know how much they have picked.
@@ -180,6 +194,9 @@ function clearAllFilters() {
   els.q.value = "";
   els.before.value = "";
   els.hideClosed.checked = false;
+  // "Clear" means clear: drop the remembered set too, so a later visit
+  // starts from the full list instead of the filters just rejected.
+  clearSavedFilters(window.localStorage);
   render();
 }
 
@@ -242,6 +259,9 @@ fetch("grants.json")
       opt.textContent = s;
       els.sector.append(opt);
     }
+    // Sector options only exist now that grants.json has loaded, so the
+    // shared-link / remembered sector picks can finally be applied.
+    applySectors(stickySectors);
     render();
   })
   .catch(() => {
