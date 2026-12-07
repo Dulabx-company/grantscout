@@ -4,9 +4,12 @@ export function isClosed(grant) {
   return grant.deadline !== "rolling" && deadlineMs(grant.deadline) < startOfToday();
 }
 
+// "Today" is the UTC calendar day — same midnight as daysleft.js, so the
+// closed filter and the days-left badge always agree, whatever the viewer's
+// local timezone is.
 function startOfToday() {
   const now = new Date();
-  return Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+  return Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
 }
 
 function deadlineMs(deadline) {
