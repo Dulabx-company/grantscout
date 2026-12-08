@@ -18,15 +18,30 @@ FEED_URL = SITE + "feed.xml"
 MAX_ENTRIES = 200
 
 
+def load_eu_dir(eu_dir: Path) -> list[dict]:
+    """Load EU entries from data/eu, in sorted filename order.
+
+    The generated data/eu/eu.json holds a list of entries; any other
+    *.json file is a single programme object. Both shapes are accepted so
+    curated EU programmes can live next to the generated bulk feed.
+    """
+    entries: list[dict] = []
+    eu_dir = Path(eu_dir)
+    for file in sorted(eu_dir.glob("*.json")):
+        with file.open(encoding="utf-8") as handle:
+            data = json.load(handle)
+        if isinstance(data, list):
+            entries.extend(data)
+        else:
+            entries.append(data)
+    return entries
+
+
 def collect(root: Path) -> list[dict]:
     """Load gulf + eu entries, validate, de-duplicate by id (first wins)."""
     root = Path(root)
     entries: list[dict] = list(load_dir(root / "data" / "gulf"))
-
-    eu_file = root / "data" / "eu" / "eu.json"
-    if eu_file.exists():
-        with eu_file.open(encoding="utf-8") as handle:
-            entries.extend(json.load(handle))
+    entries.extend(load_eu_dir(root / "data" / "eu"))
 
     seen: set[str] = set()
     unique: list[dict] = []
