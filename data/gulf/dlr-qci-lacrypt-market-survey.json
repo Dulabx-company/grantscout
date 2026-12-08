@@ -1,0 +1,11 @@
+{
+  "id": "dlr-qci-lacrypt-market-survey",
+  "title": "DLR Quantum Computing Initiative market survey: quantum-assisted cryptanalysis of lattice-based cryptography (LaQrypt)",
+  "funder": "German Aerospace Center (DLR) Quantum Computing Initiative, Hamburg/Ulm",
+  "region": "EU",
+  "sectors": ["quantum", "cybersecurity", "deep-tech"],
+  "deadline": "2026-12-09",
+  "url": "https://qci.dlr.de/en/market-survey-concepts-for-quantum-assisted-cryptanalytic-methods-for-lattice-based-cryptography/",
+  "summary": "Market-sounding for DLR Quantum Computing Initiative's 'LaQrypt' project (published 12 November 2026): companies or organisations are sought that develop quantum algorithms affecting the security of lattice-based cryptography. Submit a ~two-page concept within four weeks of publication; deadline 9 December 2026, details on TED. Prerequisite for a later tender.",
+  "source": "curated"
+}
