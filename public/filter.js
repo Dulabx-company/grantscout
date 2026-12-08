@@ -20,12 +20,13 @@ export function daysLeftMs(deadline) {
   return Math.ceil((deadlineMs(deadline) - startOfToday()) / 86400000);
 }
 
-export function filterGrants(grants, { region = "", text = "", before = "", sector = "", sectors = [], hideClosed = false } = {}) {
+export function filterGrants(grants, { region = "", text = "", before = "", sector = "", sectors = [], hideClosed = false, funder = "" } = {}) {
   const words = text.toLowerCase().split(/\s+/).filter(Boolean);
   const want = sectors.length ? sectors : sector ? [sector] : [];
   return grants.filter((g) => {
     if (region && g.region !== region) return false;
     if (want.length && !want.some((s) => (g.sectors || []).includes(s))) return false;
+    if (funder && g.funder.toLowerCase() !== funder.trim().toLowerCase()) return false;
     if (words.length) {
       const hay = [g.title, g.summary, g.funder, ...(g.sectors || [])]
         .join(" ")
@@ -97,13 +98,14 @@ export function toCSV(grants) {
  */
 export function buildQueryParams(filters = {}) {
   const p = new URLSearchParams();
-  const { region = "", sectors = [], text = "", before = "", sort = "", hideClosed = false } = filters;
+  const { region = "", sectors = [], text = "", before = "", sort = "", hideClosed = false, funder = "" } = filters;
   if (region) p.set("region", region);
   for (const s of sectors) p.append("sector", s);
   if (text) p.set("q", text);
   if (before) p.set("before", before);
   if (sort && sort !== "deadline-asc") p.set("sort", sort);
   if (hideClosed) p.set("hide-closed", "1");
+  if (funder) p.set("funder", funder);
   return p.toString();
 }
 
@@ -113,12 +115,13 @@ export function buildQueryParams(filters = {}) {
  * non-empty deadline before filter, and hideClosed toggle.
  */
 export function countActiveFilters(filters = {}) {
-  const { region = "", sectors = [], text = "", before = "", hideClosed = false } = filters;
+  const { region = "", sectors = [], text = "", before = "", hideClosed = false, funder = "" } = filters;
   let count = 0;
   if (region) count++;
   if (Array.isArray(sectors) && sectors.length > 0) count++;
   if (text && text.trim()) count++;
   if (before) count++;
   if (hideClosed) count++;
+  if (funder) count++;
   return count;
 }

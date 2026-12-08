@@ -216,3 +216,27 @@ test("countActiveFilters counts active non-default filter controls", () => {
   );
 });
 
+test("funder exact-match filter keeps only matching funder (case-insensitive)", () => {
+  const out = filterGrants(grants, { funder: "Gulf Trust" });
+  assert.equal(out.length, 1);
+  assert.equal(out[0].id, "b");
+  // unknown funder matches nothing
+  assert.equal(filterGrants(grants, { funder: "Unknown" }).length, 0);
+  // case-insensitive match
+  assert.equal(filterGrants(grants, { funder: "gulf trust" })[0].id, "b");
+  // no funder filter -> all grants returned
+  assert.deepEqual(filterGrants(grants, {}), grants);
+});
+
+test("funder filter combined with region filter works", () => {
+  const out = filterGrants(grants, { region: "EU", funder: "Acme Foundation" });
+  assert.equal(out.length, 1);
+  assert.equal(out[0].id, "a");
+});
+
+test("funder filter combined with sector filter works", () => {
+  const out = filterGrants(grants, { sector: "health", funder: "Qatar Fund" });
+  assert.equal(out.length, 1);
+  assert.equal(out[0].id, "c");
+});
+
