@@ -50,6 +50,25 @@ def test_collect_merges_gulf_and_eu_and_dedupes(tmp_path):
     assert next(e for e in entries if e["id"] == "gulf-one")["title"] == "Test Grant"
 
 
+def test_collect_loads_per_file_eu_programmes(tmp_path):
+    # Curated EU programmes can live in data/eu as single-object files,
+    # next to the generated consolidated eu.json list.
+    gulf = tmp_path / "data" / "gulf"
+    eu = tmp_path / "data" / "eu"
+    gulf.mkdir(parents=True)
+    eu.mkdir(parents=True)
+
+    write_entry(gulf / "gulf.json", id="gulf-only", region="UAE")
+    write_entry(eu / "horizon-x.json", id="eu-perfile", region="EU", source="curated")
+    (eu / "eu.json").write_text(
+        json.dumps([{**BASE_ENTRY, "id": "eu-bulk", "region": "EU", "source": "eu-ft-api"}]),
+        encoding="utf-8",
+    )
+
+    ids = sorted(e["id"] for e in build.collect(tmp_path))
+    assert ids == ["eu-bulk", "eu-perfile", "gulf-only"]
+
+
 def test_collect_raises_value_error_for_invalid_entry(tmp_path):
     gulf = tmp_path / "data" / "gulf"
     gulf.mkdir(parents=True)

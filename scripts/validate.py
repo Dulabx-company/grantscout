@@ -102,18 +102,31 @@ def load_dir(path) -> list[dict]:
     return entries
 
 
-def main() -> int:
-    directory = Path(__file__).resolve().parent.parent / "data" / "gulf"
-    failed = False
-    for file in sorted(directory.glob("*.json")):
+def _iter_entries(directory: Path):
+    """Yield (label, entry) for a data dir; a list-valued file (eu.json)
+    contributes one entry per item, any other file one entry."""
+    for file in sorted(Path(directory).glob("*.json")):
         with file.open(encoding="utf-8") as handle:
-            entry = json.load(handle)
-        problems = validate(entry)
-        if problems:
-            failed = True
-            print(f"FAIL {file.name}: {'; '.join(problems)}")
+            data = json.load(handle)
+        if isinstance(data, list):
+            for index, entry in enumerate(data):
+                yield f"{file.name}[{index}]", entry
         else:
-            print(f"OK {entry.get('id')}")
+            yield file.name, data
+
+
+def main() -> int:
+    root = Path(__file__).resolve().parent.parent
+    failed = False
+    for sub in ("gulf", "eu"):
+        directory = root / "data" / sub
+        for label, entry in _iter_entries(directory):
+            problems = validate(entry)
+            if problems:
+                failed = True
+                print(f"FAIL {sub}/{label}: {'; '.join(problems)}")
+            else:
+                print(f"OK {sub}/{label}")
     return 1 if failed else 0
 
 

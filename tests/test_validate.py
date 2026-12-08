@@ -23,6 +23,12 @@ def test_gulf_entries_are_valid():
     assert len(ids) >= 10
 
 
+def test_gulf_folder_holds_no_eu_region_entries():
+    # EU/UK programmes live in data/eu, not data/gulf (regression guard).
+    for entry in validate.load_dir(GULF):
+        assert entry["region"] != "EU", f"{entry['id']} has region EU but is stored in data/gulf"
+
+
 def test_missing_title_rejected():
     entry = base()
     del entry["title"]
