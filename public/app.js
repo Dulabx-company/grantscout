@@ -3,7 +3,6 @@ import { daysLeft } from "./daysleft.js";
 import { openInNewTab } from "./links.js";
 import { loadFilters, saveFilters, clearSavedFilters } from "./prefs.js";
 
-const REGIONS = ["EU", "UAE", "Qatar", "Saudi Arabia", "GCC", "Bahrain", "Kuwait", "Oman"];
 const SECTORS = []; // populated from grants.json at runtime
 
 const els = {
@@ -24,14 +23,8 @@ const els = {
   hideClosed: document.querySelector("#hide-closed"),
 };
 
-// Populate the region <select>: All + the 5 regions.
-for (const r of REGIONS) {
-  const opt = document.createElement("option");
-  opt.value = r;
-  opt.textContent = r;
-  els.region.append(opt);
-}
-
+// Populate the region <select>: All will be added after grants.json loads.
+// (Regions are derived from the actual grant data, not hardcoded.)
 // Populate the sort <select> from SORT_OPTIONS.
 for (const o of SORT_OPTIONS) {
   const opt = document.createElement("option");
@@ -260,6 +253,18 @@ fetch("grants.json")
       els.sector.append(opt);
     }
     // Sector options only exist now that grants.json has loaded, so the
+    // Populate region <select> from actual grant data.
+    const uniqueRegions = [...new Set(data.map((g) => g.region))].sort();
+    const regionOptAll = document.createElement("option");
+    regionOptAll.value = "";
+    regionOptAll.textContent = "All";
+    els.region.append(regionOptAll);
+    for (const r of uniqueRegions) {
+      const opt = document.createElement("option");
+      opt.value = r;
+      opt.textContent = r;
+      els.region.append(opt);
+    }
     // shared-link / remembered sector picks can finally be applied.
     applySectors(stickySectors);
     render();
