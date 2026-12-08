@@ -20,6 +20,7 @@ test("a remembered filter set comes back with the same values", () => {
     sectors: ["health", "startup"],
     text: "grant",
     before: "2026-12-31",
+    funder: "Acme Foundation",
     sort: "funder",
     hideClosed: true,
   };
@@ -48,6 +49,13 @@ test("sector entries that are not strings are dropped", () => {
     [PREFS_KEY]: JSON.stringify({ sectors: ["health", 42, null, "", "startup"] }),
   });
   assert.deepEqual(loadFilters(storage).sectors, ["health", "startup"]);
+});
+
+test("a remembered funder comes back, junk values are ignored", () => {
+  const storage = fakeStorage({ [PREFS_KEY]: JSON.stringify({ funder: "Acme Foundation" }) });
+  assert.equal(loadFilters(storage).funder, "Acme Foundation");
+  assert.equal(loadFilters(fakeStorage({ [PREFS_KEY]: JSON.stringify({ funder: 42 }) })).funder, undefined);
+  assert.equal(loadFilters(fakeStorage({ [PREFS_KEY]: JSON.stringify({ funder: "" }) })).funder, undefined);
 });
 
 test("a before date that is not YYYY-MM-DD is ignored", () => {

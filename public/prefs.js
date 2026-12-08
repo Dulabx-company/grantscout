@@ -48,6 +48,8 @@ export function loadFilters(storage) {
   if (text) out.text = text;
   const before = asString(parsed.before);
   if (before && DATE_RE.test(before)) out.before = before;
+  const funder = asString(parsed.funder);
+  if (funder) out.funder = funder;
   const sort = asString(parsed.sort);
   if (sort) out.sort = sort;
   if (parsed.hideClosed === true) out.hideClosed = true;
