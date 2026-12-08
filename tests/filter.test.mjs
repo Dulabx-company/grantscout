@@ -168,6 +168,10 @@ test("buildQueryParams omits empty values and defaults", () => {
   );
 });
 
+test("buildQueryParams regression: funder filter is written to query params", () => {
+  assert.equal(buildQueryParams({ funder: "Acme Foundation" }), "funder=Acme+Foundation");
+});
+
 test("buildQueryParams regression: hide-closed flag is written (PR 37 broke syncURL)", () => {
   assert.equal(buildQueryParams({ hideClosed: true }), "hide-closed=1");
 });

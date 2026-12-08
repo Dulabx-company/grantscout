@@ -11,6 +11,7 @@ const els = {
   sort: document.querySelector("#sort"),
   q: document.querySelector("#q"),
   before: document.querySelector("#before"),
+  funder: document.querySelector("#funder"),
   results: document.querySelector("#results"),
   empty: document.querySelector("#empty"),
   emptyClear: document.querySelector("#empty-clear"),
@@ -47,6 +48,9 @@ els.region.value = params.get("region") || savedFilters.region || "";
 els.sort.value = params.get("sort") || savedFilters.sort || "deadline-asc";
 els.q.value = params.get("q") || savedFilters.text || "";
 els.before.value = params.get("before") || savedFilters.before || "";
+// The funder <select> fills from grants.json below; the wanted value is
+// remembered here and applied once the options exist.
+const wantedFunder = params.get("funder") || savedFilters.funder || "";
 els.hideClosed.checked =
   params.get("hide-closed") === "1" || savedFilters.hideClosed === true;
 
@@ -71,6 +75,7 @@ function currentFilters() {
     sectors: selectedSectors(),
     text: els.q.value,
     before: els.before.value,
+    funder: els.funder.value,
     sort: els.sort.value,
     hideClosed: els.hideClosed.checked,
   };
@@ -152,6 +157,7 @@ els.region.addEventListener("change", render);
 els.sector.addEventListener("change", render);
 els.q.addEventListener("input", render);
 els.before.addEventListener("change", render);
+els.funder.addEventListener("change", render);
 els.sort.addEventListener("change", render);
 els.hideClosed.addEventListener("change", render);
 
@@ -186,6 +192,7 @@ function clearAllFilters() {
   els.sort.value = "deadline-asc";
   els.q.value = "";
   els.before.value = "";
+  els.funder.value = "";
   els.hideClosed.checked = false;
   // "Clear" means clear: drop the remembered set too, so a later visit
   // starts from the full list instead of the filters just rejected.
@@ -265,6 +272,15 @@ fetch("grants.json")
       opt.textContent = r;
       els.region.append(opt);
     }
+    // Funder <select> from actual grant data, sorted, case-preserved.
+    const uniqueFunders = [...new Set(data.map((g) => g.funder))].sort();
+    for (const f of uniqueFunders) {
+      const opt = document.createElement("option");
+      opt.value = f;
+      opt.textContent = f;
+      els.funder.append(opt);
+    }
+    els.funder.value = uniqueFunders.includes(wantedFunder) ? wantedFunder : "";
     // shared-link / remembered sector picks can finally be applied.
     applySectors(stickySectors);
     render();
