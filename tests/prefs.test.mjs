@@ -23,6 +23,7 @@ test("a remembered filter set comes back with the same values", () => {
     funder: "Acme Foundation",
     sort: "funder",
     hideClosed: true,
+    closingSoon: true,
   };
   saveFilters(storage, filters);
   assert.equal(storage.size(), 1);
