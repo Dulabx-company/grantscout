@@ -358,3 +358,28 @@ fetch("sector-feeds.json")
   .catch(() => {
     // Silently ignore if sector-feeds.json is missing.
   });
+
+// Fetch and display per-region ICS deadline calendar links.
+fetch("calendar-feeds.json")
+  .then((res) => {
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return res.json();
+  })
+  .then((map) => {
+    const container = document.getElementById("region-calendars");
+    if (!container || Object.keys(map).length === 0) return;
+    const span = document.createElement("span");
+    span.className = "region-calendars";
+    span.textContent = "Deadline calendars:";
+    for (const [region, filename] of Object.entries(map).sort()) {
+      const a = document.createElement("a");
+      a.href = filename;
+      a.title = `ICS deadline calendar for ${region} grants`;
+      a.textContent = region;
+      span.append(a);
+    }
+    container.append(span);
+  })
+  .catch(() => {
+    // Silently ignore if calendar-feeds.json is missing.
+  });

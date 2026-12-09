@@ -148,6 +148,118 @@ def sector_feeds(entries: list[dict], public: Path, updated: str) -> dict[str, s
     return feed_map
 
 
+def ics_region_filename(region: str) -> str:
+    """Map a region name to its ICS calendar filename (same slug rule as feeds)."""
+    safe_region = region.replace(" ", "-").lower()
+    return f"calendar-{safe_region}.ics"
+
+
+def _ics_escape(value: str) -> str:
+    """Escape a TEXT value for iCalendar (RFC 5545 section 3.3.11)."""
+    return (
+        value.replace("\\", "\\\\")
+        .replace(";", "\\;")
+        .replace(",", "\\,")
+        .replace("\r\n", "\\n")
+        .replace("\n", "\\n")
+        .replace("\r", "\\n")
+    )
+
+
+def _ics_fold(line: str) -> str:
+    """Fold a logical line to <=75-octet physical lines (RFC 5545 section 3.1)."""
+    raw = line.encode("utf-8")
+    if len(raw) <= 75:
+        return line
+    parts: list[str] = []
+    current = ""
+    current_bytes = 0
+    for ch in line:
+        ch_len = len(ch.encode("utf-8"))
+        limit = 75 if not parts else 74  # continuation lines start with a space
+        if current_bytes + ch_len > limit:
+            parts.append(current)
+            current = ch
+            current_bytes = ch_len
+        else:
+            current += ch
+            current_bytes += ch_len
+    parts.append(current)
+    return "\r\n ".join(parts)
+
+
+def _ics_dtstamp(updated: str) -> str:
+    """Convert an ISO-Z updated timestamp to the iCalendar UTC format.
+
+    Falls back to the digit-only prefix so a malformed timestamp can never
+    break the calendar file.
+    """
+    digits = re.sub(r"[^0-9]", "", updated)
+    return (digits + "00000000000000")[:14]
+
+
+def _ics_date(deadline: str) -> str | None:
+    """Return the YYYYMMDD form of a deadline, or None if not a dated deadline."""
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", deadline or ""):
+        return None
+    try:
+        return datetime.strptime(deadline, "%Y-%m-%d").strftime("%Y%m%d")
+    except ValueError:
+        return None
+
+
+def ics_calendar(entries: list[dict], region: str, updated: str) -> str:
+    """Return one iCalendar calendar for a region's dated-deadline grants.
+
+    Rolling and undated entries are excluded: a calendar event needs a real
+    date, and dates are never invented. Events are sorted by deadline.
+    """
+    lines = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        "PRODID:-//Dulabx//GrantScout Calendar//EN",
+        "CALSCALE:GREGORIAN",
+        f"X-WR-CALNAME:{_ics_escape(f'GrantScout — {region} deadlines')}",
+    ]
+    dated = [e for e in entries if _ics_date(e.get("deadline", "")) is not None]
+    for entry in sorted(dated, key=sort_key):
+        date_value = _ics_date(entry["deadline"])
+        url = entry["url"]
+        description = (
+            f"Deadline {entry['deadline']}. {entry['funder']} · {entry['region']}. "
+            f"Full record: {url}"
+        )
+        lines.extend(
+            [
+                "BEGIN:VEVENT",
+                f"UID:{entry['id']}@grantscout.dulabx",
+                f"DTSTAMP:{_ics_dtstamp(updated)}",
+                f"DTSTART;VALUE=DATE:{date_value}",
+                f"SUMMARY:{_ics_escape(entry['title'])}",
+                f"DESCRIPTION:{_ics_escape(description)}",
+                f"URL:{_ics_escape(url)}",
+                "END:VEVENT",
+            ]
+        )
+    lines.append("END:VCALENDAR")
+    return "\r\n".join(_ics_fold(line) for line in lines) + "\r\n"
+
+
+def region_calendars(entries: list[dict], public: Path, updated: str) -> dict[str, str]:
+    """Write one ICS calendar per region; return the region -> filename map."""
+    region_entries: dict[str, list[dict]] = {}
+    for e in entries:
+        region_entries.setdefault(e["region"], []).append(e)
+
+    calendar_map: dict[str, str] = {}
+    for region, region_entries_list in sorted(region_entries.items()):
+        filename = ics_region_filename(region)
+        calendar_map[region] = filename
+        with (public / filename).open("w", encoding="utf-8", newline="") as handle:
+            handle.write(ics_calendar(region_entries_list, region, updated))
+    return calendar_map
+
+
 def _atom_feed(entries, title: str, feed_url: str, updated: str) -> str:
     ET.register_namespace("", ATOM)
     root = ET.Element(f"{{{ATOM}}}feed")
@@ -207,6 +319,11 @@ def main() -> int:
     # Write a JSON map of region -> feed filename for the UI.
     with (public / "feeds.json").open("w", encoding="utf-8") as handle:
         json.dump(region_feed_map, handle, ensure_ascii=False, separators=(",", ":"))
+
+    # Per-region ICS deadline calendars plus the UI map. Dated entries only.
+    calendar_map = region_calendars(entries, public, updated)
+    with (public / "calendar-feeds.json").open("w", encoding="utf-8") as handle:
+        json.dump(calendar_map, handle, ensure_ascii=False, separators=(",", ":"))
 
     # Per-sector Atom feeds (sectors with 2+ grants) plus the UI map.
     sector_feed_map = sector_feeds(entries, public, updated)
