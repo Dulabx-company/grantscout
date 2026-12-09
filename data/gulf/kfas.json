@@ -5,7 +5,7 @@
   "region": "GCC",
   "sectors": ["research", "innovation", "technology", "science"],
   "deadline": "rolling",
-  "url": "https://www.kfas.org",
-  "summary": "Kuwait's national foundation for science advancement. Programmes include research grants, innovation awards, and startup support for Kuwait-based entities.",
+  "url": "https://www.kfas.org.kw/research/grants",
+  "summary": "Kuwait Foundation for the Advancement of Sciences grant programmes covering fundamental, applied, policy and young researcher grants, plus research infrastructure. Established in 1976, KFAS is a private non-profit supporting research, training and development in science, technology and innovation.",
   "source": "curated"
 }
