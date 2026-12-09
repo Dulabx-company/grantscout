@@ -5,7 +5,6 @@ grants.json and the Atom feeds), so these tests exercise the generator
 functions directly and through region_calendars into a temp directory.
 """
 
-import json
 import re
 import sys
 from pathlib import Path
@@ -121,9 +120,9 @@ def test_region_calendars_writes_per_region_files(tmp_path):
 
 
 def test_region_calendars_covers_live_grants_json(tmp_path):
-    """Every dated deadline in the built grants.json lands in its region calendar."""
+    """Every dated deadline in the collected grants lands in its region calendar."""
     root = Path(__file__).parent.parent
-    grants = json.loads((root / "public" / "grants.json").read_text(encoding="utf-8"))
+    grants = build.collect(root)
     calendar_map = build.region_calendars(grants, tmp_path, UPDATED)
     regions = {g["region"] for g in grants}
     assert set(calendar_map) == regions
