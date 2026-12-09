@@ -79,3 +79,20 @@ test("safeGrantUrl fails closed on non-strings and host-less URLs", () => {
     assert.equal(safeGrantUrl(bad), "#", String(bad));
   }
 });
+
+test("safeGrantUrl rejects userinfo URLs that hide the real host", () => {
+  for (const bad of [
+    "https://www.misa.gov.sa@evil.example/grant",
+    "https://user@evil.example/grant",
+    "https://user:pass@evil.example/grant",
+    "https://:pass@evil.example/grant",
+    "https://user:@evil.example/grant",
+  ]) {
+    assert.equal(safeGrantUrl(bad), "#", bad);
+  }
+  // An @ in the path or query is data, not authority userinfo: still passes.
+  assert.equal(
+    safeGrantUrl("https://example.org/grant?contact=a@b.example"),
+    "https://example.org/grant?contact=a@b.example",
+  );
+});
