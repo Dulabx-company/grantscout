@@ -23,6 +23,8 @@ export function openInNewTab(anchor) {
  * (scripts/validate.py), but the renderer must not trust that blindly:
  * a javascript:, data:, vbscript:, protocol-relative, or
  * whitespace/control-prefixed URL would run (or mislead) on click.
+ * A URL carrying userinfo (https://trusted.example@evil.example/) is
+ * rejected too: the visible host is a decoy and the real host differs.
  * Anything unsafe becomes "#" — fail closed, never executable.
  * @param {unknown} url
  * @returns {string} the trimmed https URL, or "#"
@@ -41,5 +43,5 @@ export function safeGrantUrl(url) {
   } catch {
     return "#";
   }
-  return parsed.protocol === "https:" && parsed.hostname ? trimmed : "#";
+  return parsed.protocol === "https:" && parsed.hostname && !parsed.username && !parsed.password ? trimmed : "#";
 }
