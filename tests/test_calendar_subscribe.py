@@ -40,7 +40,7 @@ def test_subscribe_section_links_every_region_calendar() -> None:
         assert href == build.ics_region_filename(region), (
             f"{region} must link its built feed {build.ics_region_filename(region)}, got {href}"
         )
-    for slug in ("eu", "gcc", "kuwait", "bahrain", "oman", "qatar", "saudi-arabia", "uae"):
+    for slug in ("eu", "gcc", "kuwait", "bahrain", "oman", "qatar", "saudi-arabia", "uae", "norway", "denmark", "finland"):
         assert f"calendar-{slug}.ics" in hrefs, f"missing live feed calendar-{slug}.ics"
 
 
