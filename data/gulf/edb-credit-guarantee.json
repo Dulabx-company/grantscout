@@ -5,7 +5,7 @@
   "region": "UAE",
   "sectors": ["smes", "startups", "credit-guarantee", "financing"],
   "deadline": "rolling",
-  "url": "https://www.edb.gov.ae/en/credit-guarantee-scheme",
+  "url": "https://edb.gov.ae/solutions/credit-guarantee-scheme",
   "summary": "EDB provides partial guarantees to lending banks for UAE-national-owned SMEs and startups (51–100% UAE nationality). Start-up financing up to AED 1M (6 months–3 years vintage); SME financing up to AED 10M (>3 years). Max LTV 50%, tenor up to 10 years, grace period up to 6 months. Shariah-compliant options available.",
   "source": "curated"
 }
