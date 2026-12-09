@@ -15,3 +15,31 @@ export function openInNewTab(anchor) {
   anchor.rel = "noopener";
   return anchor;
 }
+
+/**
+ * Return a grant URL only when it is a safe absolute https link.
+ *
+ * Grant data is validated to start with https:// at build time
+ * (scripts/validate.py), but the renderer must not trust that blindly:
+ * a javascript:, data:, vbscript:, protocol-relative, or
+ * whitespace/control-prefixed URL would run (or mislead) on click.
+ * Anything unsafe becomes "#" — fail closed, never executable.
+ * @param {unknown} url
+ * @returns {string} the trimmed https URL, or "#"
+ */
+export function safeGrantUrl(url) {
+  if (typeof url !== "string") return "#";
+  const trimmed = url.trim();
+  // Same shape validate.py enforces at build time: https:// + a host.
+  if (!/^https:\/\/[^\s/]/i.test(trimmed)) return "#";
+  // Browsers strip leading C0 controls/spaces and embedded tab/newline
+  // before resolving the scheme, so reject them anywhere up front.
+  if (/[\u0000-\u0020\u007f]/.test(trimmed.replace(/^https:\/\//i, ""))) return "#";
+  let parsed;
+  try {
+    parsed = new URL(trimmed);
+  } catch {
+    return "#";
+  }
+  return parsed.protocol === "https:" && parsed.hostname ? trimmed : "#";
+}
