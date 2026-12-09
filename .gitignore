@@ -3,3 +3,5 @@ __pycache__/
 .DS_Store
 public/grants.json
 public/feed.xml
+public/calendar-*.ics
+public/calendar-feeds.json
