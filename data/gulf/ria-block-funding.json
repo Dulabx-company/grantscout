@@ -5,7 +5,7 @@
   "region": "Oman",
   "sectors": ["research", "innovation"],
   "deadline": "rolling",
-  "url": "https://orp.moheri.gov.om/?lang=en",
+  "url": "https://orp.moheri.gov.om/section/research?id=block_funding_program",
   "summary": "Oman Research Portal programme funding short and medium-term research projects aligned with Oman Vision 2040. Three sub-programs: Research Grants, Graduate Research Grants, Undergraduate Research Grants. Submissions via RIMS.",
   "source": "curated"
 }
