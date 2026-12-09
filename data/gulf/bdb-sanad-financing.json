@@ -3,7 +3,7 @@
   "title": "BDB SME Financing Scheme (Sanad)",
   "funder": "Bahrain Development Bank",
   "region": "Bahrain",
-  "sectors": ["SME", "financing", "working-capital"],
+  "sectors": ["smes", "financing", "working-capital"],
   "deadline": "rolling",
   "url": "https://www.bdb-bh.com/financial-services/sanad-financing/",
   "summary": "Working-capital financing for registered SMEs across Bahrain. Competitive profit rates, grace period up to 12 months, repayment tenor up to 5 years. Eligibility: registered SME with valid CR in operation for minimum 36 months; final approval subject to BDB credit assessment.",

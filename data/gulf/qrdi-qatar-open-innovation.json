@@ -3,7 +3,7 @@
   "title": "QRDI Qatar Open Innovation (QOI)",
   "funder": "Qatar Research, Development and Innovation Council",
   "region": "Qatar",
-  "sectors": ["innovation", "pilot", "startup", "sme", "challenge"],
+  "sectors": ["innovation", "pilot", "startup", "smes", "challenge"],
   "deadline": "rolling",
   "url": "https://qoi.qrdi.org.qa/web/en/challenges",
   "summary": "Challenge-based pilot funding connecting Qatari entities with global innovators. Up to USD 100K per challenge to develop/pilot solution in Qatar. Access to datasets, trial environments, mentorship, potential commercial deployment. Multiple cycles on QOI platform.",
