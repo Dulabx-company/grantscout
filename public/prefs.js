@@ -54,6 +54,7 @@ export function loadFilters(storage) {
   if (sort) out.sort = sort;
   if (parsed.hideClosed === true) out.hideClosed = true;
   if (parsed.closingSoon === true) out.closingSoon = true;
+  if (parsed.closingSoon90 === true) out.closingSoon90 = true;
   return out;
 }
 

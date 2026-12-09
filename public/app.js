@@ -1,4 +1,4 @@
-import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, countClosingSoon, SORT_OPTIONS, createSectorIndex, debounce } from "./filter.js";
+import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, countClosingSoon, countClosingSoon90, SORT_OPTIONS, createSectorIndex, debounce } from "./filter.js";
 import { daysLeft } from "./daysleft.js";
 import { openInNewTab, safeGrantUrl } from "./links.js";
 import { loadFilters, saveFilters, clearSavedFilters } from "./prefs.js";
@@ -25,6 +25,8 @@ const els = {
   closingSoon: document.querySelector("#closing-soon"),
   closingSoonCount: document.querySelector("#closing-soon-count"),
   closingSoonCountSubscribe: document.querySelector("#closing-soon-count-subscribe"),
+  closingSoon90: document.querySelector("#closing-soon-90"),
+  closingSoon90Count: document.querySelector("#closing-soon-90-count"),
 };
 
 // Populate the region <select>: All will be added after grants.json loads.
@@ -58,6 +60,8 @@ els.hideClosed.checked =
   params.get("hide-closed") === "1" || savedFilters.hideClosed === true;
 els.closingSoon.checked =
   params.get("closing-30") === "1" || savedFilters.closingSoon === true;
+els.closingSoon90.checked =
+  params.get("closing-90") === "1" || savedFilters.closingSoon90 === true;
 
 function selectedSectors() {
   return [...els.sector.selectedOptions].map((o) => o.value).filter(Boolean);
@@ -84,6 +88,7 @@ function currentFilters() {
     sort: els.sort.value,
     hideClosed: els.hideClosed.checked,
     closingSoon: els.closingSoon.checked,
+    closingSoon90: els.closingSoon90.checked,
   };
 }
 
@@ -168,6 +173,10 @@ function render() {
       : "";
   }
 
+  const closing90Count = countClosingSoon90(allGrants);
+  const closing90Label = closing90Count ? `(${closing90Count} closing within 90 days)` : "";
+  if (els.closingSoon90Count) els.closingSoon90Count.textContent = closing90Label;
+
   updateCalendarCounts();
 }
 
@@ -197,6 +206,7 @@ els.funder.addEventListener("change", render);
 els.sort.addEventListener("change", render);
 els.hideClosed.addEventListener("change", render);
 els.closingSoon.addEventListener("change", render);
+els.closingSoon90.addEventListener("change", render);
 
 els.export.addEventListener("click", () => {
   const filters = currentFilters();
@@ -232,6 +242,7 @@ function clearAllFilters() {
   els.funder.value = "";
   els.hideClosed.checked = false;
   els.closingSoon.checked = false;
+  els.closingSoon90.checked = false;
   // "Clear" means clear: drop the remembered set too, so a later visit
   // starts from the full list instead of the filters just rejected.
   clearSavedFilters(window.localStorage);

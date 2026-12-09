@@ -66,6 +66,11 @@ test("a before date that is not YYYY-MM-DD is ignored", () => {
   assert.equal(loadFilters(storage).before, undefined);
 });
 
+test("a remembered closingSoon90 comes back, junk ignored", () => {
+  assert.equal(loadFilters(fakeStorage({ [PREFS_KEY]: JSON.stringify({ closingSoon90: true }) })).closingSoon90, true);
+  assert.equal(loadFilters(fakeStorage({ [PREFS_KEY]: JSON.stringify({ closingSoon90: "yes" }) })).closingSoon90, undefined);
+});
+
 test("a throttled storage that throws on read returns null, not an exception", () => {
   const hostile = {
     getItem() {

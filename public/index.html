@@ -89,6 +89,9 @@ footer{color:var(--muted);font-size:.85rem;padding-top:2rem}
     <label class="check">
       <input id="closing-soon" type="checkbox"> Closing within 30 days <span id="closing-soon-count" class="hint" aria-live="polite"></span>
     </label>
+    <label class="check">
+      <input id="closing-soon-90" type="checkbox"> Closing soon (next 90 days) <span id="closing-soon-90-count" class="hint" aria-live="polite"></span>
+    </label>
   </div>
   <div class="bar">
     <span id="count" aria-live="polite"></span>
@@ -103,7 +106,7 @@ footer{color:var(--muted);font-size:.85rem;padding-top:2rem}
   <section class="subscribe" id="subscribe-calendars" aria-labelledby="subscribe-calendars-title">
     <h2 id="subscribe-calendars-title">Subscribe to deadline calendars</h2>
     <p>Add a calendar feed to your calendar app and GrantScout deadlines for that region appear as events. Each feed uses the dated deadlines listed below; regions whose grants are all rolling have no dated deadlines yet.</p>
-    <p><a href="?closing-30=1">Show only grants closing within 30 days</a> <span id="closing-soon-count-subscribe" class="note" aria-live="polite"></span></p>
+    <p><a href="?closing-30=1">Show only grants closing within 30 days</a> <span id="closing-soon-count-subscribe" class="note" aria-live="polite"></span> · <a href="?closing-90=1">Closing soon: next 90 days</a></p>
     <ul>
       <li><a href="calendar-eu.ics" data-region-calendar="EU">EU deadlines calendar</a> <span class="note" data-calendar-count="EU"></span></li>
       <li><a href="calendar-gcc.ics" data-region-calendar="GCC">GCC deadlines calendar</a> <span class="note" data-calendar-count="GCC"></span></li>

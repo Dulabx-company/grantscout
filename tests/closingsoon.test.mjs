@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { filterGrants, isClosingSoon, countClosingSoon, buildQueryParams, countActiveFilters } from "../public/filter.js";
+import { filterGrants, sortGrants, isClosingSoon, isClosingSoon90, countClosingSoon, countClosingSoon90, filterClosingSoon90, buildQueryParams, countActiveFilters, CLOSING_SOON_90_DAYS } from "../public/filter.js";
 
 const ORIG_DATE = Date;
 
@@ -75,4 +75,41 @@ test("buildQueryParams and countActiveFilters include closingSoon", () => {
   assert.equal(buildQueryParams({ closingSoon: false }), "");
   assert.equal(countActiveFilters({ closingSoon: true }), 1);
   assert.equal(countActiveFilters({ closingSoon: false }), 0);
+});
+
+test("isClosingSoon90 includes today and +90d inclusive, excludes +91, past, rolling", () => {
+  assert.equal(CLOSING_SOON_90_DAYS, 90);
+  withFixedDate("2026-12-15", () => {
+    assert.equal(isClosingSoon90({ deadline: "2026-12-15" }), true); // today
+    assert.equal(isClosingSoon90({ deadline: "2027-03-15" }), true); // +90 inclusive (Dec15->Mar15)
+    assert.equal(isClosingSoon90({ deadline: "2027-03-16" }), false); // +91
+    assert.equal(isClosingSoon90({ deadline: "2026-12-14" }), false); // past
+    assert.equal(isClosingSoon90({ deadline: "rolling" }), false);
+  });
+});
+
+test("closing-soon 90-day view keeps in-window, drops outside and rolling, soonest first", () => {
+  withFixedDate("2026-12-15", () => {
+    const mixed = [
+      { id: "plus90", title: "Plus90", funder: "F", region: "EU", deadline: "2027-03-15" },
+      { id: "plus31", title: "Plus31", funder: "F", region: "UAE", deadline: "2027-01-15" },
+      { id: "plus91", title: "Plus91", funder: "F", region: "EU", deadline: "2027-03-16" },
+      { id: "rolling", title: "Rolling", funder: "F", region: "EU", deadline: "rolling" },
+      { id: "past", title: "Past", funder: "F", region: "EU", deadline: "2026-12-14" },
+      { id: "today", title: "Today", funder: "F", region: "Qatar", deadline: "2026-12-15" },
+    ];
+    assert.deepEqual(filterClosingSoon90(mixed).map((g) => g.id), ["today", "plus31", "plus90"]);
+    // through the shared filter path the caller sorts soonest-first
+    const viaFilter = sortGrants(filterGrants(mixed, { closingSoon90: true }), "deadline-asc").map((g) => g.id);
+    assert.deepEqual(viaFilter, ["today", "plus31", "plus90"]);
+    assert.equal(countClosingSoon90(mixed), 3);
+    assert.equal(countClosingSoon90([]), 0);
+  });
+});
+
+test("closingSoon90 query param and active-filter count", () => {
+  assert.equal(buildQueryParams({ closingSoon90: true }), "closing-90=1");
+  assert.equal(buildQueryParams({ closingSoon90: false }), "");
+  assert.equal(countActiveFilters({ closingSoon90: true }), 1);
+  assert.equal(countActiveFilters({ closingSoon90: false }), 0);
 });
