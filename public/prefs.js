@@ -53,6 +53,7 @@ export function loadFilters(storage) {
   const sort = asString(parsed.sort);
   if (sort) out.sort = sort;
   if (parsed.hideClosed === true) out.hideClosed = true;
+  if (parsed.closingSoon === true) out.closingSoon = true;
   return out;
 }
 

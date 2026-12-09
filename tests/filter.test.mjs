@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, SORT_OPTIONS, createSectorIndex, filterBySectorIndex, debounce } from "../public/filter.js";
 import "./links.test.mjs";
 import "./hideclosed.test.mjs";
+import "./closingsoon.test.mjs";
 import "./prefs.test.mjs";
 
 const grants = [

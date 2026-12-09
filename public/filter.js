@@ -20,7 +20,19 @@ export function daysLeftMs(deadline) {
   return Math.ceil((deadlineMs(deadline) - startOfToday()) / 86400000);
 }
 
-export function filterGrants(grants, { region = "", text = "", before = "", sector = "", sectors = [], hideClosed = false, funder = "", sectorIndex = null } = {}) {
+export const CLOSING_SOON_DAYS = 30;
+
+export function isClosingSoon(grant, days = CLOSING_SOON_DAYS) {
+  if (!grant || grant.deadline === "rolling") return false;
+  const d = daysLeftMs(grant.deadline);
+  return Number.isFinite(d) && d >= 0 && d <= days;
+}
+
+export function countClosingSoon(grants, withinDays = CLOSING_SOON_DAYS) {
+  return grants.filter((g) => isClosingSoon(g, withinDays)).length;
+}
+
+export function filterGrants(grants, { region = "", text = "", before = "", sector = "", sectors = [], hideClosed = false, closingSoon = false, funder = "", sectorIndex = null } = {}) {
   const words = text.toLowerCase().split(/\s+/).filter(Boolean);
   const want = sectors.length ? sectors : sector ? [sector] : [];
   // With a pre-built sector index the sector test is a Set lookup instead
@@ -40,6 +52,7 @@ export function filterGrants(grants, { region = "", text = "", before = "", sect
       if (!words.every((w) => hay.includes(w))) return false;
     }
     if (before && g.deadline !== "rolling" && g.deadline > before) return false;
+    if (closingSoon && !isClosingSoon(g)) return false;
     if (hideClosed && isClosed(g)) return false;
     return true;
   });
@@ -104,13 +117,14 @@ export function toCSV(grants) {
  */
 export function buildQueryParams(filters = {}) {
   const p = new URLSearchParams();
-  const { region = "", sectors = [], text = "", before = "", sort = "", hideClosed = false, funder = "" } = filters;
+  const { region = "", sectors = [], text = "", before = "", sort = "", hideClosed = false, closingSoon = false, funder = "" } = filters;
   if (region) p.set("region", region);
   for (const s of sectors) p.append("sector", s);
   if (text) p.set("q", text);
   if (before) p.set("before", before);
   if (sort && sort !== "deadline-asc") p.set("sort", sort);
   if (hideClosed) p.set("hide-closed", "1");
+  if (closingSoon) p.set("closing-30", "1");
   if (funder) p.set("funder", funder);
   return p.toString();
 }
@@ -146,16 +160,18 @@ export function filterBySectorIndex(index, wantedSectors) {
 /**
  * Count how many filter criteria are currently active.
  * Considers non-empty region, non-empty sectors array, non-empty search text,
- * non-empty deadline before filter, hideClosed toggle, and funder.
+ * non-empty deadline before filter, hideClosed toggle, closingSoon toggle,
+ * and funder.
  */
 export function countActiveFilters(filters = {}) {
-  const { region = "", sectors = [], text = "", before = "", hideClosed = false, funder = "" } = filters;
+  const { region = "", sectors = [], text = "", before = "", hideClosed = false, closingSoon = false, funder = "" } = filters;
   let count = 0;
   if (region) count++;
   if (Array.isArray(sectors) && sectors.length > 0) count++;
   if (text && text.trim()) count++;
   if (before) count++;
   if (hideClosed) count++;
+  if (closingSoon) count++;
   if (funder) count++;
   return count;
 }
