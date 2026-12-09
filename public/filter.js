@@ -20,12 +20,15 @@ export function daysLeftMs(deadline) {
   return Math.ceil((deadlineMs(deadline) - startOfToday()) / 86400000);
 }
 
-export function filterGrants(grants, { region = "", text = "", before = "", sector = "", sectors = [], hideClosed = false, funder = "" } = {}) {
+export function filterGrants(grants, { region = "", text = "", before = "", sector = "", sectors = [], hideClosed = false, funder = "", sectorIndex = null } = {}) {
   const words = text.toLowerCase().split(/\s+/).filter(Boolean);
   const want = sectors.length ? sectors : sector ? [sector] : [];
+  // With a pre-built sector index the sector test is a Set lookup instead
+  // of scanning every grant's sectors array on each pass.
+  const sectorIds = sectorIndex && want.length ? filterBySectorIndex(sectorIndex, want) : null;
   return grants.filter((g) => {
     if (region && g.region !== region) return false;
-    if (want.length && !want.some((s) => (g.sectors || []).includes(s))) return false;
+    if (sectorIds ? !sectorIds.has(g.id) : want.length && !want.some((s) => (g.sectors || []).includes(s))) return false;
     if (funder && g.funder.toLowerCase() !== funder.trim().toLowerCase()) return false;
     if (words.length) {
       // Region joins the haystack so a keyword like "oman" or "uae" also
@@ -113,11 +116,6 @@ export function buildQueryParams(filters = {}) {
 }
 
 /**
- * Count how many filter criteria are currently active.
- * Considers non-empty region, non-empty sectors array, non-empty search text,
- * non-empty deadline before filter, and hideClosed toggle.
- */
-/**
  * Build a sector-to-grant-ids index for fast sector filtering.
  * Returns Map<sector, Set<grantId>>.
  */
@@ -145,6 +143,11 @@ export function filterBySectorIndex(index, wantedSectors) {
   return matched;
 }
 
+/**
+ * Count how many filter criteria are currently active.
+ * Considers non-empty region, non-empty sectors array, non-empty search text,
+ * non-empty deadline before filter, hideClosed toggle, and funder.
+ */
 export function countActiveFilters(filters = {}) {
   const { region = "", sectors = [], text = "", before = "", hideClosed = false, funder = "" } = filters;
   let count = 0;

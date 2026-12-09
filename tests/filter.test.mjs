@@ -254,6 +254,26 @@ test("filterBySectorIndex returns matching grant IDs", () => {
   assert.deepEqual([...empty].sort(), []);
 });
 
+test("filterGrants with sectorIndex matches the plain sector scan", () => {
+  const index = createSectorIndex(grants);
+  for (const sectors of [["health"], ["research", "innovation"], ["unknown"], []]) {
+    const viaIndex = filterGrants(grants, { sectors, sectorIndex: index }).map((g) => g.id).sort();
+    const viaScan = filterGrants(grants, { sectors }).map((g) => g.id).sort();
+    assert.deepEqual(viaIndex, viaScan);
+  }
+  // singular `sector` goes through the index too
+  const viaIndex = filterGrants(grants, { sector: "health", sectorIndex: index }).map((g) => g.id).sort();
+  const viaScan = filterGrants(grants, { sector: "health" }).map((g) => g.id).sort();
+  assert.deepEqual(viaIndex, viaScan);
+  // no sectors wanted: index ignored, everything passes the sector test
+  assert.deepEqual(filterGrants(grants, { sectorIndex: index }), grants);
+  // sector filter composes with the other criteria when indexed
+  assert.deepEqual(
+    filterGrants(grants, { sectors: ["health"], region: "EU", sectorIndex: index }).map((g) => g.id),
+    ["a"],
+  );
+});
+
 test("funder exact-match filter keeps only matching funder (case-insensitive)", () => {
   const out = filterGrants(grants, { funder: "Gulf Trust" });
   assert.equal(out.length, 1);

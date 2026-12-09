@@ -1,4 +1,4 @@
-import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, SORT_OPTIONS, debounce } from "./filter.js";
+import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, SORT_OPTIONS, createSectorIndex, debounce } from "./filter.js";
 import { daysLeft } from "./daysleft.js";
 import { openInNewTab } from "./links.js";
 import { loadFilters, saveFilters, clearSavedFilters } from "./prefs.js";
@@ -87,10 +87,11 @@ function syncURL() {
 }
 
 let allGrants = [];
+let sectorIndex = null;
 
 function render() {
   const filters = currentFilters();
-  const filtered = sortGrants(filterGrants(allGrants, filters), filters.sort);
+  const filtered = sortGrants(filterGrants(allGrants, { ...filters, sectorIndex }), filters.sort);
   els.count.textContent = `${filtered.length} grants`;
   els.results.textContent = "";
   els.empty.hidden = filtered.length > 0;
@@ -183,7 +184,7 @@ els.hideClosed.addEventListener("change", render);
 
 els.export.addEventListener("click", () => {
   const filters = currentFilters();
-  const csv = toCSV(sortGrants(filterGrants(allGrants, filters), filters.sort));
+  const csv = toCSV(sortGrants(filterGrants(allGrants, { ...filters, sectorIndex }), filters.sort));
   const blob = new Blob([csv], { type: "text/csv;charset=utf-8" });
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
@@ -271,6 +272,9 @@ fetch("grants.json")
   })
   .then((data) => {
     allGrants = data;
+    // Built once: every render/export filter pass checks sector membership
+    // against this index instead of scanning each grant's sectors array.
+    sectorIndex = createSectorIndex(data);
     // Populate sector <select> from actual grant data, sorted alphabetically.
     const uniqueSectors = [...new Set(data.flatMap((g) => g.sectors || []))].sort();
     for (const s of uniqueSectors) {
