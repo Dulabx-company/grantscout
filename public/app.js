@@ -151,6 +151,26 @@ function render() {
     const n = countActiveFilters(filters);
     fc.textContent = n ? `(${n})` : "";
   }
+
+  updateCalendarCounts();
+}
+
+// Fill in the dated-deadline count next to each calendar subscribe link.
+// The links themselves are plain anchors in index.html, so they work even
+// if this script fails; counts come from the already-loaded grants and
+// mirror build.py's _ics_date rule (YYYY-MM-DD only, no rolling/undated).
+function updateCalendarCounts() {
+  const datedByRegion = new Map();
+  for (const g of allGrants) {
+    if (/^\d{4}-\d{2}-\d{2}$/.test(g.deadline || "")) {
+      datedByRegion.set(g.region, (datedByRegion.get(g.region) || 0) + 1);
+    }
+  }
+  for (const el of document.querySelectorAll("[data-calendar-count]")) {
+    const region = el.dataset.calendarCount;
+    const n = datedByRegion.get(region) || 0;
+    el.textContent = n ? `(${n} dated deadlines)` : "(no dated deadlines yet — rolling only)";
+  }
 }
 
 els.region.addEventListener("change", render);
@@ -357,29 +377,4 @@ fetch("sector-feeds.json")
   })
   .catch(() => {
     // Silently ignore if sector-feeds.json is missing.
-  });
-
-// Fetch and display per-region ICS deadline calendar links.
-fetch("calendar-feeds.json")
-  .then((res) => {
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    return res.json();
-  })
-  .then((map) => {
-    const container = document.getElementById("region-calendars");
-    if (!container || Object.keys(map).length === 0) return;
-    const span = document.createElement("span");
-    span.className = "region-calendars";
-    span.textContent = "Deadline calendars:";
-    for (const [region, filename] of Object.entries(map).sort()) {
-      const a = document.createElement("a");
-      a.href = filename;
-      a.title = `ICS deadline calendar for ${region} grants`;
-      a.textContent = region;
-      span.append(a);
-    }
-    container.append(span);
-  })
-  .catch(() => {
-    // Silently ignore if calendar-feeds.json is missing.
   });
