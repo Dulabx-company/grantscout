@@ -1,4 +1,4 @@
-import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, SORT_OPTIONS } from "./filter.js";
+import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, SORT_OPTIONS, debounce } from "./filter.js";
 import { daysLeft } from "./daysleft.js";
 import { openInNewTab } from "./links.js";
 import { loadFilters, saveFilters, clearSavedFilters } from "./prefs.js";
@@ -155,7 +155,7 @@ function render() {
 
 els.region.addEventListener("change", render);
 els.sector.addEventListener("change", render);
-els.q.addEventListener("input", render);
+els.q.addEventListener("input", debounce(render, 300));
 els.before.addEventListener("change", render);
 els.funder.addEventListener("change", render);
 els.sort.addEventListener("change", render);
