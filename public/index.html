@@ -46,6 +46,14 @@ footer{color:var(--muted);font-size:.85rem;padding-top:2rem}
 .region-feeds a,.sector-feeds a,.region-calendars a{color:var(--accent);margin-left:.3rem;text-decoration:none}
 .region-feeds a:hover,.sector-feeds a:hover,.region-calendars a:hover{text-decoration:underline}
 .by img.brand{vertical-align:middle;border-radius:4px}
+.subscribe{background:var(--surface);border-left:3px solid var(--accent);border-radius:8px;padding:.8rem 1rem;margin-bottom:1rem}
+.subscribe h2{margin:0 0 .4rem;font-size:1rem}
+.subscribe p{margin:0 0 .6rem;color:var(--muted);font-size:.9rem}
+.subscribe ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:.4rem 1rem}
+.subscribe li{font-size:.9rem}
+.subscribe a{color:var(--accent);text-decoration:none}
+.subscribe a:hover{text-decoration:underline}
+.subscribe .note{color:var(--muted);font-size:.85rem}
 </style>
 </head>
 <body>
@@ -88,8 +96,21 @@ footer{color:var(--muted);font-size:.85rem;padding-top:2rem}
     <a href="feed.xml">Atom feed</a>
     <span id="region-feeds"></span>
     <span id="sector-feeds"></span>
-    <span id="region-calendars"></span>
   </div>
+  <section class="subscribe" id="subscribe-calendars" aria-labelledby="subscribe-calendars-title">
+    <h2 id="subscribe-calendars-title">Subscribe to deadline calendars</h2>
+    <p>Add a calendar feed to your calendar app and GrantScout deadlines for that region appear as events. Each feed uses the dated deadlines listed below; regions whose grants are all rolling have no dated deadlines yet.</p>
+    <ul>
+      <li><a href="calendar-eu.ics" data-region-calendar="EU">EU deadlines calendar</a> <span class="note" data-calendar-count="EU"></span></li>
+      <li><a href="calendar-gcc.ics" data-region-calendar="GCC">GCC deadlines calendar</a> <span class="note" data-calendar-count="GCC"></span></li>
+      <li><a href="calendar-kuwait.ics" data-region-calendar="Kuwait">Kuwait deadlines calendar</a> <span class="note" data-calendar-count="Kuwait"></span></li>
+      <li><a href="calendar-bahrain.ics" data-region-calendar="Bahrain">Bahrain deadlines calendar</a> <span class="note" data-calendar-count="Bahrain"></span></li>
+      <li><a href="calendar-oman.ics" data-region-calendar="Oman">Oman deadlines calendar</a> <span class="note" data-calendar-count="Oman"></span></li>
+      <li><a href="calendar-qatar.ics" data-region-calendar="Qatar">Qatar deadlines calendar</a> <span class="note" data-calendar-count="Qatar"></span></li>
+      <li><a href="calendar-saudi-arabia.ics" data-region-calendar="Saudi Arabia">Saudi Arabia deadlines calendar</a> <span class="note" data-calendar-count="Saudi Arabia"></span></li>
+      <li><a href="calendar-uae.ics" data-region-calendar="UAE">UAE deadlines calendar</a> <span class="note" data-calendar-count="UAE"></span></li>
+    </ul>
+  </section>
   <div id="empty" hidden>
     <p class="empty-msg">No grants to show. Adjust your filters or clear them.</p>
     <button id="empty-clear" type="button">Clear filters and show all grants</button>
