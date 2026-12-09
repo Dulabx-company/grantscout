@@ -1,0 +1,16 @@
+{
+  "id": "fi-business-finland-energy-aid",
+  "title": "Energy Aid",
+  "funder": "Business Finland",
+  "region": "Finland",
+  "sectors": [
+    "energy",
+    "sustainability",
+    "investment",
+    "business"
+  ],
+  "deadline": "rolling",
+  "url": "https://www.businessfinland.fi/en/services/funding/funding-services/energy-aid/",
+  "summary": "Business Finland Energy Aid continuous call for companies and organisations of all sizes supporting investment and audit projects carried out in Finland that improve energy efficiency and savings or promote renewable energy through new technology. No fixed application deadline is listed on the page.",
+  "source": "curated"
+}
