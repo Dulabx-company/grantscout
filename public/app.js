@@ -1,6 +1,6 @@
 import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, countClosingSoon, SORT_OPTIONS, createSectorIndex, debounce } from "./filter.js";
 import { daysLeft } from "./daysleft.js";
-import { openInNewTab } from "./links.js";
+import { openInNewTab, safeGrantUrl } from "./links.js";
 import { loadFilters, saveFilters, clearSavedFilters } from "./prefs.js";
 
 const SECTORS = []; // populated from grants.json at runtime
@@ -107,7 +107,7 @@ function render() {
     article.className = "grant";
 
     const a = document.createElement("a");
-    a.href = g.url;
+    a.href = safeGrantUrl(g.url);
     openInNewTab(a);
     a.textContent = g.title;
 
