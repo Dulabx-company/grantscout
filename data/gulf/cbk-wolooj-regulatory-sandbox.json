@@ -1,0 +1,11 @@
+{
+  "id": "cbk-wolooj-regulatory-sandbox",
+  "title": "Innovation Hub Wolooj - Regulatory Sandbox",
+  "funder": "Central Bank of Kuwait",
+  "region": "Kuwait",
+  "sectors": ["fintech", "regulatory-sandbox", "startups", "innovation"],
+  "deadline": "rolling",
+  "url": "https://www.cbk.gov.kw/en/legislation-and-regulation/innovation-hub/apply",
+  "summary": "Wolooj regulatory sandbox where startups and fintech firms test new technologies, products, and services under CBK supervision. Cohort themes: cybersecurity and data privacy, regulatory compliance, sustainable finance, open banking, and AI in finance. Stages: pre-application, application, guidance, pilot, graduation. Access limited to products under CBK jurisdiction.",
+  "source": "curated"
+}
