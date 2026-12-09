@@ -1,4 +1,4 @@
-import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, countClosingSoon, countClosingSoon90, SORT_OPTIONS, createSectorIndex, debounce } from "./filter.js";
+import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, countClosingSoon, countClosingSoon90, resolveRegionParam, SORT_OPTIONS, createSectorIndex, debounce } from "./filter.js";
 import { daysLeft } from "./daysleft.js";
 import { openInNewTab, safeGrantUrl } from "./links.js";
 import { loadFilters, saveFilters, clearSavedFilters } from "./prefs.js";
@@ -49,7 +49,10 @@ try {
 }
 
 const params = new URLSearchParams(location.search);
-els.region.value = params.get("region") || savedFilters.region || "";
+// Region options only exist after grants.json loads (below), so setting
+// els.region.value here would silently drop a shared ?region= link. Hold
+// the wanted value and apply it once the options exist, like funder.
+const wantedRegion = params.get("region") || savedFilters.region || "";
 els.sort.value = params.get("sort") || savedFilters.sort || "deadline-asc";
 els.q.value = params.get("q") || savedFilters.text || "";
 els.before.value = params.get("before") || savedFilters.before || "";
@@ -324,6 +327,9 @@ fetch("grants.json")
       opt.textContent = r;
       els.region.append(opt);
     }
+    // Apply the shared-link / remembered region now that the options exist;
+    // an unknown ?region= falls back to all regions instead of an empty page.
+    els.region.value = resolveRegionParam(wantedRegion, uniqueRegions);
     // Funder <select> from actual grant data, sorted, case-preserved.
     const uniqueFunders = [...new Set(data.map((g) => g.funder))].sort();
     for (const f of uniqueFunders) {

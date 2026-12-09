@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { filterGrants, sortGrants, isClosingSoon, isClosingSoon90, countClosingSoon, countClosingSoon90, filterClosingSoon90, buildQueryParams, countActiveFilters, CLOSING_SOON_90_DAYS } from "../public/filter.js";
+import { filterGrants, sortGrants, isClosingSoon, isClosingSoon90, countClosingSoon, countClosingSoon90, filterClosingSoon90, resolveRegionParam, buildQueryParams, countActiveFilters, CLOSING_SOON_90_DAYS } from "../public/filter.js";
 
 const ORIG_DATE = Date;
 
@@ -112,4 +112,57 @@ test("closingSoon90 query param and active-filter count", () => {
   assert.equal(buildQueryParams({ closingSoon90: false }), "");
   assert.equal(countActiveFilters({ closingSoon90: true }), 1);
   assert.equal(countActiveFilters({ closingSoon90: false }), 0);
+});
+
+test("filterClosingSoon90 region param filters, keeps soonest first (t_mocca_imtetj4sxy)", () => {
+  withFixedDate("2026-12-15", () => {
+    const mixed = [
+      { id: "eu-late", title: "EU late", funder: "F", region: "EU", deadline: "2027-03-01" },
+      { id: "uae-soon", title: "UAE soon", funder: "F", region: "UAE", deadline: "2026-12-20" },
+      { id: "eu-soon", title: "EU soon", funder: "F", region: "EU", deadline: "2026-12-18" },
+      { id: "uae-rolling", title: "UAE rolling", funder: "F", region: "UAE", deadline: "rolling" },
+      { id: "saudi", title: "Saudi", funder: "F", region: "Saudi Arabia", deadline: "2026-12-25" },
+    ];
+    assert.deepEqual(filterClosingSoon90(mixed, { region: "EU" }).map((g) => g.id), ["eu-soon", "eu-late"]);
+    assert.deepEqual(filterClosingSoon90(mixed, { region: "UAE" }).map((g) => g.id), ["uae-soon"]);
+    assert.deepEqual(filterClosingSoon90(mixed, { region: "Saudi Arabia" }).map((g) => g.id), ["saudi"]);
+    // default (no region) = all regions, still soonest first, rolling excluded
+    assert.deepEqual(
+      filterClosingSoon90(mixed).map((g) => g.id),
+      ["eu-soon", "uae-soon", "saudi", "eu-late"],
+    );
+    // shared-filter path agrees
+    const viaFilter = sortGrants(filterGrants(mixed, { closingSoon90: true, region: "EU" }), "deadline-asc").map((g) => g.id);
+    assert.deepEqual(viaFilter, ["eu-soon", "eu-late"]);
+  });
+});
+
+test("resolveRegionParam: known region kept, unknown/empty falls back to all", () => {
+  const available = ["EU", "UAE", "Saudi Arabia"];
+  assert.equal(resolveRegionParam("EU", available), "EU");
+  assert.equal(resolveRegionParam("Saudi Arabia", available), "Saudi Arabia");
+  assert.equal(resolveRegionParam("Atlantis", available), "");
+  assert.equal(resolveRegionParam("", available), "");
+  assert.equal(resolveRegionParam(null, available), "");
+  assert.equal(resolveRegionParam("EU", null), "");
+  // a resolved-unknown falls back to the unfiltered closing-soon view
+  withFixedDate("2026-12-15", () => {
+    const mixed = [
+      { id: "a", title: "A", funder: "F", region: "EU", deadline: "2026-12-20" },
+      { id: "b", title: "B", funder: "F", region: "UAE", deadline: "rolling" },
+    ];
+    const region = resolveRegionParam(new URLSearchParams("closing-90=1&region=Atlantis").get("region"), ["EU", "UAE"]);
+    assert.equal(region, "");
+    assert.deepEqual(filterClosingSoon90(mixed, { region }).map((g) => g.id), ["a"]);
+    const known = resolveRegionParam(new URLSearchParams("closing-90=1&region=EU").get("region"), ["EU", "UAE"]);
+    assert.deepEqual(filterClosingSoon90(mixed, { region: known }).map((g) => g.id), ["a"]);
+  });
+});
+
+test("closing-90+region share link round-trips through buildQueryParams", () => {
+  const qs = buildQueryParams({ closingSoon90: true, region: "Saudi Arabia" });
+  const p = new URLSearchParams(qs);
+  assert.equal(p.get("closing-90"), "1");
+  assert.equal(p.get("region"), "Saudi Arabia");
+  assert.equal(countActiveFilters({ closingSoon90: true, region: "Saudi Arabia" }), 2);
 });

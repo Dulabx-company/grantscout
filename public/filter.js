@@ -43,9 +43,23 @@ export function countClosingSoon90(grants) {
 
 // The "Closing soon" view: only dated deadlines in the next 90 days
 // (today inclusive, UTC), soonest first. Rolling entries never appear:
-// they have no date to invent one from.
-export function filterClosingSoon90(grants) {
-  return sortGrants(grants.filter((g) => isClosingSoon90(g)), "deadline-asc");
+// they have no date to invent one from. An optional region narrows the
+// view to that region (e.g. EU, UAE, Saudi Arabia as in grants.json).
+export function filterClosingSoon90(grants, { region = "" } = {}) {
+  return sortGrants(
+    grants.filter((g) => isClosingSoon90(g) && (!region || g.region === region)),
+    "deadline-asc",
+  );
+}
+
+// Resolve a ?region= value from a shared link against the regions that
+// actually exist in grants.json. Unknown or empty values fall back to ""
+// (all regions) so a stale/shortlist link never yields an empty page.
+export function resolveRegionParam(requested, availableRegions) {
+  if (!requested) return "";
+  return Array.isArray(availableRegions) && availableRegions.includes(requested)
+    ? requested
+    : "";
 }
 
 export function filterGrants(grants, { region = "", text = "", before = "", sector = "", sectors = [], hideClosed = false, closingSoon = false, closingSoon90 = false, funder = "", sectorIndex = null } = {}) {
