@@ -126,6 +126,28 @@ def test_atom_parses_one_entry_per_grant_and_escapes(tmp_path):
     assert any(s == "F · UAE · deadline rolling. S" for s in summaries)
 
 
+def test_atom_entry_ids_unique_when_urls_shared():
+    # KFAS regression: two programmes can share one official URL but
+    # have different entry ids; Atom <id> must still be unique per entry.
+    entries = [
+        {**BASE_ENTRY, "id": "kfas-applied-research-grant"},
+        {**BASE_ENTRY, "id": "kuwait-kfas-applied-research-grants"},
+    ]
+    feed = build.atom(entries, UPDATED)
+    doc = xml.dom.minidom.parseString(feed.encode("utf-8"))
+    ids = [n.firstChild.data for n in doc.getElementsByTagNameNS(build.ATOM, "id")
+           if n.parentNode.localName == "entry"]
+    assert len(ids) == 2
+    assert len(set(ids)) == 2
+    assert set(ids) == {
+        build.SITE + "grants/kfas-applied-research-grant",
+        build.SITE + "grants/kuwait-kfas-applied-research-grants",
+    }
+    links = [n.getAttribute("href") for n in doc.getElementsByTagNameNS(build.ATOM, "link")
+             if n.parentNode.localName == "entry"]
+    assert links == ["https://example.org/grant", "https://example.org/grant"]
+
+
 # ---- enrich_urgency tests ----
 
 def test_enrich_urgency_critical_within_three_days():

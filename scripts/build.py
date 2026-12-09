@@ -272,7 +272,11 @@ def _atom_feed(entries, title: str, feed_url: str, updated: str) -> str:
         url = entry["url"]
         node = ET.SubElement(root, f"{{{ATOM}}}entry")
         ET.SubElement(node, f"{{{ATOM}}}title").text = entry["title"]
-        ET.SubElement(node, f"{{{ATOM}}}id").text = url
+        # Atom <id> must be unique per entry; the official URL is not
+        # unique (e.g. KFAS Applied/Policy/Young pairs share one page
+        # URL across Kuwait and GCC records). Use the entry id, which
+        # collect() already dedupes, namespaced under the site.
+        ET.SubElement(node, f"{{{ATOM}}}id").text = SITE + "grants/" + entry["id"]
         ET.SubElement(node, f"{{{ATOM}}}link", {"href": url})
         ET.SubElement(node, f"{{{ATOM}}}updated").text = updated
         urgency = entry.get("urgency", "")
