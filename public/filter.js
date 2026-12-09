@@ -117,6 +117,34 @@ export function buildQueryParams(filters = {}) {
  * Considers non-empty region, non-empty sectors array, non-empty search text,
  * non-empty deadline before filter, and hideClosed toggle.
  */
+/**
+ * Build a sector-to-grant-ids index for fast sector filtering.
+ * Returns Map<sector, Set<grantId>>.
+ */
+export function createSectorIndex(grants) {
+  const index = new Map();
+  for (const g of grants) {
+    for (const s of g.sectors || []) {
+      if (!index.has(s)) index.set(s, new Set());
+      index.get(s).add(g.id);
+    }
+  }
+  return index;
+}
+
+/**
+ * Fast sector filter using a pre-built sector index.
+ * Returns grant IDs that match any of the wanted sectors.
+ */
+export function filterBySectorIndex(index, wantedSectors) {
+  const matched = new Set();
+  for (const s of wantedSectors) {
+    const ids = index.get(s);
+    if (ids) for (const id of ids) matched.add(id);
+  }
+  return matched;
+}
+
 export function countActiveFilters(filters = {}) {
   const { region = "", sectors = [], text = "", before = "", hideClosed = false, funder = "" } = filters;
   let count = 0;
