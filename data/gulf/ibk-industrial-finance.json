@@ -1,12 +1,12 @@
 {
   "id": "ibk-industrial-finance",
-  "title": "Industrial Bank of Kuwait Industrial and Small Enterprises Finance",
+  "title": "Industrial Bank of Kuwait Industrial Loan",
   "funder": "Industrial Bank of Kuwait",
   "region": "Kuwait",
-  "sectors": ["sme-finance", "industrial-finance", "small-enterprises", "medium-term-loans"],
+  "sectors": ["sme-finance", "industrial-finance", "medium-term-loans"],
   "deadline": "rolling",
-  "url": "https://www.ibkuwt.com/en/",
-  "summary": "The Industrial Bank of Kuwait, established by the Government of Kuwait in 1973, provides medium and long term financing for the establishment, expansion and modernization of industrial sectors, and finances small industry, handicrafts and commercial services enterprises.",
+  "url": "https://www.ibkuwt.com/en/industrial-loan/",
+  "summary": "Industrial loans provided by the Industrial Bank of Kuwait are medium or long-term loans aimed at supporting industrial projects, marine and oil field service sectors and other industrial supportive services.",
   "source": "curated"
 }
 
