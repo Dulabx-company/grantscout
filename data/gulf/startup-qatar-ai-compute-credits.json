@@ -1,0 +1,12 @@
+{
+  "id": "startup-qatar-ai-compute-credits",
+  "title": "Startup Qatar AI Compute Credits",
+  "funder": "Startup Qatar (Invest Qatar)",
+  "region": "Qatar",
+  "sectors": ["startup", "ai", "machine learning", "cloud compute", "data"],
+  "deadline": "rolling",
+  "url": "https://startupqatar.qa/en/ai-credits",
+  "summary": "Grant-based incentive giving eligible startups subsidized access to cloud compute platforms, including GPU and AI-optimized environments, through capped compute credits. Open to early-stage and growth-oriented startups with current or planned development operations in Qatar and a demonstrable use of AI, machine learning or data-driven innovation.",
+  "source": "curated"
+}
+
