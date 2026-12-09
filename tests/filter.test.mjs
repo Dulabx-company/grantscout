@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, SORT_OPTIONS } from "../public/filter.js";
+import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, SORT_OPTIONS, createSectorIndex, filterBySectorIndex } from "../public/filter.js";
 import "./links.test.mjs";
 import "./hideclosed.test.mjs";
 import "./prefs.test.mjs";
@@ -218,6 +218,40 @@ test("countActiveFilters counts active non-default filter controls", () => {
     }),
     5,
   );
+});
+
+test("createSectorIndex builds Map sector -> Set of grant IDs", () => {
+  const grants = [
+    { id: "a", sectors: ["research", "health"] },
+    { id: "b", sectors: ["innovation"] },
+    { id: "c", sectors: ["health"] },
+    { id: "d", sectors: [] },
+  ];
+  const index = createSectorIndex(grants);
+  assert.ok(index.has("research"));
+  assert.ok(index.has("health"));
+  assert.ok(index.has("innovation"));
+  assert.deepEqual([...index.get("research")].sort(), ["a"]);
+  assert.deepEqual([...index.get("health")].sort(), ["a", "c"]);
+  assert.deepEqual([...index.get("innovation")].sort(), ["b"]);
+  assert.ok(!index.has("unknown"));
+});
+
+test("filterBySectorIndex returns matching grant IDs", () => {
+  const grants = [
+    { id: "a", sectors: ["research", "health"] },
+    { id: "b", sectors: ["innovation"] },
+    { id: "c", sectors: ["health"] },
+  ];
+  const index = createSectorIndex(grants);
+  const matched = filterBySectorIndex(index, ["health"]);
+  assert.deepEqual([...matched].sort(), ["a", "c"]);
+  const multi = filterBySectorIndex(index, ["health", "innovation"]);
+  assert.deepEqual([...multi].sort(), ["a", "b", "c"]);
+  const none = filterBySectorIndex(index, ["unknown"]);
+  assert.deepEqual([...none].sort(), []);
+  const empty = filterBySectorIndex(index, []);
+  assert.deepEqual([...empty].sort(), []);
 });
 
 test("funder exact-match filter keeps only matching funder (case-insensitive)", () => {
