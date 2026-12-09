@@ -244,3 +244,17 @@ test("funder filter combined with sector filter works", () => {
   assert.equal(out[0].id, "c");
 });
 
+test("text filter also matches the region name", () => {
+  // "EU" / "UAE" appear nowhere in the grants' title, summary, funder or
+  // sectors, only as their region — the search still finds them.
+  assert.equal(filterGrants(grants, { text: "eu" }).length, 1);
+  assert.equal(filterGrants(grants, { text: "uae" }).length, 1);
+  // a region keyword combined with a content keyword narrows correctly
+  assert.deepEqual(
+    filterGrants(grants, { text: "uae innovation" }).map((g) => g.id),
+    ["b"],
+  );
+  // and a keyword that matches no region and no text still returns nothing
+  assert.equal(filterGrants(grants, { text: "mozambique" }).length, 0);
+});
+

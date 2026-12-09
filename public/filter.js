@@ -28,7 +28,10 @@ export function filterGrants(grants, { region = "", text = "", before = "", sect
     if (want.length && !want.some((s) => (g.sectors || []).includes(s))) return false;
     if (funder && g.funder.toLowerCase() !== funder.trim().toLowerCase()) return false;
     if (words.length) {
-      const hay = [g.title, g.summary, g.funder, ...(g.sectors || [])]
+      // Region joins the haystack so a keyword like "oman" or "uae" also
+      // matches grants whose title/summary/funder/sectors never spell the
+      // region name out.
+      const hay = [g.title, g.summary, g.funder, g.region, ...(g.sectors || [])]
         .join(" ")
         .toLowerCase();
       if (!words.every((w) => hay.includes(w))) return false;
