@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, SORT_OPTIONS, createSectorIndex, filterBySectorIndex } from "../public/filter.js";
+import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, SORT_OPTIONS, createSectorIndex, filterBySectorIndex, debounce } from "../public/filter.js";
 import "./links.test.mjs";
 import "./hideclosed.test.mjs";
 import "./prefs.test.mjs";
@@ -292,3 +292,14 @@ test("text filter also matches the region name", () => {
   assert.equal(filterGrants(grants, { text: "mozambique" }).length, 0);
 });
 
+
+test("debounce delays execution until timeout", async () => {
+  let calls = 0;
+  const debounced = debounce(() => { calls += 1; }, 50);
+  debounced();
+  debounced();
+  debounced();
+  assert.equal(calls, 0);
+  await new Promise((r) => setTimeout(r, 120));
+  assert.equal(calls, 1);
+});

@@ -156,3 +156,12 @@ export function countActiveFilters(filters = {}) {
   if (funder) count++;
   return count;
 }
+
+export function debounce(fn, wait) {
+  let timeout;
+  return function (...args) {
+    clearTimeout(timeout);
+    timeout = setTimeout(() => fn(...args), wait);
+  };
+}
+
