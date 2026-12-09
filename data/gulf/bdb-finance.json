@@ -3,7 +3,7 @@
   "title": "BDB Finance",
   "funder": "Bahrain Development Bank",
   "region": "Bahrain",
-  "sectors": ["SME", "financing", "manufacturing", "ICT"],
+  "sectors": ["smes", "financing", "manufacturing", "ICT"],
   "deadline": "rolling",
   "url": "https://www.bdb-bh.com/financial-services/finance/",
   "summary": "Bahrain Development Bank financing (Islamic Sharia compliant and conventional) from BHD 3,000 for assets such as plant or machinery, or working capital, with repayment and grace periods for sectors including manufacturing, ICT, agribusiness, healthcare, tourism and education.",
