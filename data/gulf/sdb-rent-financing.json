@@ -1,0 +1,12 @@
+{
+  "id": "sdb-rent-financing",
+  "title": "SDB Rent Financing",
+  "funder": "Social Development Bank (SDB)",
+  "region": "Saudi Arabia",
+  "sectors": ["smes", "micro-enterprises", "working-capital"],
+  "deadline": "rolling",
+  "url": "https://www.sdb.gov.sa/en/facilities-financing/rent-financing",
+  "summary": "Short-term financing for small and micro-enterprises in Saudi Arabia covering up to six months of rented property costs. Amounts SAR 50,000 to SAR 1.5 million, duration up to 12 months, fully electronic application with no branch visits. Administrative fees 8 percent.",
+  "source": "curated"
+}
+
