@@ -47,6 +47,33 @@ test("shortlistMarkdown: an unsafe grant url degrades to a plain title, never a 
   assert.ok(!md.includes("javascript:"));
 });
 
+test("shortlistMarkdown: markdown metacharacters in title/funder cannot inject links or new lines", () => {
+  const evil = [{
+    id: "x",
+    title: "Evil ](https://bad.example/phish) [click](https://bad.example) `code` # Heading\n- injected item",
+    funder: "Mallory | *star* <script>",
+    region: "EU",
+    deadline: "2027-01-01] (https://bad.example)",
+    url: "https://example.com/safe)",
+  }];
+  const md = shortlistMarkdown(evil, new Set(["x"]));
+  assert.equal(md.split("\n").length, 1);
+  // the only live link is the official one, with its stray ")" percent-escaped
+  assert.ok(md.includes("[Evil \\]\\(https://bad.example/phish\\) \\[click\\]\\(https://bad.example\\) \\`code\\` \\# Heading - injected item](https://example.com/safe%29)"));
+  assert.ok(md.includes("Mallory \\| \\*star\\* \\<script\\>"));
+  assert.ok(md.includes("deadline: 2027-01-01\\] \\(https://bad.example\\)"));
+  assert.ok(!md.includes("](https://bad.example/phish)"));
+  assert.ok(!md.includes("\n- injected"));
+});
+
+test("shortlistMarkdown: plain titles, funders and deadlines stay readable (no noisy escapes)", () => {
+  const plain = [{ id: "x", title: "R&D Fund 2027!", funder: "Acme + Co.", region: "EU", deadline: "2027-06-01", url: "https://example.com/a" }];
+  assert.equal(
+    shortlistMarkdown(plain, new Set(["x"])),
+    "- [R&D Fund 2027!](https://example.com/a) — Acme + Co. — deadline: 2027-06-01",
+  );
+});
+
 test("shortlistMarkdown: caps at MAX_SHORTLIST and says so instead of truncating silently", () => {
   const many = Array.from({ length: MAX_SHORTLIST + 3 }, (_, i) => ({
     id: `g${i}`,
