@@ -26,10 +26,40 @@ export function watchedGrants(grants, watched) {
   return sortGrants(picked, "deadline-asc");
 }
 
+/**
+ * Escape text copied verbatim from grants.json into a Markdown line.
+ *
+ * A title/funder like `Evil ](https://bad.example) [x` or one containing a
+ * newline would otherwise close the link/label early, inject a new link,
+ * heading or list item, or start an inline/code span in a document the
+ * viewer pastes the shortlist into. Backslash-escape the Markdown
+ * metacharacters that act mid-line (\ ` * _ [ ] ( ) # | < > ~) and
+ * collapse every control character (incl. CR/LF) to a single space so
+ * each grant stays on its own line. `-`, `.` and `+` are left alone:
+ * mid-line they are plain text (deadlines like 2027-06-01 stay readable).
+ * Plain titles/funders are untouched.
+ */
+function escapeMarkdownText(value) {
+  return String(value ?? "")
+    .replace(/[\u0000-\u001f\u007f]+/g, " ")
+    .replace(/[\\`*_[\]()#|<>~]/g, "\\$&");
+}
+
+/**
+ * Escape a URL for the `(url)` part of a Markdown link.
+ * safeGrantUrl already guarantees https-only (anything else is "#"), but a
+ * literal ")" or "<" inside an https URL would still close the link early
+ * in some renderers, so percent-escape those two characters only.
+ */
+function escapeMarkdownUrl(url) {
+  return String(url).replace(/</g, "%3C").replace(/>/g, "%3E").replace(/\)/g, "%29");
+}
+
 function shortlistLine(g) {
   const url = safeGrantUrl(g.url);
-  const title = url === "#" ? String(g.title ?? "") : `[${g.title}](${url})`;
-  return `- ${title} — ${g.funder} — deadline: ${g.deadline}`;
+  const title = escapeMarkdownText(g.title);
+  const linked = url === "#" ? title : `[${title}](${escapeMarkdownUrl(url)})`;
+  return `- ${linked} — ${escapeMarkdownText(g.funder)} — deadline: ${escapeMarkdownText(g.deadline)}`;
 }
 
 /**
