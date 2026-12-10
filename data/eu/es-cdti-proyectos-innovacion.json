@@ -1,0 +1,11 @@
+{
+  "id": "es-cdti-proyectos-innovacion",
+  "title": "CDTI innovation projects (Proyectos de Innovación)",
+  "funder": "CDTI (Centro para el Desarrollo Tecnológico y la Innovación), Spain",
+  "region": "EU",
+  "sectors": ["smes", "manufacturing", "innovation"],
+  "deadline": "rolling",
+  "url": "https://www.cdti.es/proyectos-de-innovacion",
+  "summary": "CDTI partially repayable loans for applied, near-market innovation: Línea Directa de Innovación (emerging-technology adoption), Línea Directa de Expansión (technology investment in disadvantaged regions, including DANA-affected areas), LIEE lines for test and experimentation infrastructure, and FEMPA-cofinanced aquaculture and fish-processing investment.",
+  "source": "curated"
+}

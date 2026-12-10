@@ -1,0 +1,11 @@
+{
+  "id": "es-cdti-aprs-prestamos",
+  "title": "CDTI subsidized loans for business R&D (partially repayable aids)",
+  "funder": "CDTI (Centro para el Desarrollo Tecnológico y la Innovación), Spain",
+  "region": "EU",
+  "sectors": ["financing", "research", "innovation"],
+  "deadline": "rolling",
+  "url": "https://www.cdti.es/aprs-2",
+  "summary": "CDTI's subsidized long-term loans for business R&D and innovation: fixed interest below market rate, with a non-repayable part of up to 33% of the loan depending on project type, making it the most competitive public instrument on the Spanish market. Most subsidized partially repayable loans can be requested any time of year without a prior call, through the CDTI electronic portal.",
+  "source": "curated"
+}
