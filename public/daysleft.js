@@ -5,9 +5,15 @@
 // grant closing today as "1 day left".
 export function daysLeft(deadline) {
   if (deadline === "rolling") return null;
+  if (typeof deadline !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(deadline)) return null;
+  const [y, m, d] = deadline.split("-").map(Number);
   const now = new Date();
   const today = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
-  const dest = Date.parse(`${deadline}T00:00:00Z`);
+  const dest = Date.UTC(y, m - 1, d);
+  // Date.UTC rolls overflow forward (Feb 30 -> Mar 2); a date that does
+  // not round-trip is not real, so fail closed with no badge.
+  const check = new Date(dest);
+  if (check.getUTCFullYear() !== y || check.getUTCMonth() !== m - 1 || check.getUTCDate() !== d) return null;
   const diff = Math.ceil((dest - today) / 86400000);
   if (diff < 0) return { text: "Closed", cls: "closed" };
   if (diff === 0) return { text: "Closes today", cls: "critical" };

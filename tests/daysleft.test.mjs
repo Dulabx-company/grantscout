@@ -88,6 +88,17 @@ test("daysLeft handles single day correctly", () => {
   });
 });
 
+test("daysLeft fails closed (null) on missing, malformed or impossible dates", () => {
+  assert.equal(daysLeft(undefined), null);
+  assert.equal(daysLeft(null), null);
+  assert.equal(daysLeft(""), null);
+  assert.equal(daysLeft("next Friday"), null);
+  assert.equal(daysLeft("2026-02-30"), null);
+  assert.equal(daysLeft("2026-13-01"), null);
+  assert.equal(daysLeft("2026-12-18 "), null);
+  assert.equal(daysLeft("2026-12-15T00:00:00Z"), null);
+});
+
 test("daysLeft counts UTC calendar days, not local-midnight days", () => {
   // Clock reads 02:00 UTC = 05:00 local for a Gulf user (UTC+3). A
   // local-midnight implementation rolls "today" back a day whenever the
