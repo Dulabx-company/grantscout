@@ -1,11 +1,14 @@
 {
   "id": "kfas-policy-research-grant",
-  "title": "KFAS Policy Research Grant",
-  "funder": "Kuwait Foundation for the Advancement of Sciences (KFAS)",
+  "title": "KFAS Policy Research Grants",
+  "funder": "Kuwait Foundation for the Advancement of Sciences",
   "region": "Kuwait",
-  "sectors": ["research", "policy"],
+  "sectors": [
+    "research",
+    "policy"
+  ],
   "deadline": "2026-12-15",
   "url": "https://www.kfas.org.kw/research/grants/Policy-Research-Grants",
-  "summary": "Grant for policy-research proposals including evaluations, cost-benefit analyses, needs assessments, and outcome studies. Proposals must include policy recommendations. Call open 15 Sep–15 Dec 2026 via KFAS GMS. Same eligibility as other KFAS research grants.",
+  "summary": "Grant for policy research proposals including program evaluations, cost-benefit analyses, needs assessments, surveys, and outcome studies with policy recommendations. Proposals must include policy recommendations. 2026 call open 15 Sep to 15 Dec 2026 via the KFAS Research Grants Management System.",
   "source": "curated"
 }
