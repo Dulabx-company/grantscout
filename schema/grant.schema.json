@@ -19,7 +19,7 @@
     },
     "region": {
       "type": "string",
-      "enum": ["EU", "UAE", "Qatar", "Saudi Arabia", "GCC", "Kuwait", "Oman", "Bahrain", "Norway", "Denmark", "Finland"]
+      "enum": ["EU", "UAE", "Qatar", "Saudi Arabia", "GCC", "Kuwait", "Oman", "Bahrain", "Norway", "Denmark", "Finland", "Sweden", "Netherlands"]
     },
     "sectors": {
       "type": "array",
