@@ -1,0 +1,11 @@
+{
+  "id": "fwf-principal-investigator-projects",
+  "title": "FWF Principal Investigator Projects",
+  "funder": "Austrian Science Fund (FWF), Austria",
+  "region": "EU",
+  "sectors": ["research", "science"],
+  "deadline": "rolling",
+  "url": "https://www.fwf.ac.at/en/funding/portfolio/projects/principal-investigator-projects",
+  "summary": "FWF project funding for individual, flexible and long-term thematically open basic research (career stages R1-R4); the funding amount is not capped and the maximum funding period is four years. Submissions are rolling.",
+  "source": "curated"
+}
