@@ -3,6 +3,7 @@ import { daysLeft } from "./daysleft.js";
 import { openInNewTab, safeGrantUrl } from "./links.js";
 import { loadFilters, saveFilters, clearSavedFilters } from "./prefs.js";
 import { loadWatched, saveWatched } from "./watched.js";
+import { shortlistMarkdown, MAX_SHORTLIST } from "./shortlist.js";
 
 const SECTORS = []; // populated from grants.json at runtime
 
@@ -19,6 +20,7 @@ const els = {
   count: document.querySelector("#count"),
   lastUpdated: document.querySelector("#last-updated"),
   export: document.querySelector("#export"),
+  shortlist: document.querySelector("#shortlist"),
   copyLink: document.querySelector("#copy-link"),
   clearFilters: document.querySelector("#clear-filters"),
   filterCount: document.querySelector("#filter-count"),
@@ -184,6 +186,17 @@ function render() {
     els.watchedCount.textContent = watched.size ? `(${watched.size})` : "";
   }
 
+  // The shortlist button copies exactly what is saved on this device.
+  // Disabled while nothing is watched, so the empty case is explained
+  // in place instead of copying a header-only stub.
+  if (els.shortlist) {
+    const n = Math.min(watched.size, MAX_SHORTLIST);
+    els.shortlist.disabled = watched.size === 0;
+    els.shortlist.title = watched.size
+      ? `Copy a shareable list of your ${n} watched grant${n === 1 ? "" : "s"} (markdown)`
+      : "Watch a grant first, then copy your shortlist here";
+  }
+
   // Announce how many sectors are selected, live, so keyboard users
   // holding Cmd/Ctrl always know how much they have picked.
   const sc = document.getElementById("sector-count");
@@ -260,6 +273,25 @@ els.export.addEventListener("click", () => {
   a.download = "grantscout.csv";
   a.click();
   URL.revokeObjectURL(url);
+});
+
+// Copy a shareable Markdown shortlist of the watched grants: the
+// watchlist itself stays on this device, but the viewer can paste the
+// list (title, funder, deadline, official link) anywhere. Empty
+// watchlist: the button is disabled in render(), and the handler
+// re-checks so it can never copy a header-only stub.
+els.shortlist?.addEventListener("click", async () => {
+  const text = shortlistMarkdown(allGrants, watched);
+  if (!text) return;
+  try {
+    await navigator.clipboard.writeText(text);
+    const original = els.shortlist.textContent;
+    els.shortlist.textContent = "Copied!";
+    setTimeout(() => { els.shortlist.textContent = original; }, 1500);
+  } catch {
+    // Clipboard API failed (e.g., not secure context); fallback to prompt
+    prompt("Copy your shortlist:", text);
+  }
 });
 
 els.copyLink.addEventListener("click", async () => {
