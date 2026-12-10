@@ -1,0 +1,12 @@
+{
+  "id": "sme-bank-nbfi-program",
+  "title": "SME Bank NBFI Program",
+  "funder": "Small and Medium Enterprises Bank (SME Bank)",
+  "region": "Saudi Arabia",
+  "sectors": ["smes", "startups", "financing", "liquidity"],
+  "deadline": "rolling",
+  "url": "https://www.smebank.gov.sa/en/services/programs/nbfi-program",
+  "summary": "SME Bank collaborates with a partner financing company to provide cash liquidity, increasing its capacity and number of loans to micro, small and medium enterprises while reducing financing costs. Payment period up to 3 years, maximum financing limit 15,000,000.",
+  "source": "curated"
+}
+

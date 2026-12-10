@@ -1,0 +1,12 @@
+{
+  "id": "sme-bank-co-financing-model",
+  "title": "SME Bank Co-Financing Model",
+  "funder": "Small and Medium Enterprises Bank (SME Bank)",
+  "region": "Saudi Arabia",
+  "sectors": ["smes", "startups", "financing", "banking"],
+  "deadline": "rolling",
+  "url": "https://www.smebank.gov.sa/en/services/programs/co-financing-model",
+  "summary": "SME Bank and a partner bank deposit allocated funds into a dedicated portfolio at the partner bank, which manages it and finances micro, small and medium enterprises directly. Payment period up to 5 years, maximum financing limit 15,000,000.",
+  "source": "curated"
+}
+
