@@ -2,6 +2,7 @@ import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, 
 import { daysLeft } from "./daysleft.js";
 import { openInNewTab, safeGrantUrl } from "./links.js";
 import { loadFilters, saveFilters, clearSavedFilters } from "./prefs.js";
+import { loadWatched, saveWatched } from "./watched.js";
 
 const SECTORS = []; // populated from grants.json at runtime
 
@@ -27,6 +28,8 @@ const els = {
   closingSoonCountSubscribe: document.querySelector("#closing-soon-count-subscribe"),
   closingSoon90: document.querySelector("#closing-soon-90"),
   closingSoon90Count: document.querySelector("#closing-soon-90-count"),
+  watchedOnly: document.querySelector("#watched-only"),
+  watchedCount: document.querySelector("#watched-count"),
 };
 
 // Populate the region <select>: All will be added after grants.json loads.
@@ -65,6 +68,10 @@ els.closingSoon.checked =
   params.get("closing-30") === "1" || savedFilters.closingSoon === true;
 els.closingSoon90.checked =
   params.get("closing-90") === "1" || savedFilters.closingSoon90 === true;
+// The "Watched only" toggle is remembered per browser but is deliberately
+// not a URL param: the watchlist is device-local, so a shared link with it
+// set would open on an empty list for everyone else.
+els.watchedOnly.checked = savedFilters.watchedOnly === true;
 
 function selectedSectors() {
   return [...els.sector.selectedOptions].map((o) => o.value).filter(Boolean);
@@ -92,6 +99,7 @@ function currentFilters() {
     hideClosed: els.hideClosed.checked,
     closingSoon: els.closingSoon.checked,
     closingSoon90: els.closingSoon90.checked,
+    watchedOnly: els.watchedOnly.checked,
   };
 }
 
@@ -102,10 +110,18 @@ function syncURL() {
 
 let allGrants = [];
 let sectorIndex = null;
+// The watchlist lives on the viewer's device only (localStorage via
+// watched.js): it is never sent to a server and never part of a shared
+// link — only the viewer's own "Watched only" view.
+let watched = loadWatched(window.localStorage);
 
 function render() {
   const filters = currentFilters();
-  const filtered = sortGrants(filterGrants(allGrants, { ...filters, sectorIndex }), filters.sort);
+  const filterOpts = { ...filters, sectorIndex };
+  // The watchlist filters only when the "Watched only" toggle is on; an
+  // empty or absent Set never narrows the list.
+  filterOpts.watched = filters.watchedOnly ? watched : null;
+  const filtered = sortGrants(filterGrants(allGrants, filterOpts), filters.sort);
   els.count.textContent = `${filtered.length} grants`;
   els.results.textContent = "";
   els.empty.hidden = filtered.length > 0;
@@ -143,11 +159,30 @@ function render() {
     summary.className = "summary";
     summary.textContent = g.summary;
 
-    article.append(a, meta, summary);
+    const watch = document.createElement("button");
+    watch.type = "button";
+    watch.className = "watch";
+    watch.title = "Save to your watchlist (this device only)";
+    const isWatched = watched.has(g.id);
+    watch.setAttribute("aria-pressed", String(isWatched));
+    watch.textContent = isWatched ? "Watching" : "Watch";
+    watch.addEventListener("click", () => {
+      if (watched.has(g.id)) watched.delete(g.id);
+      else watched.add(g.id);
+      saveWatched(window.localStorage, watched);
+      render();
+    });
+
+    article.append(a, meta, summary, watch);
     els.results.append(article);
   }
   syncURL();
   saveFilters(window.localStorage, filters);
+
+  // Live count next to the "Watched only" toggle.
+  if (els.watchedCount) {
+    els.watchedCount.textContent = watched.size ? `(${watched.size})` : "";
+  }
 
   // Announce how many sectors are selected, live, so keyboard users
   // holding Cmd/Ctrl always know how much they have picked.
@@ -210,10 +245,14 @@ els.sort.addEventListener("change", render);
 els.hideClosed.addEventListener("change", render);
 els.closingSoon.addEventListener("change", render);
 els.closingSoon90.addEventListener("change", render);
+els.watchedOnly.addEventListener("change", render);
 
 els.export.addEventListener("click", () => {
   const filters = currentFilters();
-  const csv = toCSV(sortGrants(filterGrants(allGrants, { ...filters, sectorIndex }), filters.sort));
+  // Export exactly what the viewer sees: when "Watched only" is on, the
+  // CSV is the watchlist view, not the full list.
+  const filterOpts = { ...filters, sectorIndex, watched: filters.watchedOnly ? watched : null };
+  const csv = toCSV(sortGrants(filterGrants(allGrants, filterOpts), filters.sort));
   const blob = new Blob([csv], { type: "text/csv;charset=utf-8" });
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
@@ -246,6 +285,9 @@ function clearAllFilters() {
   els.hideClosed.checked = false;
   els.closingSoon.checked = false;
   els.closingSoon90.checked = false;
+  // "Clear" turns off the "Watched only" view but keeps the watchlist itself:
+  // saved grants are the viewer's data, not part of the rejected filter set.
+  els.watchedOnly.checked = false;
   // "Clear" means clear: drop the remembered set too, so a later visit
   // starts from the full list instead of the filters just rejected.
   clearSavedFilters(window.localStorage);

@@ -62,13 +62,16 @@ export function resolveRegionParam(requested, availableRegions) {
     : "";
 }
 
-export function filterGrants(grants, { region = "", text = "", before = "", sector = "", sectors = [], hideClosed = false, closingSoon = false, closingSoon90 = false, funder = "", sectorIndex = null } = {}) {
+export function filterGrants(grants, { region = "", text = "", before = "", sector = "", sectors = [], hideClosed = false, closingSoon = false, closingSoon90 = false, funder = "", sectorIndex = null, watched = null } = {}) {
   const words = text.toLowerCase().split(/\s+/).filter(Boolean);
   const want = sectors.length ? sectors : sector ? [sector] : [];
   // With a pre-built sector index the sector test is a Set lookup instead
   // of scanning every grant's sectors array on each pass.
   const sectorIds = sectorIndex && want.length ? filterBySectorIndex(sectorIndex, want) : null;
   return grants.filter((g) => {
+    // The watchlist is a per-device Set of ids: only pass it to show the
+    // viewer's saved grants; null means "no watchlist filter".
+    if (watched && !watched.has(g.id)) return false;
     if (region && g.region !== region) return false;
     if (sectorIds ? !sectorIds.has(g.id) : want.length && !want.some((s) => (g.sectors || []).includes(s))) return false;
     if (funder && g.funder.toLowerCase() !== funder.trim().toLowerCase()) return false;
@@ -148,6 +151,9 @@ export function toCSV(grants) {
  */
 export function buildQueryParams(filters = {}) {
   const p = new URLSearchParams();
+  // watchedOnly is deliberately left out of shared links: the watchlist
+  // lives on the viewer's device only, so a recipient's "watched" set is
+  // not this one.
   const { region = "", sectors = [], text = "", before = "", sort = "", hideClosed = false, closingSoon = false, closingSoon90 = false, funder = "" } = filters;
   if (region) p.set("region", region);
   for (const s of sectors) p.append("sector", s);
@@ -196,7 +202,7 @@ export function filterBySectorIndex(index, wantedSectors) {
  * and funder.
  */
 export function countActiveFilters(filters = {}) {
-  const { region = "", sectors = [], text = "", before = "", hideClosed = false, closingSoon = false, closingSoon90 = false, funder = "" } = filters;
+  const { region = "", sectors = [], text = "", before = "", hideClosed = false, closingSoon = false, closingSoon90 = false, funder = "", watchedOnly = false } = filters;
   let count = 0;
   if (region) count++;
   if (Array.isArray(sectors) && sectors.length > 0) count++;
@@ -206,6 +212,7 @@ export function countActiveFilters(filters = {}) {
   if (closingSoon) count++;
   if (closingSoon90) count++;
   if (funder) count++;
+  if (watchedOnly) count++;
   return count;
 }
 

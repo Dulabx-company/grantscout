@@ -5,6 +5,7 @@ import "./links.test.mjs";
 import "./hideclosed.test.mjs";
 import "./closingsoon.test.mjs";
 import "./prefs.test.mjs";
+import "./watched.test.mjs";
 
 const grants = [
   {
