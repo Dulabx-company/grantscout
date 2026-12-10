@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, SORT_OPTIONS, createSectorIndex, filterBySectorIndex, debounce } from "../public/filter.js";
+import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, SORT_OPTIONS, createSectorIndex, filterBySectorIndex, rankSectorFeeds, debounce } from "../public/filter.js";
 import "./links.test.mjs";
 import "./hideclosed.test.mjs";
 import "./closingsoon.test.mjs";
@@ -324,4 +324,39 @@ test("debounce delays execution until timeout", async () => {
   assert.equal(calls, 0);
   await new Promise((r) => setTimeout(r, 120));
   assert.equal(calls, 1);
+});
+
+test("rankSectorFeeds orders by grant count, ties A–Z, zero-count last", () => {
+  // From the shared `grants` fixture: health=2, research=1, innovation=1;
+  // quantum appears in no grant.
+  const map = {
+    quantum: "feed-sector-quantum.xml",
+    health: "feed-sector-health.xml",
+    innovation: "feed-sector-innovation.xml",
+    research: "feed-sector-research.xml",
+  };
+  assert.deepEqual(rankSectorFeeds(map, grants), [
+    ["health", "feed-sector-health.xml"],
+    ["innovation", "feed-sector-innovation.xml"],
+    ["research", "feed-sector-research.xml"],
+    ["quantum", "feed-sector-quantum.xml"],
+  ]);
+});
+
+test("rankSectorFeeds falls back to alphabetical order with no grants", () => {
+  const map = { zeta: "f1.xml", alpha: "f2.xml" };
+  assert.deepEqual(rankSectorFeeds(map, []), [
+    ["alpha", "f2.xml"],
+    ["zeta", "f1.xml"],
+  ]);
+});
+
+test("rankSectorFeeds is defensive about missing arguments", () => {
+  assert.deepEqual(rankSectorFeeds(), []);
+  assert.deepEqual(rankSectorFeeds({}, grants), []);
+  // grants without a sectors field never break the ranking
+  assert.deepEqual(
+    rankSectorFeeds({ x: "f.xml" }, [{ id: "z", title: "Z", funder: "F", region: "EU", deadline: "rolling", url: "https://example.com/z" }]),
+    [["x", "f.xml"]],
+  );
 });
