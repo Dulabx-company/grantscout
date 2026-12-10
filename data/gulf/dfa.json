@@ -3,9 +3,10 @@
   "title": "Dubai Future Accelerators",
   "funder": "Dubai Future Foundation",
   "region": "UAE",
-  "sectors": ["innovation", "technology", "ai", "biotech", "cleantech"],
+  "sectors": ["startup", "innovation", "technology", "ai", "biotech", "cleantech", "government", "pilot"],
   "deadline": "rolling",
-  "url": "https://www.dubaifuture.ae/initiatives/future-design-and-acceleration/dubai-future-accelerators/",
-  "summary": "Pilot contract + co-working + mentorship programme (no cash grant). Open to global companies solving Dubai government challenges. Application via DFF challenges page.",
+  "url": "https://www.dubaifuture.ae/initiatives/future-design-and-acceleration/dubai-future-accelerators/how-it-works/",
+  "summary": "0%-equity programme connecting startups with Dubai government entities to co-create solutions for prespecified public-sector challenges. Selected teams fly to Dubai with fully paid travel and accommodation for a multi-week cohort ending in a pilot deployment. Run by Dubai Future Foundation; challenges open continuously.",
   "source": "curated"
 }
+
