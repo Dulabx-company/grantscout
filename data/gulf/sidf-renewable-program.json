@@ -1,11 +1,11 @@
 {
   "id": "sidf-renewable-program",
-  "title": "SIDF Renewable Program",
+  "title": "SIDF Mutajadeda Renewable Program",
   "funder": "Saudi Industrial Development Fund (SIDF)",
   "region": "Saudi Arabia",
   "sectors": ["renewable-energy", "manufacturing", "clean-energy", "industrial"],
   "deadline": "rolling",
-  "url": "https://www.monshaat.gov.sa/en/catalyst-listing",
+  "url": "https://www.sidf.gov.sa/en/FinancialSolutions/Incentive-Programs/Mutajadeda",
   "summary": "Financing for renewable energy: component manufacturing, independent production, distributed generation. Dedicated manufacturing track: repayment up to 12 years, grace up to 36 months, up to 75% of project cost. Targets manufacturing at all stages. Source: Monshaat catalyst listing & SIDF Renewable Program page.",
   "source": "curated"
 }
