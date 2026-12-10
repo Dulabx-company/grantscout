@@ -55,6 +55,7 @@ export function loadFilters(storage) {
   if (parsed.hideClosed === true) out.hideClosed = true;
   if (parsed.closingSoon === true) out.closingSoon = true;
   if (parsed.closingSoon90 === true) out.closingSoon90 = true;
+  if (parsed.watchedOnly === true) out.watchedOnly = true;
   return out;
 }
 

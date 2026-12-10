@@ -28,6 +28,8 @@ button:hover{border-color:var(--accent)}
 .grant{background:var(--surface);border-radius:8px;padding:.8rem 1rem;margin-bottom:.8rem}
 .grant a{color:var(--accent);font-weight:600;text-decoration:none}
 .grant a:hover{text-decoration:underline}
+.grant .watch{font-size:.75rem;padding:.1rem .5rem;color:var(--muted)}
+.grant .watch[aria-pressed="true"]{color:var(--accent);border-color:var(--accent)}
 .grant .meta{color:var(--muted);font-size:.85rem;margin:.25rem 0}
 .grant .summary{margin:.25rem 0 0}
 .urgency{border-radius:4px;padding:0 .35rem;font-size:.75rem;text-transform:uppercase;letter-spacing:.04em}
@@ -92,7 +94,11 @@ footer{color:var(--muted);font-size:.85rem;padding-top:2rem}
     <label class="check">
       <input id="closing-soon-90" type="checkbox"> Closing soon (next 90 days) <span id="closing-soon-90-count" class="hint" aria-live="polite"></span>
     </label>
+    <label class="check">
+      <input id="watched-only" type="checkbox"> Watched only <span id="watched-count" class="hint" aria-live="polite"></span>
+    </label>
   </div>
+  <p class="hint">Watching a grant saves it on this device only — nothing is uploaded.</p>
   <div class="bar">
     <span id="count" aria-live="polite"></span>
     <span id="last-updated" class="last-updated" aria-live="polite"></span>
