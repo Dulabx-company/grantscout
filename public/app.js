@@ -3,6 +3,7 @@ import { daysLeft } from "./daysleft.js";
 import { openInNewTab, safeGrantUrl } from "./links.js";
 import { loadFilters, saveFilters, clearSavedFilters } from "./prefs.js";
 import { loadWatched, saveWatched } from "./watched.js";
+import { watchBadge } from "./watchbadge.js";
 import { shortlistMarkdown, MAX_SHORTLIST } from "./shortlist.js";
 
 const SECTORS = []; // populated from grants.json at runtime
@@ -155,6 +156,20 @@ function render() {
       badge.className = `urgency urgency-${g.urgency}`;
       badge.textContent = g.urgency;
       meta.append(" ", badge);
+    }
+
+    // Watched grants carry a compact "Closes in Nd" deadline badge so a
+    // saved grant cannot quietly expire in the watchlist. Fail-closed:
+    // rolling / missing / invalid deadlines render no badge at all.
+    const isWatchedNow = watched.has(g.id);
+    if (isWatchedNow) {
+      const wb = watchBadge(g);
+      if (wb) {
+        const span = document.createElement("span");
+        span.className = `watch-badge${wb.cls ? ` watch-badge-${wb.cls}` : ""}`;
+        span.textContent = wb.text;
+        meta.append(" ", span);
+      }
     }
 
     const summary = document.createElement("p");
