@@ -1,0 +1,12 @@
+{
+  "id": "sme-bank-export-sectors-financing-guarantee",
+  "title": "SME Bank Export Sectors Financing Guarantee Product",
+  "funder": "Small and Medium Enterprises Bank (SME Bank)",
+  "region": "Saudi Arabia",
+  "sectors": ["exports", "imports", "smes", "financing-guarantee"],
+  "deadline": "rolling",
+  "url": "https://smebank.gov.sa/en/services/loan-guarantee-products/export-sectors-financing-guarantee-product-0",
+  "summary": "Provides financing guarantees for SMEs operating in the export and import sectors, domestically and internationally, facilitating access to financing of up to SAR 556 million, with support from the Saudi Export-Import Bank. Maximum coverage ratio 90%, fee rate 1%. Maximum guarantee value: micro SAR 2.5 million, small SAR 5 million, medium SAR 15 million.",
+  "source": "curated"
+}
+

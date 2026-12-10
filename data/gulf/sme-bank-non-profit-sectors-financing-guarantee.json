@@ -1,0 +1,12 @@
+{
+  "id": "sme-bank-non-profit-sectors-financing-guarantee",
+  "title": "SME Bank Non-Profit Sectors Financing Guarantee Product",
+  "funder": "Small and Medium Enterprises Bank (SME Bank)",
+  "region": "Saudi Arabia",
+  "sectors": ["non-profit", "smes", "financing-guarantee"],
+  "deadline": "rolling",
+  "url": "https://smebank.gov.sa/en/services/products/non-profit-sectors-financing-guarantee-product",
+  "summary": "Provides financing guarantees for SMEs operating in the awqaf and non-profit sectors, facilitating access to financing of up to SAR 330 million, with support from the General Authority for Awqaf.",
+  "source": "curated"
+}
+

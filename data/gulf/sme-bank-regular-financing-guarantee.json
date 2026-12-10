@@ -1,0 +1,12 @@
+{
+  "id": "sme-bank-regular-financing-guarantee",
+  "title": "SME Bank Regular Financing Guarantee Product",
+  "funder": "Small and Medium Enterprises Bank (SME Bank)",
+  "region": "Saudi Arabia",
+  "sectors": ["smes", "financing-guarantee", "financing"],
+  "deadline": "rolling",
+  "url": "https://smebank.gov.sa/en/services/products/regular-financing-guarantee-product",
+  "summary": "Financing guarantee product serving sectors not covered by other SME Bank guarantee initiatives, with support from the Small and Medium Enterprises Financing Guarantee Program. Guarantees are provided through participating financing entities to help expand lending to micro, small and medium enterprises.",
+  "source": "curated"
+}
+
