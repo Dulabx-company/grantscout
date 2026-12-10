@@ -216,6 +216,25 @@ export function countActiveFilters(filters = {}) {
   return count;
 }
 
+/**
+ * Rank the [sector, filename] pairs from sector-feeds.json by how many
+ * grants currently carry each sector: most grants first, ties A–Z,
+ * sectors with zero grants last. Every feed stays reachable — only the
+ * order changes, so the busiest sectors are one glance away.
+ */
+export function rankSectorFeeds(sectorFeeds = {}, grants = []) {
+  const counts = new Map();
+  for (const g of grants) {
+    for (const s of g.sectors || []) counts.set(s, (counts.get(s) || 0) + 1);
+  }
+  return Object.entries(sectorFeeds).sort((a, b) => {
+    const ca = counts.get(a[0]) || 0;
+    const cb = counts.get(b[0]) || 0;
+    if (ca !== cb) return cb - ca;
+    return a[0].localeCompare(b[0]);
+  });
+}
+
 export function debounce(fn, wait) {
   let timeout;
   return function (...args) {

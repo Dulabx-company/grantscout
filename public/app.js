@@ -1,4 +1,4 @@
-import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, countClosingSoon, countClosingSoon90, resolveRegionParam, SORT_OPTIONS, createSectorIndex, debounce } from "./filter.js";
+import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, countClosingSoon, countClosingSoon90, resolveRegionParam, SORT_OPTIONS, createSectorIndex, rankSectorFeeds, debounce } from "./filter.js";
 import { daysLeft } from "./daysleft.js";
 import { openInNewTab, safeGrantUrl } from "./links.js";
 import { loadFilters, saveFilters, clearSavedFilters } from "./prefs.js";
@@ -435,6 +435,9 @@ fetch("feeds.json")
   });
 
 // Fetch and display per-sector Atom feed links.
+// The <details> starts collapsed: 70+ links would bury the results on
+// small screens. Links are ranked by how many grants carry the sector
+// (rankSectorFeeds), busiest first; the summary gains a live count.
 fetch("sector-feeds.json")
   .then((res) => {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -443,10 +446,12 @@ fetch("sector-feeds.json")
   .then((map) => {
     const container = document.getElementById("sector-feeds");
     if (!container || Object.keys(map).length === 0) return;
+    const ranked = rankSectorFeeds(map, allGrants);
+    const summary = document.getElementById("sector-feeds-summary");
+    if (summary) summary.textContent = `Sector feeds (${ranked.length})`;
     const span = document.createElement("span");
     span.className = "sector-feeds";
-    span.textContent = "Sector feeds:";
-    for (const [sector, filename] of Object.entries(map).sort()) {
+    for (const [sector, filename] of ranked) {
       const a = document.createElement("a");
       a.href = filename;
       a.title = `Atom feed for ${sector} grants`;
