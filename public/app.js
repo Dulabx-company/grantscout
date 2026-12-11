@@ -5,6 +5,7 @@ import { loadFilters, saveFilters, clearSavedFilters } from "./prefs.js";
 import { loadWatched, saveWatched } from "./watched.js";
 import { watchBadge } from "./watchbadge.js";
 import { shortlistMarkdown, MAX_SHORTLIST } from "./shortlist.js";
+import { watchedIcs, watchedIcsCount } from "./watchedics.js";
 
 const SECTORS = []; // populated from grants.json at runtime
 
@@ -22,6 +23,7 @@ const els = {
   lastUpdated: document.querySelector("#last-updated"),
   export: document.querySelector("#export"),
   shortlist: document.querySelector("#shortlist"),
+  watchIcs: document.querySelector("#watch-ics"),
   copyLink: document.querySelector("#copy-link"),
   clearFilters: document.querySelector("#clear-filters"),
   filterCount: document.querySelector("#filter-count"),
@@ -212,6 +214,21 @@ function render() {
       : "Watch a grant first, then copy your shortlist here";
   }
 
+  // The calendar-file button exports only the dated deadlines of the
+  // watchlist. Disabled when nothing is watched, or when every watched
+  // grant is rolling/undated — a calendar event needs a real date and
+  // dates are never invented.
+  if (els.watchIcs) {
+    const datedCount = watchedIcsCount(allGrants, watched);
+    els.watchIcs.disabled = watched.size === 0 || datedCount === 0;
+    els.watchIcs.title =
+      datedCount > 0
+        ? `Download your ${datedCount} watched grant deadline${datedCount === 1 ? "" : "s"} as a calendar file (.ics)`
+        : watched.size === 0
+          ? "Watch a grant first, then download its deadline as a calendar file"
+          : "Your watched grants have no dated deadlines yet (rolling deadlines can't become calendar events)";
+  }
+
   // Announce how many sectors are selected, live, so keyboard users
   // holding Cmd/Ctrl always know how much they have picked.
   const sc = document.getElementById("sector-count");
@@ -307,6 +324,22 @@ els.shortlist?.addEventListener("click", async () => {
     // Clipboard API failed (e.g., not secure context); fallback to prompt
     prompt("Copy your shortlist:", text);
   }
+});
+
+// Download the watchlist's dated deadlines as an iCalendar file. The
+// file is built client-side from grants.json (watchedics.js) and only
+// contains real dates — rolling or undated watched grants are skipped,
+// matching the prebuilt region calendars. The button is disabled in
+// render() when there would be zero events.
+els.watchIcs?.addEventListener("click", () => {
+  const text = watchedIcs(allGrants, watched);
+  const blob = new Blob([text], { type: "text/calendar;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "grantscout-watched-deadlines.ics";
+  a.click();
+  URL.revokeObjectURL(url);
 });
 
 els.copyLink.addEventListener("click", async () => {
