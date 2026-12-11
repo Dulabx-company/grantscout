@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — working-capital grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-working-capital.xml" rel="self" />
+  <entry>
+    <title>BDB SME Financing Scheme (Sanad)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/bdb-sanad-financing</id>
+    <link href="https://www.bdb-bh.com/financial-services/sanad-financing/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Bahrain Development Bank · Bahrain · deadline rolling. Working-capital financing for registered SMEs across Bahrain. Competitive profit rates, grace period up to 12 months, repayment tenor up to 5 years. Eligibility: registered SME with valid CR in operation for minimum 36 months; final approval subject to BDB credit assessment.</summary>
+  </entry>
+  <entry>
+    <title>QDB TechFlow Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-techflow-financing</id>
+    <link href="https://www.qdb.qa/financing-and-funding/direct-financing/techflow-financing" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. Shariah-compliant QDB financing for Qatar IT and Digital Cluster companies: up to 85% of awarded tech contract value covering hardware, software, R&amp;D and digital infrastructure. Tenor up to 8 years with 2 years grace, profit rate up to 5%, secured against contract value.</summary>
+  </entry>
+  <entry>
+    <title>SDB Short-term Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sdb-short-term-financing</id>
+    <link href="https://www.sdb.gov.sa/en/facilities-financing/liquidity-financing-short-term" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Social Development Bank (SDB) · Saudi Arabia · deadline rolling. Urgent digital financing for micro-enterprises in Saudi Arabia, entirely online with no branch visits. Amount up to SAR 500,000 for businesses with annual sales not exceeding SAR 40 million, repayment up to 18 months in one disbursement, monthly repayment. Administrative fees 10%, 3.5% annual service fee from year two if term exceeds 12 months.</summary>
+  </entry>
+  <entry>
+    <title>SDB Ufuq Financing (Afaq Financing)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sdb-ufuq-financing</id>
+    <link href="https://www.sdb.gov.sa/en/facilities-financing/horizon-financing" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Social Development Bank (SDB) · Saudi Arabia · deadline rolling. Digital financing for existing companies ≥3 years old with annual revenues SAR 3M–40M. Financing SAR 300K–10M, duration up to 60 months, grace period up to 12 months. Flexible repayment (monthly, quarterly, semi-annually, annually, or bullet). Admin fees 10%, annual service fees 3.5%. Fully digital, no branch visits. Guarantees: fines/solidarity or real estate.</summary>
+  </entry>
+  <entry>
+    <title>SME Bank Microfinance</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sme-bank-microfinance</id>
+    <link href="https://smebank.gov.sa/en/services/programs/microfinance" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Bank (SME Bank) · Saudi Arabia · deadline rolling. Financing product targeting micro-enterprises to meet their short- and medium-term financing needs, supporting their continuity, growth, and ability to meet operational obligations. For Operations &amp; Growth stage across all activities.</summary>
+  </entry>
+  <entry>
+    <title>SME Bank Revolving Credit Facility Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sme-bank-revolving-credit</id>
+    <link href="https://smebank.gov.sa/en/services/programs/revolving-credit" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Bank (SME Bank) · Saudi Arabia · deadline rolling. Short-term revolving credit facility for SMEs allowing businesses to reuse financing within the approved credit limit after repayment throughout the year. Targets Operations &amp; Growth stage SMEs across all activities. Apply via SME Bank's Financing Gateway at tamweel.smebank.gov.sa.</summary>
+  </entry>
+  <entry>
+    <title>SMEDA Third Financing Program - Working Capital and Fixed Assets</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/smeda-working-capital-financing</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=2" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Financing for existing SME projects covering raw materials, inventory, salaries, transport, maintenance and fixed asset investment. Target sectors include manufacturing, technology and natural resources. Up to OMR 100,000 with a 2% administrative fee; repayment up to 10 years after a grace period of up to two years.</summary>
+  </entry>
+  <entry>
+    <title>Saudi EXIM Bank Pre-Export Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/saudi-exim-pre-export-financing</id>
+    <link href="https://saudiexim.gov.sa/en/FinServices/Pages/Pre-Export-Financing.aspx" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Saudi Export-Import Bank (Saudi EXIM Bank) · Saudi Arabia · deadline rolling. Short-term financing for local exporters to purchase production inputs pre-export. Up to 90% of supplier invoices. After purchase order with international buyer, Saudi EXIM disburses to suppliers. Exporter assigns export proceeds to Saudi EXIM; buyer pays Saudi EXIM which remits to exporter net of financing. All sectors eligible. Fully digital via Saudi EXIM portal.</summary>
+  </entry>
+  <entry>
+    <title>Third Financing Program - Working Capital and Fixed Assets</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-sme-third-financing-working-capital</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=2" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Riyada Third Financing Program provides financing for working capital and fixed assets for existing SME projects in manufacturing, technology, natural resources, commercial and service activities. Financing up to OMR 100,000 at 2%, subject to committee approval. Covers raw materials, salaries, transport and maintenance costs.</summary>
+  </entry>
+</feed>

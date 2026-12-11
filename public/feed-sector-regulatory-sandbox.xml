@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — regulatory-sandbox grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-regulatory-sandbox.xml" rel="self" />
+  <entry>
+    <title>CMA FinTech Lab — FinTech ExPermit</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/cma-fintech-lab</id>
+    <link href="https://cma.gov.sa/en/Market/Fintech/Pages/Default.aspx" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Capital Market Authority · Saudi Arabia · deadline rolling. The Capital Market Authority operates a regulatory sandbox (FinTech Lab) under the FinTech Experimental Permit (ExPermit). Fintech firms can test innovative securities-related products and services for up to two years under defined parameters and CMA supervision. Applications are reviewed continuously; submit via the FinTech Lab application form to fintech.expermit@cma.gov.sa.</summary>
+  </entry>
+  <entry>
+    <title>Innovation Hub Wolooj - Regulatory Sandbox</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/cbk-wolooj-regulatory-sandbox</id>
+    <link href="https://www.cbk.gov.kw/en/legislation-and-regulation/innovation-hub/apply" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Central Bank of Kuwait · Kuwait · deadline rolling. Wolooj regulatory sandbox where startups and fintech firms test new technologies, products, and services under CBK supervision. Cohort themes: cybersecurity and data privacy, regulatory compliance, sustainable finance, open banking, and AI in finance. Stages: pre-application, application, guidance, pilot, graduation. Access limited to products under CBK jurisdiction.</summary>
+  </entry>
+</feed>

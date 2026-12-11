@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — applied research grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-applied-research.xml" rel="self" />
+  <entry>
+    <title>NWO Open Technology Programme 2027</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/nwo-open-technology-programme-2027</id>
+    <link href="https://www.nwo.nl/en/calls/open-technology-programme-2027" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Dutch Research Council (NWO) · EU · deadline 2027-12-10. Applied and technical-scientific research without disciplinary boundaries, run by NWO's Applied and Engineering Sciences domain. Rolling submissions 12 January to 10 December 2027 (14:00 CET) from Dutch universities and KNAW/NWO institutes. Up to EUR 950,000 per project (EUR 1,050,000 with investments over EUR 150,000), 3-6 years, co-funding of at least 10 per cent. Call budget EUR 25.9M.</summary>
+  </entry>
+  <entry>
+    <title>Innovative solutions of the future in advanced life science</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sv-vinnova-2026-01816</id>
+    <link href="https://www.vinnova.se/en/calls-for-proposals/call-for-proposals-for-initiating-2026-01816/innovative-solutions-of-the-future-in-2026-01895/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Vinnova · EU · deadline rolling. Apply for funding for collaborative projects where companies, academia and other relevant actors together develop innovative and sustainable technologies, products and processes in life science that meet the needs of the future. Up to SEK 3 million over 12 months.</summary>
+  </entry>
+  <entry>
+    <title>RDIA Saudi Innovation Grants Program (SIGP)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/rdia-sigp</id>
+    <link href="https://rdia.gov.sa" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Research, Development and Innovation Authority · Saudi Arabia · deadline rolling. Innovation grants of up to SAR 4 million per project under the RDIA Saudi Innovation Grants Program. Designed to support technology-driven innovation and applied research with commercial potential in Saudi Arabia. Applications submitted via the SaudiMinds portal.</summary>
+  </entry>
+</feed>

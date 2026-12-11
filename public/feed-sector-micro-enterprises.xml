@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — micro-enterprises grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-micro-enterprises.xml" rel="self" />
+  <entry>
+    <title>SDB Short-term Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sdb-short-term-financing</id>
+    <link href="https://www.sdb.gov.sa/en/facilities-financing/liquidity-financing-short-term" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Social Development Bank (SDB) · Saudi Arabia · deadline rolling. Urgent digital financing for micro-enterprises in Saudi Arabia, entirely online with no branch visits. Amount up to SAR 500,000 for businesses with annual sales not exceeding SAR 40 million, repayment up to 18 months in one disbursement, monthly repayment. Administrative fees 10%, 3.5% annual service fee from year two if term exceeds 12 months.</summary>
+  </entry>
+  <entry>
+    <title>SME Bank Microfinance</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sme-bank-microfinance</id>
+    <link href="https://smebank.gov.sa/en/services/programs/microfinance" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Bank (SME Bank) · Saudi Arabia · deadline rolling. Financing product targeting micro-enterprises to meet their short- and medium-term financing needs, supporting their continuity, growth, and ability to meet operational obligations. For Operations &amp; Growth stage across all activities.</summary>
+  </entry>
+</feed>

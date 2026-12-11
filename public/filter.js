@@ -113,10 +113,17 @@ export function sortGrants(grants, sort = "deadline-asc") {
         return a.funder.localeCompare(b.funder) || a.title.localeCompare(b.title);
       case "title":
         return a.title.localeCompare(b.title);
-      case "region":
-        return a.region.localeCompare(b.region) ||
-          (a.deadline === "rolling" ? 1 : -1) ||
-          a.title.localeCompare(b.title);
+      case "region": {
+            const r = a.region.localeCompare(b.region);
+            if (r !== 0) return r;
+            const ar = a.deadline === "rolling";
+            const br = b.deadline === "rolling";
+            if (ar && br) return a.title.localeCompare(b.title);
+            if (ar) return 1;
+            if (br) return -1;
+            if (a.deadline !== b.deadline) return a.deadline < b.deadline ? -1 : 1;
+            return a.title.localeCompare(b.title);
+          }
       case "deadline-asc":
       default: {
         const ar = a.deadline === "rolling";

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — university-research grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-university-research.xml" rel="self" />
+  <entry>
+    <title>ICURe Exploit 2027–2029</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/innovate-uk-icure-exploit-2027-2029</id>
+    <link href="https://www.ukri.org/opportunity/icure-exploit-2027-to-2029/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Innovate UK · EU · deadline 2027-01-15. Up to £7M over three years (FY2027–2029) for UK academic institutions to exploit university research into commercial impact. Open from 16 Nov 2026; deadline 15 Jan 2027.</summary>
+  </entry>
+  <entry>
+    <title>Knowledge Transfer Partnership: 2026 to 2027 round 4</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/innovate-uk-knowledge-transfer-partnership-2026-2027-round-4</id>
+    <link href="https://www.ukri.org/opportunity/knowledge-transfer-partnership-2026-to-2027-round-4/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Innovate UK · EU · deadline 2027-01-27. UK registered academic institutions, research and technology organisations or Catapults can apply for a share of up to £12.5 million to fund innovation projects with businesses. The lead must collaborate with a UK registered business of any size with two or more full-time employees. Deadline 27 January 2027.</summary>
+  </entry>
+</feed>

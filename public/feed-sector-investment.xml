@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — investment grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-investment.xml" rel="self" />
+  <entry>
+    <title>Energy Aid</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/fi-business-finland-energy-aid</id>
+    <link href="https://www.businessfinland.fi/en/services/funding/funding-services/energy-aid/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Business Finland · Finland · deadline rolling. Business Finland Energy Aid continuous call for companies and organisations of all sizes supporting investment and audit projects carried out in Finland that improve energy efficiency and savings or promote renewable energy through new technology. No fixed application deadline is listed on the page.</summary>
+  </entry>
+  <entry>
+    <title>KDIPA Investment Incentives and Guarantees</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/kuwait-kdipa-investment-incentives</id>
+    <link href="https://kdipa.gov.kw/invest-in-kuwait/guarantees-incentives/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Kuwait Direct Investment Promotion Authority · GCC · deadline rolling. KDIPA (Law No. 116/2013) grants: income tax exemption up to 10 years; customs duty relief on machinery/equipment/raw materials; profit/capital transfer rights; expropriation protection; land access; foreign workforce facilitation. KD 300 fee. One-stop shop licensing to establishment. Priority: digital transformation, knowledge economy, innovation, sustainability, future employment.</summary>
+  </entry>
+  <entry>
+    <title>Shareek Partnership Programme (MISA)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/shareek-misa</id>
+    <link href="https://misa.gov.sa/en/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Ministry of Investment Saudi Arabia (MISA) · Saudi Arabia · deadline rolling. Government partnership programme facilitating investment collaborations between MISA and major investors. Minimum cumulative Saudi investment of USD 5.2 billion by 2030; qualifying projects eligible for additional USD 106 million in government funding alongside loans, grants and co-investment. Special regulatory support included.</summary>
+  </entry>
+</feed>

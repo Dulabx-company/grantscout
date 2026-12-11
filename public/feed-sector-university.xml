@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — university grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-university.xml" rel="self" />
+  <entry>
+    <title>FWF doc.funds</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/fwf-docfunds</id>
+    <link href="https://www.fwf.ac.at/en/funding/portfolio/careers/docfunds" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Austrian Science Fund (FWF), Austria · EU · deadline 2027-02-24. FWF career programme offering attractive career opportunities for doctoral students (career stages R1-R4, including arts); the current submission window runs 3 December 2026 to 24 February 2027.</summary>
+  </entry>
+  <entry>
+    <title>FWF doc.funds.connect</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/fwf-docfunds-connect</id>
+    <link href="https://www.fwf.ac.at/en/funding/portfolio/careers/docfundsconnect" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Austrian Science Fund (FWF), Austria · EU · deadline 2027-02-24. FWF career programme offering attractive career opportunities for doctoral students at universities and universities of applied sciences (career stages R1-R4, including arts); the current submission window runs 3 December 2026 to 24 February 2027.</summary>
+  </entry>
+  <entry>
+    <title>BMFTR programme 'Research at UAS' (Research at Universities of Applied Sciences)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/bmftr-research-at-uas</id>
+    <link href="https://www.bmftr.bund.de/EN/Research/ScienceSystem/HigherEducationInstitutions/ResearchAtUniversitiesOfAppliedSciences/researchatuniversitiesofappliedsciences_node.html" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Federal Ministry of Research, Technology and Space (BMFTR), with the Laender · EU · deadline rolling. Federal-Laender programme funding application-oriented research at German universities of applied sciences, across several funding lines and measures, with transfer of results into applications such as start-ups. The current 7-year agreement (2024-2030) provides EUR 493 million for project funding; since 2010 more than 135 UAS have received funding, over 1,700 projects funded by early 2024.</summary>
+  </entry>
+  <entry>
+    <title>Doctoral scholarships via the 13 Begabtenfoerderungswerke (funded by BMFTR)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/bmftr-doctoral-scholarships</id>
+    <link href="https://www.bmftr.bund.de/EN/Research/ScienceSystem/AcademicCareers/DoctoralScholarships/doctoralscholarships.html" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Federal Ministry of Research, Technology and Space (BMFTR), via the 13 Begabtenfoerderungswerke · EU · deadline rolling. Doctoral scholarships administered by the 13 Begabtenfoerderungswerke and funded by the BMFTR; the ministry does not award them directly - apply to the organisations via stipendiumplus.de. Each has a different thematic focus, and civic engagement weighs as heavily as academic performance. Monthly amounts: EUR 1,550 from the 2024/25 winter semester, EUR 1,650 from the 2025/26 winter semester.</summary>
+  </entry>
+  <entry>
+    <title>FWF Erwin Schroedinger Programme</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/fwf-erwin-schroedinger</id>
+    <link href="https://www.fwf.ac.at/en/funding/portfolio/careers/erwin-schroedinger" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Austrian Science Fund (FWF), Austria · EU · deadline rolling. FWF career programme (career stages R2-R3): a career-enhancing stay at an international research institution. Submissions are rolling.</summary>
+  </entry>
+  <entry>
+    <title>Graduation Project to Startup Transformation Program (Upgrade)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/ria-upgrade-program</id>
+    <link href="https://orp.moheri.gov.om/section/innovation?id=upgradeprogram" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Research and Innovation Authority (RIA) · Oman · deadline rolling. RIA Upgrade Program transforms final-year undergraduate graduation projects into innovation-based emerging companies. Provides financial, advisory, and technical support from programme partners. Targets students in higher education institutions. Includes submission process for project evaluation. Aims to build sustainable, innovation-driven startups from academic research outputs.</summary>
+  </entry>
+  <entry>
+    <title>University Startup Accelerator Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/monshaat-university-startup-accelerator</id>
+    <link href="https://www.monshaat.gov.sa/en/node/13973" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Monsha'at (Small and Medium Enterprises General Authority) · Saudi Arabia · deadline rolling. Acceleration for students, recent grads (within 2 yrs), and university staff to build investment-ready startups. With universities in Riyadh, Jeddah, Abha. 3-month in-person + 3-month virtual. Grants, workshops, mentoring, legal/accounting/marketing consulting, workspace, investor connections. Free.</summary>
+  </entry>
+  <entry>
+    <title>University Startup Capacity Development Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/monshaat-university-startup-capacity-development</id>
+    <link href="https://www.monshaat.gov.sa/en/node/12574" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Monsha'at (Small and Medium Enterprises General Authority) · Saudi Arabia · deadline rolling. National incubation for students/recent grads (within 2 yrs) to turn projects into startups. Three incubators in Riyadh, Al-Qassim, Al-Ahsa. 6-month incubation with workshops, mentoring, legal/accounting/marketing services, workspace, licensing support, investor networking. Targets early-stage tech-driven projects with initial business model. Free.</summary>
+  </entry>
+</feed>

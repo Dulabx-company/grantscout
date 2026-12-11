@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — biotech grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-biotech.xml" rel="self" />
+  <entry>
+    <title>Engineering Biology Infrastructure Scale-Up Fund: phase one design</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/innovate-uk-engineering-biology-infrastructure-scale-up-fund-phase-one</id>
+    <link href="https://www.ukri.org/opportunity/engineering-biology-infrastructure-scale-up-fund-phase-one-design/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Innovate UK · EU · deadline 2027-02-03. UK registered businesses, academics or research and technology organisations can apply for a share of up to £6 million for phase one of the Engineering Biology Infrastructure Programme Scale-up Fund. Collaborations only; the lead must be a UK registered business, academic institution, not-for-profit, public sector organisation or research and technology organisation. Deadline 3 February 2027.</summary>
+  </entry>
+  <entry>
+    <title>UAEREP Research Grant — Rain Enhancement Science</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/uaerep-research-grant</id>
+    <link href="https://assets.ncm.gov.ae/assets/uaerep-2026-solicitation-c7.pdf" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>National Centre of Meteorology (NCM) · UAE · deadline 2027-03-12. International research initiative managed by NCM. Seventh Cycle solicitation (official PDF): pre-proposal due March 12, 2027 midnight GMT; full proposal by invitation due August 28, 2027. Total USD 3M across up to five awards, up to USD 1.5M per 3-year project.</summary>
+  </entry>
+  <entry>
+    <title>Al Jalila Foundation Medical Research Grants</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/al-jalila</id>
+    <link href="https://aljalilafoundation.ae/en/what-we-do/research/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Al Jalila Foundation · UAE · deadline rolling. Dubai-based foundation for medical research. Official Research page directs grant-scheme enquiries to research@aljalilafoundation.ae; Seed Grants page states applications are closed for 2025/2026, so no dated deadline published — kept rolling.</summary>
+  </entry>
+  <entry>
+    <title>Dubai Future Accelerators</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/dfa</id>
+    <link href="https://www.dubaifuture.ae/initiatives/future-design-and-acceleration/dubai-future-accelerators/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Dubai Future Foundation · UAE · deadline rolling. Pilot contract + co-working + mentorship programme (no cash grant). Open to global companies solving Dubai government challenges. Application via DFF challenges page.</summary>
+  </entry>
+  <entry>
+    <title>Dubai RDI Grant</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/dubai-rdi</id>
+    <link href="https://dubairdi.ae/2026-research-projects-funding-program/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Dubai Future Foundation · UAE · deadline rolling. Dubai RDI Grant Initiative third round (2026 Research Projects Funding Program): Cognitive Cities, Health &amp; Life Sciences, Environmental Sciences. Official timeline: LOI deadline Sep 6, 2026, full proposal Oct 28, 2026 — both past at re-verification, so no future dated deadline is published; kept rolling pending next round.</summary>
+  </entry>
+  <entry>
+    <title>Future 100 Initiative</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/future100-uae</id>
+    <link href="https://www.future100.ae/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Ministry of Economy and Tourism / Government Development and the Future Office · UAE · deadline rolling. National initiative by the Ministry of Economy listing and accelerating top 100 UAE startups in future economy sectors (AI, biotech, fintech, space). Offers investor access, acceleration support, and partner ecosystem introductions. Fourth cohort opened Oct 2026.</summary>
+  </entry>
+</feed>

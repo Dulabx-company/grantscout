@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — fisheries grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-fisheries.xml" rel="self" />
+  <entry>
+    <title>Innovation Projects for the Industrial Sector: The Seafood Industry 2026</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/no-rcn-seafood-industry-2026</id>
+    <link href="https://www.forskningsradet.no/en/call-for-proposals/2026/innovation-projects-for-the-industrial-sector-the-seafood-industry-2026/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Research Council of Norway · Norway · deadline rolling. Research Council of Norway open-ended call for trade and industry and research organisations supporting research-driven innovation in fisheries and aquaculture across the seafood value chain. Funding scale NOK 1-10 million over 12-48 months; no fixed application deadline is listed.</summary>
+  </entry>
+  <entry>
+    <title>Oman Future Fund</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-future-fund</id>
+    <link href="https://www.futurefund.om/FutureFund/Home" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Oman Investment Authority · Oman · deadline rolling. OIA's Future Fund Oman (Jan 2024): 2B OMR over 5 years. Targets 8 sectors: tourism, industry, green energy, ICT, ports/logistics, mining, fisheries, agriculture. 90% to projects, 10% to SMEs (7%) and startups (3%). Up to OMR 100M/project, max 40% equity. Managed by Tanmia, ITHCA, Omantel, Cyfr Capital. Apply via futurefund.om; review up to 3 months.</summary>
+  </entry>
+  <entry>
+    <title>SMEDA Second Financing Program - Industrial and Service Projects</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/smeda-industrial-service-financing</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=1" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Financing for industrial projects, manufacturing, service, franchising, mining, logistics, tourism and agricultural/fisheries projects. Up to OMR 250,000 with a 2% administrative fee; the committee may require up to 10% of investment cost from the applicant. Omani nationals aged 18-55 who complete the Authority training may apply via the Oman Development Bank.</summary>
+  </entry>
+</feed>

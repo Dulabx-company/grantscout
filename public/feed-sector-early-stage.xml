@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — early-stage grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-early-stage.xml" rel="self" />
+  <entry>
+    <title>Innovation Coupon (Qatar Foundation RDI)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qf-innovation-coupon</id>
+    <link href="https://www.qf.org.qa/innovation-coupon" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Foundation — Research, Development and Innovation · Qatar · deadline rolling. Three time-limited tiers from idea to market: Tier 1 (up to QAR 50,000, individuals only, proof-of-concept); Tier 2 (up to QAR 100,000, individuals/startups/SMEs, 25% matching funds required); Tier 3 (up to QAR 200,000, demo-product stage, 50% matching funds). Qatar-based startups need 20%+ Qatari ownership; applications via innovation.coupon@qf.org.qa.</summary>
+  </entry>
+  <entry>
+    <title>Pre-Seed Start Fund</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/enterprise-ireland-pre-seed-start-fund</id>
+    <link href="https://www.enterprise-ireland.com/en/supports/pre-seed-start-fund" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Enterprise Ireland · EU · deadline rolling. Enterprise Ireland support for early-stage companies: a €50,000 or €100,000 investment with 10 mentoring sessions. Once a startup has developed an MVP and a clear value proposition, it can apply for investment of up to €100,000. No application deadline is listed.</summary>
+  </entry>
+  <entry>
+    <title>QDB Co-Investment Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-co-investment-program</id>
+    <link href="https://www.qdb.qa/financing-and-funding/equity-and-investment/co-investment-program" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. QDB co-invests alongside certified private investors in early-stage Qatar-based startups and SMEs, with a focus on high-tech and innovative technologies and a ready minimum viable product. QDB co-invests up to QAR 11 million per deal. Investors lead due diligence and apply on behalf of the investee company.</summary>
+  </entry>
+</feed>

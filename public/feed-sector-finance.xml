@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — finance grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-09T04:11:05Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-finance.xml" rel="self" />
+  <entry>
+    <title>Tamkeen Financing Support Program</title>
+    <id>https://tamkeen.bh/en/programs/tamweel-2/</id>
+    <link href="https://tamkeen.bh/en/programs/tamweel-2/" />
+    <updated>2026-12-09T04:11:05Z</updated>
+    <summary>Labour Fund Tamkeen · Bahrain · deadline rolling. Works with local partner banks to offer Sharia-compliant subsidised financing so Bahraini micro, small and medium enterprises can establish and expand. Tamkeen subsidises part of the financing profit up to the approved cap. Enterprises apply through a partner bank, which submits the application on their behalf.</summary>
+  </entry>
+  <entry>
+    <title>TechEU — Accelerating Innovation Across Europe</title>
+    <id>https://www.eib.org/en/projects/topics/innovation-digital-and-human-capital/techeu/index</id>
+    <link href="https://www.eib.org/en/projects/topics/innovation-digital-and-human-capital/techeu/index" />
+    <updated>2026-12-09T04:11:05Z</updated>
+    <summary>European Investment Bank Group (EIB) · EU · deadline rolling. EIB Group platform providing blended finance (grant + loan + equity) for deep-tech scale-ups across Europe. Rolling applications; supports ventures from prototype to market.</summary>
+  </entry>
+</feed>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — freelance grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-freelance.xml" rel="self" />
+  <entry>
+    <title>Freelance Business Activities Regulation</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/moci-freelance-business-activities</id>
+    <link href="https://www.moci.gov.kw/MociSite/en/decisions/index.html" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Ministry of Commerce and Industry · Kuwait · deadline rolling. Ministerial Decision No. 216 of 2026 regulates freelance business activities, and No. 217 of 2026 approves the schedule of freelance activities subject to it; both are published as official PDFs on the ministry's decisions page (61 published decisions). MOCI also supports company formation through the Kuwait Business Center e-portal (one.moci.gov.kw). No application deadline applies.</summary>
+  </entry>
+  <entry>
+    <title>Tamkeen Freelancers Support Initiative</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/tamkeen-freelancers-support-initiative</id>
+    <link href="https://tamkeen.bh/en/programs/freelance/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Ministry of Labour and Labour Fund Tamkeen · Bahrain · deadline rolling. Lets Bahraini jobseekers start freelancing with a virtual commercial registration (Sijili). Support covers BHD 178 for CR issuance and activation, a BHD 200 monthly incentive for 12 months, and Social Insurance Registration costs for 12 months. Applicants must be under 45, registered as a jobseeker with the Ministry of Labour, and apply within 6 months of CR creation.</summary>
+  </entry>
+</feed>

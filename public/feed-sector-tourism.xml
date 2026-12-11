@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — tourism grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-tourism.xml" rel="self" />
+  <entry>
+    <title>Oman Future Fund</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-future-fund</id>
+    <link href="https://www.futurefund.om/FutureFund/Home" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Oman Investment Authority · Oman · deadline rolling. OIA's Future Fund Oman (Jan 2024): 2B OMR over 5 years. Targets 8 sectors: tourism, industry, green energy, ICT, ports/logistics, mining, fisheries, agriculture. 90% to projects, 10% to SMEs (7%) and startups (3%). Up to OMR 100M/project, max 40% equity. Managed by Tanmia, ITHCA, Omantel, Cyfr Capital. Apply via futurefund.om; review up to 3 months.</summary>
+  </entry>
+  <entry>
+    <title>QDB Direct Financing and Advisory</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-direct-financing</id>
+    <link href="https://www.qdb.qa/Financing-And-Funding/Direct-Financing" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. QDB provides direct financing (up to 60% of project cost), advisory bundles, and programme-specific grants including the Go Digital transformation grant, M&amp;A sell-side advisory grant, trademark registration grant (Oqood), and certification export grant. Also runs the Reyada portal integrating enterprise development and training services.</summary>
+  </entry>
+  <entry>
+    <title>SMEDA Second Financing Program - Industrial and Service Projects</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/smeda-industrial-service-financing</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=1" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Financing for industrial projects, manufacturing, service, franchising, mining, logistics, tourism and agricultural/fisheries projects. Up to OMR 250,000 with a 2% administrative fee; the committee may require up to 10% of investment cost from the applicant. Omani nationals aged 18-55 who complete the Authority training may apply via the Oman Development Bank.</summary>
+  </entry>
+  <entry>
+    <title>Second Financing Program - Industrial and Service Projects</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-sme-second-financing-industrial-service</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=1" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Riyada Second Financing Program backs industrial, manufacturing, service, franchising, mining, logistics, tourism and agricultural and fisheries projects for new and existing SMEs. Financing limit up to OMR 250,000. Applications are submitted via the Oman Development Bank website.</summary>
+  </entry>
+  <entry>
+    <title>Tourism Development Fund Commercial Banks Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/tdf-commercial-banks-program</id>
+    <link href="https://www.tdf.gov.sa/en/programs/co-financing-program/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Tourism Development Fund (TDF) · Saudi Arabia · deadline rolling. TDF-commercial banks partnership offering competitive financing for tourism MSMEs. Supports working capital and capex for tourism, hospitality, restaurants, hotels, exhibitions. Aligns with National Tourism Strategy. Apply via TDF portal. Term loans: SAR 3M micro, SAR 15M SME (per Finance Companies Program).</summary>
+  </entry>
+</feed>

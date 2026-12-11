@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — energy grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-energy.xml" rel="self" />
+  <entry>
+    <title>International hydrogen projects - Module 1 (project outlines)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/ptj-international-hydrogen-module1</id>
+    <link href="https://www.ptj.de/en/project-funding/international-hydrogen-projects-bmwk-module-1" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>[urgent] Federal Ministry of Economic Affairs and Energy (BMWE), via Projekttraeger Juulich (PtJ) · EU · deadline 2026-12-17. Grants up to EUR 30 million for feasibility studies and industrial-scale renewable-hydrogen production outside the EEA/Switzerland, with an import route to Germany; applicants are EEA/Swiss-headquartered companies with a German establishment (SMEs encouraged). Call published 23 September 2026; outlines due 17 December 2026; full applications in German, start H2 2027.</summary>
+  </entry>
+  <entry>
+    <title>JST-DFG 2026: Japan-Germany joint call on next-generation energy technologies</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/dfg-jst-2026-energy</id>
+    <link href="https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-86" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Deutsche Forschungsgemeinschaft (DFG) and Japan Science and Technology Agency (JST) · EU · deadline 2027-01-14. Joint JST-DFG call for bilateral Japan-Germany projects in advanced fundamental research toward the establishment of next-generation energy technologies. Proposals are evaluated jointly and adopted projects are supported by both agencies. German principal investigators submit via elan by 14 January 2027, 17:00 CET; the same proposal goes to JST by 17:00 JST.</summary>
+  </entry>
+  <entry>
+    <title>Norway and Singapore Joint Maritime Research Call</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/no-rcn-norway-singapore-maritime-2027</id>
+    <link href="https://www.forskningsradet.no/en/call-for-proposals/2027/norway-and-singapore-joint-maritime-research-call/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Research Council of Norway · Norway · deadline 2027-01-20. Research Council of Norway and Singapore joint maritime research call supporting collaborative research and innovation projects involving eligible research organisations in Norway and Singapore towards a safer, greener and more efficient maritime industry. Application deadline 20 January 2027; NOK 20 million presumed available.</summary>
+  </entry>
+  <entry>
+    <title>Nordic Energy Solutions</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/no-rcn-nordic-energy-solutions-2027</id>
+    <link href="https://www.forskningsradet.no/en/call-for-proposals/International-joint-calls/nordic-energy-solutions/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Research Council of Norway · Norway · deadline 2027-04-14. Research Council of Norway Nordic Energy Solutions call supporting collaborative Nordic and Nordic-Baltic research and knowledge development for a green transition towards a secure, affordable and fossil-free Nordic energy system. Application deadline 14 April 2027.</summary>
+  </entry>
+  <entry>
+    <title>EU-GCC Cooperation on Green Transition Project</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/eu-gcc-green-transition</id>
+    <link href="https://eeas.europa.eu/eeas/eu-gcc-cooperation-green-transition-project-building-sustainable-future-together_en" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>European External Action Service / European Commission · GCC · deadline rolling. EU partnership with the Gulf Cooperation Council on climate action and green transition. Covers clean energy, renewable hydrogen, energy efficiency, storage, carbon capture, and sustainable finance across all six GCC member states.</summary>
+  </entry>
+  <entry>
+    <title>Energy Aid</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/fi-business-finland-energy-aid</id>
+    <link href="https://www.businessfinland.fi/en/services/funding/funding-services/energy-aid/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Business Finland · Finland · deadline rolling. Business Finland Energy Aid continuous call for companies and organisations of all sizes supporting investment and audit projects carried out in Finland that improve energy efficiency and savings or promote renewable energy through new technology. No fixed application deadline is listed on the page.</summary>
+  </entry>
+</feed>

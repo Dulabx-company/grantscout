@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — transport grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-transport.xml" rel="self" />
+  <entry>
+    <title>Norway and Singapore Joint Maritime Research Call</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/no-rcn-norway-singapore-maritime-2027</id>
+    <link href="https://www.forskningsradet.no/en/call-for-proposals/2027/norway-and-singapore-joint-maritime-research-call/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Research Council of Norway · Norway · deadline 2027-01-20. Research Council of Norway and Singapore joint maritime research call supporting collaborative research and innovation projects involving eligible research organisations in Norway and Singapore towards a safer, greener and more efficient maritime industry. Application deadline 20 January 2027; NOK 20 million presumed available.</summary>
+  </entry>
+  <entry>
+    <title>Dubai SME Innovation Attraction Programme for Startups</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/dubai-sme-innovation-attraction</id>
+    <link href="https://www.moet.gov.ae/en/mohammed-bin-rashid-establishment-for-sme-development-dubai-sme" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Mohammed Bin Rashid Establishment for SME Development (Dubai SME) · UAE · deadline rolling. Dubai SME programme aiming to attract emerging startups in aerospace, information technology, education, energy efficiency, transport and mobility, and health and medicine from around the world seeking to expand to Dubai, with referral via a partnership with Hewlett Packard Enterprise to its HPE Digital Life Garage accelerator.</summary>
+  </entry>
+</feed>

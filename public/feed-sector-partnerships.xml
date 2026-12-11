@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — partnerships grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-partnerships.xml" rel="self" />
+  <entry>
+    <title>Resilient Cultural Heritage Partnership Joint Transnational Call 2027</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/research-ireland-resilient-cultural-heritage-partnership-2027</id>
+    <link href="https://www.researchireland.ie/funding/resilient-cultural-heritage/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Research Ireland (with the EU Heritage Research Hub) · EU · deadline 2027-01-11. Horizon Europe European Partnership co-funded by the EU, with Ireland's participation jointly supported by Research Ireland and the Department of Housing, Local Government and Heritage. 34 funders across 30 countries support work on climate and environmental impacts on cultural heritage; about EUR 36M is available. Pre-proposals for 24 or 36 month projects close 11 January 2027, 13:00 Irish time.</summary>
+  </entry>
+  <entry>
+    <title>Knowledge Transfer Partnership: 2026 to 2027 round 4</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/innovate-uk-knowledge-transfer-partnership-2026-2027-round-4</id>
+    <link href="https://www.ukri.org/opportunity/knowledge-transfer-partnership-2026-to-2027-round-4/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Innovate UK · EU · deadline 2027-01-27. UK registered academic institutions, research and technology organisations or Catapults can apply for a share of up to £12.5 million to fund innovation projects with businesses. The lead must collaborate with a UK registered business of any size with two or more full-time employees. Deadline 27 January 2027.</summary>
+  </entry>
+  <entry>
+    <title>Empower by Boubyan</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/boubyan-empower-programme</id>
+    <link href="https://www.bankboubyan.com/en/empower-by-boubyan" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Boubyan Bank · Kuwait · deadline rolling. Empower by Boubyan connects founders with resources, partnerships and opportunities in Kuwait. Tracks cover networking events, mentorship for early-stage founders, partnerships for growth, and venture investment aligned with Boubyan digital innovation vision. Apply via the application form.</summary>
+  </entry>
+  <entry>
+    <title>First Financing Program — In-Country Value (ICV)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/smea-first-financing-icv</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=0" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. SMEDA First Financing Program (ICV) supports business opportunities through strategic partnerships with private sector institutions/companies, fostering SME growth. Facilitates industry localization by enabling SMEs to provide essential services and production-related goods while strengthening market presence. Apply via Oman Development Bank website. Part of SMEDA's 10 financing programmes.</summary>
+  </entry>
+  <entry>
+    <title>Innovation Partnership Programme</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/enterprise-ireland-innovation-partnership-programme</id>
+    <link href="https://www.enterprise-ireland.com/en/supports/innovation-partnership-programme" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Enterprise Ireland · EU · deadline rolling. Manufacturing or internationally traded services companies based in Ireland collaborate with Irish research institutes on new or improved products, processes or services. Up to 80% of research costs, with up to 100% capital funding for large equipment. Outline proposals can be submitted at any time; the company must contribute at least 20% cash.</summary>
+  </entry>
+  <entry>
+    <title>Research Ireland Vantage Programme</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/research-ireland-vantage-programme</id>
+    <link href="https://www.researchireland.ie/funding/vantage/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Research Ireland · EU · deadline rolling. Large-scale collaborative research programmes partnering academia with enterprise, exchequer-funded bodies, charities and philanthropies. Co-funding partners provide at least 50 per cent of project costs in cash; Research Ireland's requested budget is EUR 1-7M for programmes of 12-60 months. Applications run through an Expression of Interest and are accepted on a rolling basis.</summary>
+  </entry>
+</feed>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — 5g grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-5g.xml" rel="self" />
+  <entry>
+    <title>5G and automation for operational industrial benefit</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/se-vinnova-5g-automation-industry-2027</id>
+    <link href="https://www.vinnova.se/en/calls-for-proposals/advanced-digitalization-industrial-2024-04161/5g-and-automation-for-operational-2026-02219" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Vinnova (Swedish Innovation Agency) · Sweden · deadline 2027-01-19. Vinnova Advanced Digitalisation call for consortia (at least two parties including one Swedish industrial company) developing, testing and verifying solutions where 5G standalone creates operational benefit in industry. Grants of SEK 3-15 million covering up to 50% of eligible costs; projects run 12-36 months.</summary>
+  </entry>
+  <entry>
+    <title>NCA Cybersecurity Challenge</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/nca-cybersecurity-challenge</id>
+    <link href="https://nca.gov.sa/en/innovation-and-investment/cybersecurity-challenge/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>National Cybersecurity Authority (NCA) · Saudi Arabia · deadline rolling. Programme for cybersecurity innovators to establish startups in KSA. With Monsha'at and SITE. Focus: managed security, 5G, IoT, industrial systems, AI/ML. Outcomes: prototype, business model, launch plan.</summary>
+  </entry>
+</feed>

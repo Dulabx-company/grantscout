@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — internationalisation grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-internationalisation.xml" rel="self" />
+  <entry>
+    <title>HPSU Feasibility Study Grant</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/enterprise-ireland-hpsu-feasibility-study-grant</id>
+    <link href="https://www.enterprise-ireland.com/en/supports/hpsu-feasibility-study-grant" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Enterprise Ireland · EU · deadline rolling. For innovative high potential startups preparing to raise investment that are existing Enterprise Ireland clients: maximum grant funding of 70% of eligible expenditures or €30,000 toward a feasibility study to prepare an investor-ready business plan. Covers export market research, technical research and prototyping, and business and financial plan development. No application deadline is listed.</summary>
+  </entry>
+  <entry>
+    <title>Khalifa Fund SME Export Enablement Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/khalifa-fund-sme-export-enablement</id>
+    <link href="https://www.khalifafund.ae/program-initiatives/sme-export-enablement-program/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Khalifa Fund for Enterprise Development · UAE · deadline rolling. Khalifa Fund programme equipping SMEs with the tools and support necessary to enter international markets, through expert advisory services, capacity building and access to global trade platforms to enhance the competitiveness of UAE-based businesses and seize export opportunities.</summary>
+  </entry>
+</feed>

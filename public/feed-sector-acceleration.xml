@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — acceleration grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-acceleration.xml" rel="self" />
+  <entry>
+    <title>CODE AI Catalyst</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/mcit-code-ai-catalyst</id>
+    <link href="https://mcit.gov.sa/en/node/261719" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Center of Digital Entrepreneurship (CODE) / Ministry of Communications and Information Technology (MCIT) · Saudi Arabia · deadline rolling. 4-month AI accelerator launched Nov 2026 by CODE under MCIT. Aims to support 280 AI startups from MVP to market entry. Specialized mentorship, workshops, technical support, digital tools, expert/investor/strategic partner networking. Official launch page and registration form linked.</summary>
+  </entry>
+  <entry>
+    <title>CODE Tech Founders Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/code-tech-founders-4</id>
+    <link href="https://mcit.gov.sa/en/code" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Center of Digital Entrepreneurship (CODE) / Ministry of Communications and Information Technology (MCIT) · Saudi Arabia · deadline rolling. Tech Founders scales Saudi tech firms globally via local capacity building, immersion in Silicon Valley/London, and digital support. Run with Founders Factory and Imperial College London: bootcamps, workshops, expert/investor meetings, field visits, conferences. Cohorts of ~20 founders. 7th cohort Jan 2026. Part of The Multiverse. Apply via CODE at mcit.gov.sa/en/code.</summary>
+  </entry>
+  <entry>
+    <title>Digital &amp; Beyond Ventures Platform</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-digital-beyond-ventures</id>
+    <link href="https://www.qdb.qa/about/news/news/digital-and-beyond-ventures" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank (QDB) and Ooredoo · Qatar · deadline rolling. Joint investment platform from Digital &amp; Beyond incubator (2016, 35+ startups, QAR 4M). QDB manages fund/programmes; Ooredoo gives market access. Targets ~10 Qatar advanced-tech startups/year via hackathons, pre-accelerator, accelerator, early-stage investment. Focus: corporate-ready solutions, regional scaling. Signed Feb 2026 at Web Summit Qatar.</summary>
+  </entry>
+  <entry>
+    <title>Innovation Centers Support Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/ria-innovation-centers-support</id>
+    <link href="https://orp.moheri.gov.om/section/innovation?id=innovation_centers" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Research and Innovation Authority (RIA) · Oman · deadline rolling. RIA Innovation Centers Support Program establishes new innovation centres and empowers existing ones in higher education institutions. Develops infrastructure/operational capabilities, provides incubation/acceleration/support. Transforms research outputs into knowledge-based startups. Regulatory guide in Arabic. Supports innovators, researchers, entrepreneurs with commercialisation pathway.</summary>
+  </entry>
+  <entry>
+    <title>Monsha'at Business Accelerators Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/monshaat-business-accelerators</id>
+    <link href="https://www.monshaat.gov.sa/en/acc" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises General Authority (Monsha'at) · Saudi Arabia · deadline rolling. Monsha'at Business Accelerators deliver intensive 3-to-6-month programmes providing workspaces, mentorship, training workshops, and financial grants to startups and entrepreneurial companies. Partner organisations run sector-specific tracks (fintech, health care, e-commerce, edtech). Selected participants gain investor introductions and technical support. Free service; apply via monshaat.gov.sa.</summary>
+  </entry>
+  <entry>
+    <title>OTF Wadi Accelerator</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-otf-wadi-accelerator</id>
+    <link href="https://omanstartuphub.om/ecosystem_supporter_companies/otf-wadi-accelerator" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Oman Technology Fund · Oman · deadline rolling. OTF Wadi Accelerator is Oman Technology Fund's acceleration programme offering a 3-month training programme, mentorship and initial funding of USD 100K to 10 startups per batch, plus additional seed funding and business services. Support type listed as Acceleration and Funding on Oman Startup Hub.</summary>
+  </entry>
+  <entry>
+    <title>SDAIA Generative AI Accelerator</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sdaia-generative-ai-accelerator</id>
+    <link href="https://sdaia.gov.sa/en/Investment/Pages/BusinessAccelerators.aspx" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Saudi Data &amp; AI Authority (SDAIA) · Saudi Arabia · deadline rolling. 10-week GenAI accelerator under SDAIA Business Accelerators, backed by NTDP. SDAIA/global mentors, advanced AI tech access, 150k SAR grants. 49 graduates. No equity.</summary>
+  </entry>
+  <entry>
+    <title>Tamkeen Riyada Business Accelerator</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/tamkeen-riyada-accelerator</id>
+    <link href="https://tamkeen.bh/en/programs/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Labour Fund Tamkeen · Bahrain · deadline rolling. Supports budding tech entrepreneurs in Bahrain through an acceleration program powered by Salica Investments. Part of Tamkeen enterprise programmes available at tamkeen.bh.</summary>
+  </entry>
+  <entry>
+    <title>Tech Champions Program (5th Edition - Fintech)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/mcit-tech-champions-5</id>
+    <link href="https://mcit.gov.sa/en/node/183217" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Center of Digital Entrepreneurship (CODE) / Ministry of Communications and Information Technology (MCIT) · Saudi Arabia · deadline rolling. 5th edition (Jul 2025) targeting fintech founders building AI-based business models. 4-month programme with two specialized incubators offering technical/admin support and mentorship from local/international experts. Focuses on prototype and scalable-stage startups; access to investors, potential funding, and MVPLAB seats. A national initiative for digital entrepreneurship.</summary>
+  </entry>
+  <entry>
+    <title>University Startup Accelerator Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/monshaat-university-startup-accelerator</id>
+    <link href="https://www.monshaat.gov.sa/en/node/13973" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Monsha'at (Small and Medium Enterprises General Authority) · Saudi Arabia · deadline rolling. Acceleration for students, recent grads (within 2 yrs), and university staff to build investment-ready startups. With universities in Riyadh, Jeddah, Abha. 3-month in-person + 3-month virtual. Grants, workshops, mentoring, legal/accounting/marketing consulting, workspace, investor connections. Free.</summary>
+  </entry>
+  <entry>
+    <title>Women in Tech Bahrain</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/fintech-bay-women-in-tech-bahrain</id>
+    <link href="https://www.bahrainfintechbay.com/women-in-tech-bahrain" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Bahrain FinTech Bay · Bahrain · deadline rolling. Women in Tech Bahrain programme for Bahraini citizen or resident women founders aged 18-35 with a Bahrain-headquartered tech-based business addressing an SDG issue. Offers equity-free funding up to USD 35,000 from Standard Chartered Bank, Standard Chartered network access, workshops and mentorship.</summary>
+  </entry>
+</feed>

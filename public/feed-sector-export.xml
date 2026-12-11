@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — export grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-export.xml" rel="self" />
+  <entry>
+    <title>Khalifa Fund SME Export Enablement Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/khalifa-fund-sme-export-enablement</id>
+    <link href="https://www.khalifafund.ae/program-initiatives/sme-export-enablement-program/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Khalifa Fund for Enterprise Development · UAE · deadline rolling. Khalifa Fund programme equipping SMEs with the tools and support necessary to enter international markets, through expert advisory services, capacity building and access to global trade platforms to enhance the competitiveness of UAE-based businesses and seize export opportunities.</summary>
+  </entry>
+  <entry>
+    <title>SMEDA Ninth Financing Program - Export Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/smeda-export-financing</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=8" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Financing against invoices, contracts or export purchase orders from foreign buyers, covering a percentage of their value so SMEs can fund production for export. Requires Credit Oman approval for export insurance coverage. Aims to raise national export levels and widen the geographic reach of Omani SMEs.</summary>
+  </entry>
+  <entry>
+    <title>Saudi EXIM Bank Pre-Export Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/saudi-exim-pre-export-financing</id>
+    <link href="https://saudiexim.gov.sa/en/FinServices/Pages/Pre-Export-Financing.aspx" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Saudi Export-Import Bank (Saudi EXIM Bank) · Saudi Arabia · deadline rolling. Short-term financing for local exporters to purchase production inputs pre-export. Up to 90% of supplier invoices. After purchase order with international buyer, Saudi EXIM disburses to suppliers. Exporter assigns export proceeds to Saudi EXIM; buyer pays Saudi EXIM which remits to exporter net of financing. All sectors eligible. Fully digital via Saudi EXIM portal.</summary>
+  </entry>
+</feed>

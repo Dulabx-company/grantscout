@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — accelerator grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-accelerator.xml" rel="self" />
+  <entry>
+    <title>DIFC Innovation Hub</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/difc-innovation-hub</id>
+    <link href="https://www.difc.com/ecosystem/innovation-hub" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Dubai International Financial Centre (DIFC) · UAE · deadline rolling. Dubai financial innovation ecosystem home to the first and largest FinTech accelerator in the MEASA region, for FinTech, InsurTech, RegTech and Islamic FinTech startups. Offers accelerator programmes, Innovation and AI licences, co-working support and a regulatory framework, with listed programmes including the XRPL Accelerator launched with Ripple.</summary>
+  </entry>
+  <entry>
+    <title>MBRIF Accelerator Programme</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/mbrif-accelerator</id>
+    <link href="https://mbrif.ae/accelerator-2/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Mohammed bin Rashid Innovation Fund (UAE Ministry of Finance) · UAE · deadline rolling. Federal zero-equity accelerator run by the Mohammed bin Rashid Innovation Fund. No fees and no equity taken. Priority sectors include tech, education, clean energy, water, transport, health and space, for startups based in the UAE or building a presence there.</summary>
+  </entry>
+  <entry>
+    <title>Monsha'at Business Accelerators Programme</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/monshaat-business-accelerators-2026</id>
+    <link href="https://www.monshaat.gov.sa/en/acc" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises General Authority (Monsha'at) · Saudi Arabia · deadline rolling. Monsha'at public-private partnership accelerating startups and entrepreneurial companies over 3-6 months with workspaces, mentorship, training and financial grants. Past cohorts include EdTech, E-Commerce, Fintech, Health Care, Entertainment, Woman Startup and Dates accelerators. No application fee. 92% satisfaction from 3,600+ participants.</summary>
+  </entry>
+</feed>

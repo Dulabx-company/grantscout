@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — trade grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-trade.xml" rel="self" />
+  <entry>
+    <title>EU Outreach Facility for the Gulf Cooperation Council (GCC)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/eu-gcc-outreach-facility</id>
+    <link href="https://fpi.ec.europa.eu/projects/projects-action/eu-outreach-facility-gulf-cooperation-council-gcc_en" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>European Commission · GCC · deadline rolling. EU funding facility supporting the advancement of EU-GCC partnership since May 2022. Budget EUR 6 500 000 (2020–2025). Supports country strategies, policy analysis, stakeholder exchange, and communication campaigns across Bahrain, Kuwait, Oman, Qatar, Saudi Arabia, and the UAE.</summary>
+  </entry>
+  <entry>
+    <title>Ninth Financing Program - SME Export Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-sme-ninth-financing-export</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=8" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Riyada Ninth Financing Program finances SMEs that export products to regional and global markets, covering a percentage of invoices, contracts or purchase orders from foreign buyers. Financed up to 80% of Credit Oman insurance coverage value, maximum OMR 300,000, at 2% annually. Requires Credit Oman approval.</summary>
+  </entry>
+  <entry>
+    <title>SMEDA Ninth Financing Program - Export Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/smeda-export-financing</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=8" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Financing against invoices, contracts or export purchase orders from foreign buyers, covering a percentage of their value so SMEs can fund production for export. Requires Credit Oman approval for export insurance coverage. Aims to raise national export levels and widen the geographic reach of Omani SMEs.</summary>
+  </entry>
+  <entry>
+    <title>Saudi EXIM Bank Pre-Export Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/saudi-exim-pre-export-financing</id>
+    <link href="https://saudiexim.gov.sa/en/FinServices/Pages/Pre-Export-Financing.aspx" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Saudi Export-Import Bank (Saudi EXIM Bank) · Saudi Arabia · deadline rolling. Short-term financing for local exporters to purchase production inputs pre-export. Up to 90% of supplier invoices. After purchase order with international buyer, Saudi EXIM disburses to suppliers. Exporter assigns export proceeds to Saudi EXIM; buyer pays Saudi EXIM which remits to exporter net of financing. All sectors eligible. Fully digital via Saudi EXIM portal.</summary>
+  </entry>
+</feed>

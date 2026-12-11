@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — venture-capital grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-venture-capital.xml" rel="self" />
+  <entry>
+    <title>QDB Partial Guarantee Investment Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-partial-guarantee-investment-program</id>
+    <link href="https://www.qdb.qa/Financing-And-Funding/Equity-And-Investment/Partial-Guarantee-Program" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. QDB partial guarantee for accredited investors and clubs in Qatar investing in Qatar-based tech SMEs. Max coverage QAR 1.825 million (USD 500,000) per round, up to 50% of the investment or 33% of the round, valid up to 3 years. Annual fee 1% of guaranteed amount.</summary>
+  </entry>
+  <entry>
+    <title>Startup Qatar Investment Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-startup-qatar-investment-program</id>
+    <link href="https://startupqatar.qa/en" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank (Invest Qatar) · Qatar · deadline rolling. Two-track investment programme for technology startups: START offers up to USD 1.1 million for companies launching in Qatar; GROW offers up to USD 5.5 million for established global startups expanding into Qatar. Released in tranches against milestones across 16 priority sectors. QDB reports QAR 138 million invested in 35+ companies as of 2025.</summary>
+  </entry>
+  <entry>
+    <title>Startup Saudi</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/misa-startup-saudi</id>
+    <link href="https://eservices.misa.gov.sa/en/startupSaudi" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Ministry of Investment (MISA) · Saudi Arabia · deadline rolling. National platform attracting global startups to establish/expand in KSA. Connects with VC, giga-projects, corporate innovation. Services: market studies, advisory, licensing, partnerships, matchmaking, financing access. Fast-track licensing. 3,900+ startups licensed in 7 years, 1,600+ in 2026. Contact: startup@misa.gov.sa.</summary>
+  </entry>
+</feed>

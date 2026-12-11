@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — bioeconomy grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-bioeconomy.xml" rel="self" />
+  <entry>
+    <title>Biosociety: Research and Innovation Project 2027 – Focus on Scaling Up</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sv-formas-biosociety-2027</id>
+    <link href="https://formas.se/en/start-page/apply-for-funding/all-calls/calls/2026-11-20-biosociety-research-and-innovation-project-2027---focus-on-scaling-up.html" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Formas · EU · deadline 2027-03-02. There is great potential to develop the Swedish bioeconomy, which is based on raw materials from forests, fields and water. This development can be strengthened through initiatives that promote competitiveness.</summary>
+  </entry>
+  <entry>
+    <title>FOREST1: Developing knowledge and solutions for resilient forests and a sustainable, forest-based future</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/anr-forest1-2026</id>
+    <link href="https://anr.fr/fr/detail/call/forest1-developper-des-connaissances-et-des-solutions-pour-des-forets-resilientes-et-un-avenir-dura/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Agence nationale de la recherche (ANR) and 35 partner funding agencies, European Partnership FOREST · EU · deadline 2027-06-02. First joint call of the European FOREST partnership on sustainable use of forest resources. 36 funding agencies from 27 countries; indicative budget over EUR 40 million including EU co-financing. Four themes: climate-resilient forest systems, adaptive forest management, wood products, forest value chains. Letters of intent by 02/12/2026; full proposals by 02/06/2027.</summary>
+  </entry>
+</feed>

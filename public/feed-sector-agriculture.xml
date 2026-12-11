@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — agriculture grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-agriculture.xml" rel="self" />
+  <entry>
+    <title>Full ADOPT Grant: Round 11</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/innovate-uk-full-adopt-grant-round-11</id>
+    <link href="https://www.ukri.org/opportunity/full-adopt-grant-round-11/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Innovate UK · EU · deadline 2027-02-03. Farming, growing or forestry businesses based in England can apply for a share of up to £5 million for on-farm trial and demonstration projects to improve adoption of new ideas in agriculture. Collaborations only; the lead must be an established business based in England collaborating with at least one other UK farming business. Deadline 3 February 2027.</summary>
+  </entry>
+  <entry>
+    <title>FutureFoodS 2026 call: Mobilising all actors for sustainable food systems</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/anr-futurefoods-2026</id>
+    <link href="https://anr.fr/fr/detail/call/futurefoods-appel-2026-rassembler-tous-les-acteurs-pour-des-systemes-alimentaires-durables-des-c/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Agence nationale de la recherche (ANR), European Partnership FutureFoodS · EU · deadline 2027-06-30. Third transnational call of the European FutureFoodS partnership for sustainable food systems, co-funded by the European Commission; 18 participating countries. Themes: sustainable, transparent food value chains; consumer autonomy and healthy food environments; innovative food processing. Pre-proposals by 13/01/2027; full proposals by 30/06/2027.</summary>
+  </entry>
+  <entry>
+    <title>Oman Future Fund</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-future-fund</id>
+    <link href="https://www.futurefund.om/FutureFund/Home" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Oman Investment Authority · Oman · deadline rolling. OIA's Future Fund Oman (Jan 2024): 2B OMR over 5 years. Targets 8 sectors: tourism, industry, green energy, ICT, ports/logistics, mining, fisheries, agriculture. 90% to projects, 10% to SMEs (7%) and startups (3%). Up to OMR 100M/project, max 40% equity. Managed by Tanmia, ITHCA, Omantel, Cyfr Capital. Apply via futurefund.om; review up to 3 months.</summary>
+  </entry>
+  <entry>
+    <title>QDB Agricultural Projects Financing Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-agricultural-projects-financing</id>
+    <link href="https://www.qdb.qa/financing-and-funding/direct-financing/agriculture-projects" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. QDB financing for Qatar-based licensed natural or industrial agriculture companies. Up to 80% of approved project cost, profit rate 1% natural or 3-5% industrial, tenor up to 15 years with up to 3 years grace. Covers equipment, infrastructure, utilities, raw materials and processing.</summary>
+  </entry>
+  <entry>
+    <title>SMEDA Second Financing Program - Industrial and Service Projects</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/smeda-industrial-service-financing</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=1" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Financing for industrial projects, manufacturing, service, franchising, mining, logistics, tourism and agricultural/fisheries projects. Up to OMR 250,000 with a 2% administrative fee; the committee may require up to 10% of investment cost from the applicant. Omani nationals aged 18-55 who complete the Authority training may apply via the Oman Development Bank.</summary>
+  </entry>
+</feed>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — digital-transformation grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-digital-transformation.xml" rel="self" />
+  <entry>
+    <title>QDB Go Digital Program and Digital Transformation Grant</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-go-digital-program</id>
+    <link href="https://www.qdb.qa/develop-your-business/advisory-services/go-digital-program" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. QDB Go Digital: digital maturity assessment for Qatar companies, then support path. Low-readiness firms may get the Digital Transformation Grant covering 70% of cost for planning and implementation. Mature firms may get Technology Financing covering 85% of transformation value.</summary>
+  </entry>
+  <entry>
+    <title>SIDF Tanafusiya Programme — Factory Digitalisation &amp; Energy Efficiency</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sidf-tanafusiya</id>
+    <link href="https://www.sidf.gov.sa/en/FinancialSolutions/Incentive-Programs/Tanafusiya" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Saudi Industrial Development Fund (SIDF) · Saudi Arabia · deadline rolling. Financing for existing factories adopting digital transformation or energy efficiency projects. Two tracks: energy efficiency (auditing and management systems) and Industry 4.0 digitization. Repayment ≥7 years, grace up to 24 months, fast-track within 8 weeks. Requires audited financials for past 3 years.</summary>
+  </entry>
+</feed>

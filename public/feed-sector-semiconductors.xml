@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — semiconductors grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-semiconductors.xml" rel="self" />
+  <entry>
+    <title>Chips JU/EuroCDP – Chip Design and Prototyping Support for SMEs</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/dk-innofond-chips-ju-eurocdp-chip-design-smes</id>
+    <link href="https://danmarksinnovationsfond.dk/en/calls/chips-ju-eurocdp-support-for-chip-design-and-prototypes-for-smes/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Innovation Fund Denmark · Denmark · deadline 2027-01-12. Chips JU and EuroCDP call offering support for chip design and prototyping aimed at SMEs, with Innovation Fund Denmark co-funding for Danish participants. The call opened 4 November 2026 and closes 12 January 2027.</summary>
+  </entry>
+  <entry>
+    <title>Chips JU Calls 2026: European collaborative projects in electronic components and systems</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/se-vinnova-chips-ju-ecs-2026</id>
+    <link href="https://www.vinnova.se/en/calls-for-proposals/chips-ju/chips-ju-calls-2026-european-2026-00518" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Vinnova (Swedish Innovation Agency) · Sweden · deadline 2027-03-31. Vinnova co-funding for Swedish companies, universities and research institutes joining European Chips JU collaborative projects in electronic components and systems (e.g. mobility, energy, industrial digitalisation, health). Up to EUR 750,000 per large company/university/institute and EUR 450,000 per SME.</summary>
+  </entry>
+  <entry>
+    <title>Chips JU – Quantum Chips Design</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/dk-innofond-chips-ju-quantum-chips-design</id>
+    <link href="https://danmarksinnovationsfond.dk/en/calls/chips-ju-quantum-chips-design/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Innovation Fund Denmark · Denmark · deadline 2027-03-31. Chips JU Quantum Chips Design call to establish a coordinated pan-European quantum design community and enable efficient design, simulation and verification of quantum chips via the European cloud-based semiconductor design platform. Opened 1 December 2026; application deadline 31 March 2027.</summary>
+  </entry>
+  <entry>
+    <title>Chips JU – Quantum Chips Enabling Technologies</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/dk-innofond-chips-ju-quantum-chips-enabling</id>
+    <link href="https://danmarksinnovationsfond.dk/en/calls/chips-ju-quantum-chips-enabling-technologies/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Innovation Fund Denmark · Denmark · deadline 2027-03-31. Chips JU Quantum Chips Enabling Technologies call covering electronics, cryogenics, packaging and interfacing subsystems that support quantum chip platforms. Opened 1 December 2026; application deadline 31 March 2027.</summary>
+  </entry>
+  <entry>
+    <title>Innovation Fund Denmark open calls 2027</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/dk-innofond-find-funding-calls-2027</id>
+    <link href="https://danmarksinnovationsfond.dk/en/find-funding/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Innovation Fund Denmark · Denmark · deadline 2027-03-31. Innovation Fund Denmark current and upcoming calls including Chips JU chip design support for SMEs closing 12 January 2027, the THCS health workforce call closing 21 January 2027, NordForsk Womens Health closing 2 March 2027, and Chips JU quantum chips design closing 31 March 2027. Confirm each call on the official page.</summary>
+  </entry>
+</feed>

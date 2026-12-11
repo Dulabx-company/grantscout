@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — creative-industries grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-creative-industries.xml" rel="self" />
+  <entry>
+    <title>R&amp;D Funding Call for Creative Industries</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/fi-business-finland-creative-industries-rd-2026</id>
+    <link href="https://www.businessfinland.fi/en/services/funding/calls/2026/rd-funding-call-for-creative-industries-and-companies-that-utilize-creative-know-how/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Business Finland · Finland · deadline 2027-03-01. Business Finland R&amp;D funding call for creative industries and companies that utilise creative know-how, allocating EUR 9 million to accelerate growth and renewal of Finland's creative economy through research and development. The call runs 30 November 2026 to 1 March 2027.</summary>
+  </entry>
+  <entry>
+    <title>CODE Nine66 Game Development Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/mcit-code-nine66</id>
+    <link href="https://mcit.gov.sa/en/code" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Center of Digital Entrepreneurship (CODE) / Ministry of Communications and Information Technology (MCIT) · Saudi Arabia · deadline rolling. Game development programme combining Game Jams with project incubation. Empowers developers, artists, designers to create commercial video games and establish game studios. Part of CODE's hub with coworking, business services, incubation, acceleration.</summary>
+  </entry>
+</feed>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — franchise grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-franchise.xml" rel="self" />
+  <entry>
+    <title>SDB Franchise Financing (Fast-Track)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sdb-fast-track-franchise</id>
+    <link href="https://www.sdb.gov.sa/en/facilities-financing/fast-track-franchise" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Social Development Bank (SDB) · Saudi Arabia · deadline rolling. Fast-track franchise financing up to SAR 500,000 for approved brands on SDB platform. Repayment up to 7 years including grace period, single disbursement, monthly installments. Admin fees 7%, annual service fees 2%. Fully digital, no branch visits, no personal interview required. For brands listed on SDB portal (faster) or unlisted brands meeting criteria (≥2 years operation, ≥2 branches).</summary>
+  </entry>
+  <entry>
+    <title>SMEDA Second Financing Program - Industrial and Service Projects</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/smeda-industrial-service-financing</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=1" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Financing for industrial projects, manufacturing, service, franchising, mining, logistics, tourism and agricultural/fisheries projects. Up to OMR 250,000 with a 2% administrative fee; the committee may require up to 10% of investment cost from the applicant. Omani nationals aged 18-55 who complete the Authority training may apply via the Oman Development Bank.</summary>
+  </entry>
+</feed>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — forestry grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-forestry.xml" rel="self" />
+  <entry>
+    <title>Full ADOPT Grant: Round 11</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/innovate-uk-full-adopt-grant-round-11</id>
+    <link href="https://www.ukri.org/opportunity/full-adopt-grant-round-11/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Innovate UK · EU · deadline 2027-02-03. Farming, growing or forestry businesses based in England can apply for a share of up to £5 million for on-farm trial and demonstration projects to improve adoption of new ideas in agriculture. Collaborations only; the lead must be an established business based in England collaborating with at least one other UK farming business. Deadline 3 February 2027.</summary>
+  </entry>
+  <entry>
+    <title>FOREST1: Developing knowledge and solutions for resilient forests and a sustainable, forest-based future</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/anr-forest1-2026</id>
+    <link href="https://anr.fr/fr/detail/call/forest1-developper-des-connaissances-et-des-solutions-pour-des-forets-resilientes-et-un-avenir-dura/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Agence nationale de la recherche (ANR) and 35 partner funding agencies, European Partnership FOREST · EU · deadline 2027-06-02. First joint call of the European FOREST partnership on sustainable use of forest resources. 36 funding agencies from 27 countries; indicative budget over EUR 40 million including EU co-financing. Four themes: climate-resilient forest systems, adaptive forest management, wood products, forest value chains. Letters of intent by 02/12/2026; full proposals by 02/06/2027.</summary>
+  </entry>
+</feed>

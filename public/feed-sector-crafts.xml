@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — crafts grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-crafts.xml" rel="self" />
+  <entry>
+    <title>Fifth Financing Program - Craft, Home and Mobile Businesses</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-sme-fifth-financing-craft</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=4" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. SMEs financing programme for craft products, home and production businesses, street vendor and mobile business activities, per the SME Development Authority funding programmes listing. Financing below OMR 20,000, in line with the regulations of the licensed authorities.</summary>
+  </entry>
+  <entry>
+    <title>Riyada SME Development Programme</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/riyada-oman-sme</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · GCC · deadline rolling. Riyada runs Omani SME policy including the Entrepreneurship Card, Al-Azm lending portfolio (over RO 44M approved by Dec 2025), business incubators (30 established, 137 enterprises incubated), craft house outlets across governorates, and training programmes (over 29,500 trainees in 2025). Apply for a Riyada card at sme.gov.om to access financing, licensing, and training benefits.</summary>
+  </entry>
+</feed>

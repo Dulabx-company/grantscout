@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — it grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-it.xml" rel="self" />
+  <entry>
+    <title>QDB Direct Financing and Advisory</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-direct-financing</id>
+    <link href="https://www.qdb.qa/Financing-And-Funding/Direct-Financing" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. QDB provides direct financing (up to 60% of project cost), advisory bundles, and programme-specific grants including the Go Digital transformation grant, M&amp;A sell-side advisory grant, trademark registration grant (Oqood), and certification export grant. Also runs the Reyada portal integrating enterprise development and training services.</summary>
+  </entry>
+  <entry>
+    <title>QDB TechFlow Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-techflow-financing</id>
+    <link href="https://www.qdb.qa/financing-and-funding/direct-financing/techflow-financing" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. Shariah-compliant QDB financing for Qatar IT and Digital Cluster companies: up to 85% of awarded tech contract value covering hardware, software, R&amp;D and digital infrastructure. Tenor up to 8 years with 2 years grace, profit rate up to 5%, secured against contract value.</summary>
+  </entry>
+</feed>

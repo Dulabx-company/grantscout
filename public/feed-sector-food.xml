@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — food grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-food.xml" rel="self" />
+  <entry>
+    <title>Applied Research for a Competitive Food Sector and Sustainable Transitions 2026</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sv-formas-applied-research-2026</id>
+    <link href="https://formas.se/en/start-page/apply-for-funding/all-calls/calls/2026-09-22-applied-research-for-a-competitive-food-sector-and-sustainable-transitions-2026.html" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Formas · EU · deadline 2027-04-01. Formas call for applied research for a competitive food sector and sustainable transitions. Organisational call. Apply before 2027-04-01.</summary>
+  </entry>
+  <entry>
+    <title>FutureFoodS 2026 call: Mobilising all actors for sustainable food systems</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/anr-futurefoods-2026</id>
+    <link href="https://anr.fr/fr/detail/call/futurefoods-appel-2026-rassembler-tous-les-acteurs-pour-des-systemes-alimentaires-durables-des-c/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Agence nationale de la recherche (ANR), European Partnership FutureFoodS · EU · deadline 2027-06-30. Third transnational call of the European FutureFoodS partnership for sustainable food systems, co-funded by the European Commission; 18 participating countries. Themes: sustainable, transparent food value chains; consumer autonomy and healthy food environments; innovative food processing. Pre-proposals by 13/01/2027; full proposals by 30/06/2027.</summary>
+  </entry>
+  <entry>
+    <title>Logistics Support Program for Imports</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-situation-room-logistics-support-imports</id>
+    <link href="https://www.qdb.qa/about/news/initiatives/situationroom2026" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank (QDB) · Qatar · deadline rolling. Financial assistance to offset rising shipping and transportation costs for factories in priority sectors (food, healthcare, ancillary industries) importing relevant materials. Dedicated programme under QDB Situation Room activated for regional developments. Eligibility: Qatar-based factories in priority sectors. Contact: situationroom@qdb.qa or +974 4430 0000.</summary>
+  </entry>
+  <entry>
+    <title>Raw Material Inventory Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-situation-room-raw-material-inventory-financing</id>
+    <link href="https://www.qdb.qa/about/news/initiatives/situationroom2026" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank (QDB) · Qatar · deadline rolling. Direct QDB financing for factories in priority sectors (food, healthcare, ancillary industries) to strengthen raw material inventory and prepare for potential supply chain disruptions. Part of QDB Situation Room suite for regional developments. Eligibility: Qatar-based factories in priority sectors. Contact: situationroom@qdb.qa or +974 4430 0000.</summary>
+  </entry>
+  <entry>
+    <title>Supply Chain Financing for Priority Products</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-situation-room-supply-chain-financing</id>
+    <link href="https://www.qdb.qa/about/news/initiatives/situationroom2026" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank (QDB) · Qatar · deadline rolling. Financing to ensure steady flow of priority goods and products. QDB provides financing for wholesale and retail trade companies in food, healthcare, and ancillary sectors to maintain supply chain continuity. Part of QDB Situation Room activated for regional developments. Eligibility: Qatar-based companies in priority sectors. Contact: situationroom@qdb.qa or +974 4430 0000.</summary>
+  </entry>
+  <entry>
+    <title>Working Capital Stabilization Guarantee Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-situation-room-working-capital-stabilization-guarantee</id>
+    <link href="https://www.qdb.qa/about/news/initiatives/situationroom2026" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank (QDB) · Qatar · deadline rolling. Partial guarantees for wholesale/retail in food, healthcare, ancillary sectors. QDB guarantees partner bank financing for short-term obligations. Part of Situation Room for regional developments. Eligibility: Qatar-based companies/factories in priority sectors. Contact: situationroom@qdb.qa or +974 4430 0000.</summary>
+  </entry>
+  <entry>
+    <title>Working Capital Stabilization Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-situation-room-working-capital-stabilization</id>
+    <link href="https://www.qdb.qa/about/news/initiatives/situationroom2026" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank (QDB) · Qatar · deadline rolling. Direct financing for factories in priority sectors (food, healthcare, ancillary industries) tailored to operational working capital needs. Part of QDB Situation Room suite for regional developments. Supports Qatar-based factories facing liquidity challenges from supply chain disruptions or rising costs. Contact: situationroom@qdb.qa or +974 4430 0000.</summary>
+  </entry>
+</feed>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — guarantee grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-guarantee.xml" rel="self" />
+  <entry>
+    <title>QDB Credit Guarantee Program (formerly Al-Dhameen)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-credit-guarantee-program</id>
+    <link href="https://www.qdb.qa/Financing-And-Funding/Credit-Guarantees" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. QDB partial guarantees let partner financial institutions finance Qatar-based companies, covering opex such as working capital and capex such as assets and project finance. Guarantee coverage is typically up to 50% of the financed amount, and up to 70% for low-ticket financing. Applications go through the National Funding Gate TAMKEEN.</summary>
+  </entry>
+  <entry>
+    <title>QDB Partial Guarantee Investment Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-partial-guarantee-investment-program</id>
+    <link href="https://www.qdb.qa/Financing-And-Funding/Equity-And-Investment/Partial-Guarantee-Program" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. QDB partial guarantee for accredited investors and clubs in Qatar investing in Qatar-based tech SMEs. Max coverage QAR 1.825 million (USD 500,000) per round, up to 50% of the investment or 33% of the round, valid up to 3 years. Annual fee 1% of guaranteed amount.</summary>
+  </entry>
+  <entry>
+    <title>Working Capital Stabilization Guarantee Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-situation-room-working-capital-stabilization-guarantee</id>
+    <link href="https://www.qdb.qa/about/news/initiatives/situationroom2026" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank (QDB) · Qatar · deadline rolling. Partial guarantees for wholesale/retail in food, healthcare, ancillary sectors. QDB guarantees partner bank financing for short-term obligations. Part of Situation Room for regional developments. Eligibility: Qatar-based companies/factories in priority sectors. Contact: situationroom@qdb.qa or +974 4430 0000.</summary>
+  </entry>
+</feed>

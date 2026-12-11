@@ -161,6 +161,18 @@ test("sortGrants region sorts by region then deadline then title", () => {
   assert.deepEqual(out, ["EU", "Qatar", "UAE"]);
 });
 
+test("sortGrants region tiebreak: dated before rolling, deadline ascending, then title", () => {
+  const same = [
+    { title: "Zulu Z", deadline: "2026-03-01", region: "EU" },
+    { title: "Ann A", deadline: "rolling",    region: "EU" },
+    { title: "Milo M", deadline: "2025-01-15", region: "EU" },
+    { title: "Beta B", deadline: "2026-03-01", region: "EU" },
+    { title: "Oscar O", deadline: "rolling",    region: "EU" },
+  ];
+  const out = sortGrants(same, "region").map((g) => g.title);
+  assert.deepEqual(out, ["Milo M", "Beta B", "Zulu Z", "Ann A", "Oscar O"]);
+});
+
 test("buildQueryParams omits empty values and defaults", () => {
   assert.equal(buildQueryParams(), "");
   assert.equal(

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — co-funding grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-co-funding.xml" rel="self" />
+  <entry>
+    <title>KFAS Co-Funding Support for In-House R&amp;D</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/kuwait-kfas-cofunding-inhouse-rd</id>
+    <link href="https://app.kfas.org.kw/coFunding%20Support%20Form/Form1.aspx" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Kuwait Foundation for the Advancement of Sciences · GCC · deadline rolling. KFAS ERD Program co-funds private sector R&amp;D: (1) feasibility studies 3-6 months; (2) R&amp;D project implementation 6 months to 2 years. For Kuwait-licensed companies (priority to KFAS-contributing shareholding companies). Requires Knowledge Provider partner. Applications to enterprisesupport@kfas.org.kw or in-person.</summary>
+  </entry>
+  <entry>
+    <title>KFAS Private Sector Projects Co-Funding Grant</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/kfas-private-sector-projects</id>
+    <link href="https://apply.kfas.org.kw/FormDetails/Index?Id=f75163e4-b3f6-f011-8406-6045bd6a4103" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Kuwait Foundation for the Advancement of Sciences · Kuwait · deadline rolling. KFAS Private Sector Co-Funding Grant for Kuwait-based private sector entities registered with the Ministry of Commerce and Industry, with a clear R&amp;D or technology development component and ability to co-fund part of the project. Available from 1 January 2026.</summary>
+  </entry>
+</feed>

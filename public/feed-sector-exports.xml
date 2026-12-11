@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — exports grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-exports.xml" rel="self" />
+  <entry>
+    <title>Export Bahrain E-commerce Facilitation</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/export-bahrain-ecommerce-facilitation</id>
+    <link href="https://export.bh/our-solutions/e-commerce-facilitation/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Export Bahrain · Bahrain · deadline rolling. Support for Bahrain-based businesses to sell on international marketplaces and build their own online stores: listing local products on major e-commerce platforms, web development, payment gateway and integrated shipping solutions, training and marketing support.</summary>
+  </entry>
+  <entry>
+    <title>Export Bahrain Export Credit Insurance</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/export-bahrain-export-credit-insurance</id>
+    <link href="https://export.bh/our-solutions/export-credit-insurance/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Export Bahrain · Bahrain · deadline rolling. First export credit insurance solution in Bahrain: protects exporters' receivables against buyer non-payment risk in export markets. Premium amounts and fees are subsidized per approved rates up to a limit. Eligibility: active Bahraini Commercial Registration, minimum local production standard, Export Bahrain subscriber.</summary>
+  </entry>
+  <entry>
+    <title>Export Bahrain Export Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/export-bahrain-export-financing</id>
+    <link href="https://export.bh/our-solutions/export-financing/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Export Bahrain · Bahrain · deadline rolling. Export Financing solutions delivered in partnership with partner banks and financial institutions: short-term financing and financial instruments for approved export deals and contracts at competitive rates. Aims to bridge the export financing gap and provide working capital liquidity for export transactions.</summary>
+  </entry>
+  <entry>
+    <title>Export Bahrain Internationalization &amp; Export Advisory Support</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/export-bahrain-internationalization-advisory</id>
+    <link href="https://export.bh/our-solutions/internationalization-export-advisory-support/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Export Bahrain · Bahrain · deadline rolling. Support for Bahraini businesses expanding into new markets: market and regulatory information, partner facilitation and commercial registration setup support in target countries, in collaboration with Export Bahrain partners and global networks.</summary>
+  </entry>
+  <entry>
+    <title>Export Bahrain Startup Exporter Solution</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/export-bahrain-startup-exporter</id>
+    <link href="https://export.bh/our-solutions/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Export Bahrain · Bahrain · deadline rolling. Startup Exporter Solution for first-time exporters (startups, SMEs and micro-businesses) and existing exporters adding new lines: small grants covering up to 20% of the initial value of a first export transaction, for businesses with an active Bahraini CR or Virtual CR (Sijili).</summary>
+  </entry>
+  <entry>
+    <title>ICEX España — public support for internationalising Spanish companies</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/es-icex-internationalization</id>
+    <link href="https://www.icex.es/es" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>ICEX (España Exportación e Inversiones), Spain · EU · deadline rolling. ICEX (España Exportación e Inversiones) supports internationalisation of Spanish companies in all sectors and markets: international trade fairs and own events, matching with importers, distributors and investors, market studies, e-commerce tools, talent programmes (Becas ICEX, ICEX Vives), consulting and free financial advisory. Registration required.</summary>
+  </entry>
+  <entry>
+    <title>Ninth Financing Program - SME Export Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-sme-ninth-financing-export</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=8" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Riyada Ninth Financing Program finances SMEs that export products to regional and global markets, covering a percentage of invoices, contracts or purchase orders from foreign buyers. Financed up to 80% of Credit Oman insurance coverage value, maximum OMR 300,000, at 2% annually. Requires Credit Oman approval.</summary>
+  </entry>
+</feed>

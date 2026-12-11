@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — training grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-09T04:11:05Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-training.xml" rel="self" />
+  <entry>
+    <title>HRDF Graduate Development (Tamheer)</title>
+    <id>https://www.hrdf.org.sa/en/</id>
+    <link href="https://www.hrdf.org.sa/en/" />
+    <updated>2026-12-09T04:11:05Z</updated>
+    <summary>Human Resources Development Fund · Saudi Arabia · deadline rolling. Supports training of fresh graduates and qualification of national cadres. Fund contributes 75% of training costs for up to 24 months, not exceeding SAR 3,000 per month per employee. Aims to increase stability and development of the Saudi workforce.</summary>
+  </entry>
+  <entry>
+    <title>Kuwait Digital Startup Campus (Pre-Accelerator, Accelerator and Investor Programmes)</title>
+    <id>https://kdsc.ventures/</id>
+    <link href="https://kdsc.ventures/" />
+    <updated>2026-12-09T04:11:05Z</updated>
+    <summary>Public Authority for Youth and Sport and The Boeing Company · Kuwait · deadline rolling. KDSC is a joint project between the Public Authority for Youth and Sport and The Boeing Company to drive innovation in Kuwait. Programmes: a pre-accelerator, an accelerator launched in 2026 supporting Kuwaiti founders in scaling businesses and raising investment, and an investor programme. Offers training, mentorship and networking. 2026 cohort applications closed.</summary>
+  </entry>
+</feed>

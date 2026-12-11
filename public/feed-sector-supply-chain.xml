@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — supply-chain grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-supply-chain.xml" rel="self" />
+  <entry>
+    <title>SIDF Tawteen Programme — Supply Chain Localization Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sidf-tawteen</id>
+    <link href="https://www.sidf.gov.sa/en/FinancialSolutions/Incentive-Programs/Tawteen" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Saudi Industrial Development Fund (SIDF) · Saudi Arabia · deadline rolling. Preferential financing for SMEs that supply major Saudi partner companies (Aramco/IKTVA, SABIC/Nusaned, Ma'aden, STC/Rawafed, SEC/Bena). Replaces imported products with locally manufactured alternatives. Repayment period of no less than 7 years; grace period up to 24 months. Fast-track assessment for projects with a purchase agreement from a partner entity. Source: SIDF Tawteen programme page.</summary>
+  </entry>
+  <entry>
+    <title>Saudi EXIM Bank Jusoor Initiative (Bridges Initiative)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/saudi-exim-jusoor-initiative</id>
+    <link href="https://saudiexim.gov.sa/en/FinServices/Pages/Jusoor.aspx" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Saudi Export-Import Bank (Saudi EXIM Bank) · Saudi Arabia · deadline rolling. Strategic initiative for manufacturers to access global supply chain financing via trade credit insurance. Reinsurance with 70+ countries' ECAs/insurers. Manufacturer submits form to Saudi EXIM; supplier's ECA insures; Saudi EXIM reinsures. Covers raw materials, equipment, capital goods for strategic industries (mining, automotive, aviation, renewables). All sectors except crude oil.</summary>
+  </entry>
+</feed>

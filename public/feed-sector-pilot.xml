@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — pilot grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-pilot.xml" rel="self" />
+  <entry>
+    <title>Dubai Future Accelerators</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/dubai-future-accelerators</id>
+    <link href="https://www.dubaifuture.ae/initiatives/future-design-and-acceleration/dubai-future-accelerators/how-it-works/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Dubai Future Foundation · UAE · deadline rolling. 0%-equity programme connecting startups with Dubai government entities to co-create solutions for prespecified public-sector challenges. Selected teams fly to Dubai with fully paid travel and accommodation for a multi-week cohort ending in a pilot deployment. Run by Dubai Future Foundation; challenges open continuously.</summary>
+  </entry>
+  <entry>
+    <title>QRDI Qatar Open Innovation (QOI)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qrdi-qatar-open-innovation</id>
+    <link href="https://qoi.qrdi.org.qa/web/en/challenges" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Research, Development and Innovation Council · Qatar · deadline rolling. Challenge-based pilot funding connecting Qatari entities with global innovators. Up to USD 100K per challenge to develop/pilot solution in Qatar. Access to datasets, trial environments, mentorship, potential commercial deployment. Multiple cycles on QOI platform.</summary>
+  </entry>
+</feed>

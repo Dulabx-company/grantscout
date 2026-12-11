@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — advisory grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-advisory.xml" rel="self" />
+  <entry>
+    <title>Export Bahrain Internationalization &amp; Export Advisory Support</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/export-bahrain-internationalization-advisory</id>
+    <link href="https://export.bh/our-solutions/internationalization-export-advisory-support/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Export Bahrain · Bahrain · deadline rolling. Support for Bahraini businesses expanding into new markets: market and regulatory information, partner facilitation and commercial registration setup support in target countries, in collaboration with Export Bahrain partners and global networks.</summary>
+  </entry>
+  <entry>
+    <title>QDB Direct Financing and Advisory</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-direct-financing</id>
+    <link href="https://www.qdb.qa/Financing-And-Funding/Direct-Financing" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. QDB provides direct financing (up to 60% of project cost), advisory bundles, and programme-specific grants including the Go Digital transformation grant, M&amp;A sell-side advisory grant, trademark registration grant (Oqood), and certification export grant. Also runs the Reyada portal integrating enterprise development and training services.</summary>
+  </entry>
+  <entry>
+    <title>QDB Mergers and Acquisitions Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-ma-program</id>
+    <link href="https://www.qdb.qa/develop-your-business/advisory-services/mergers-and-acquisition" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. QDB M&amp;A Program with advisory services and portal for Qatari companies to grow, restructure or exit. QDB covers up to 70% of advisory costs via a dedicated M&amp;A grant, from initial evaluation and listing to due diligence and completing the transaction.</summary>
+  </entry>
+  <entry>
+    <title>Tamkeen Isteshara Advisory Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/tamkeen-istesharra-advisory-program</id>
+    <link href="https://tamkeen.bh/en/programs/advisory/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Labour Fund Tamkeen · Bahrain · deadline rolling. Gives Bahraini enterprises access to professional consultants from Tamkeen's approved list. Support is up to 80% of advisory fees for micro enterprises and small enterprises under two years old, capped at BHD 5,000; up to 60% for small and medium enterprises aged two years and above, capped at BHD 7,500. Reimbursed on delivery of agreed outputs.</summary>
+  </entry>
+</feed>

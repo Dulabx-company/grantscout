@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — quantum grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-quantum.xml" rel="self" />
+  <entry>
+    <title>Xecs Quantum Call 2026</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/fi-business-finland-xecs-quantum-2026</id>
+    <link href="https://www.businessfinland.fi/en/services/funding/calls/2026/xecs-quantum-call-2026/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Business Finland · Finland · deadline 2027-03-05. Business Finland Xecs Quantum Call 2026 supporting collaborative research and development projects that accelerate industrialisation and commercialisation of quantum technologies through international collaboration. Application period 23 June 2026 to 5 March 2027; national applications to Business Finland by 19 March 2027.</summary>
+  </entry>
+  <entry>
+    <title>RDIA National Quantum Computing Hub</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/rdia-national-quantum-hub</id>
+    <link href="https://rdia.gov.sa/en/programs/infrastructure/national-quantum/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Research, Development and Innovation Authority (RDIA) · Saudi Arabia · deadline rolling. National initiative with Aramco to position KSA as a global leader in quantum science and technology, anchored by the National Quantum Alliance announced at LEAP 2025. Focus: quantum R&amp;D, talent development, national quantum labs, and entrepreneurship/venture building with funding incentives and soft-landing for quantum startups.</summary>
+  </entry>
+</feed>

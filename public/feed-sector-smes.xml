@@ -1,0 +1,609 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — smes grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-smes.xml" rel="self" />
+  <entry>
+    <title>Innovation Credit (Innovatiekrediet)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/nl-rvo-innovation-credit</id>
+    <link href="https://english.rvo.nl/subsidies-financing/innovation-credit" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Netherlands Enterprise Agency (RVO), Netherlands · EU · deadline 2026-12-31. RVO Innovation Credit for companies developing a new product, process or service, or a drug/device clinically: up to 50% with collaboration (45% for small firms alone), and at least 55% of project costs from other sources. EUR 50M budget for 2026 (EUR 10M clinical, EUR 10M technical, EUR 30M both); applications run 1 January to 31 December 2026.</summary>
+  </entry>
+  <entry>
+    <title>Proof-of-concept Funding (VFF)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/nl-rvo-proof-of-concept-funding</id>
+    <link href="https://english.rvo.nl/subsidies-financing/proof-concept-funding" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Netherlands Enterprise Agency (RVO), Netherlands · EU · deadline 2026-12-31. Proof-of-concept (VFF) loan for startups and SMEs to test whether a technically innovative idea is technically and commercially viable, via RVO nationally or a regional office by province. Maximum EUR 450,000 (EUR 350,000 in North Brabant), EUR 2.25M budget; applications throughout 2026 subject to budget availability, and the loan plus interest is repaid.</summary>
+  </entry>
+  <entry>
+    <title>Chips JU/EuroCDP – Chip Design and Prototyping Support for SMEs</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/dk-innofond-chips-ju-eurocdp-chip-design-smes</id>
+    <link href="https://danmarksinnovationsfond.dk/en/calls/chips-ju-eurocdp-support-for-chip-design-and-prototypes-for-smes/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Innovation Fund Denmark · Denmark · deadline 2027-01-12. Chips JU and EuroCDP call offering support for chip design and prototyping aimed at SMEs, with Innovation Fund Denmark co-funding for Danish participants. The call opened 4 November 2026 and closes 12 January 2027.</summary>
+  </entry>
+  <entry>
+    <title>Innovative Startups 2026</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/se-vinnova-innovative-startups-2026</id>
+    <link href="https://www.vinnova.se/en/calls-for-proposals/innovative-startups/innovative-startups-2026" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Vinnova (Swedish Innovation Agency) · Sweden · deadline 2027-01-12. Vinnova Innovative Startups 2026 for knowledge-intensive startups testing whether an innovative idea has a market. Swedish limited companies up to 10 years old, max 10 employees and SEK 10 million turnover/balance-sheet total; up to SEK 500,000 for projects of up to nine months starting March 2027.</summary>
+  </entry>
+  <entry>
+    <title>Eurostars 3 Call 12</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/dk-innofond-eurostars-3-call-12</id>
+    <link href="https://danmarksinnovationsfond.dk/en/calls/preannouncement-eurostars-3-call-12/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Innovation Fund Denmark · Denmark · deadline 2027-03-04. Eurostars 3 Call 12, part of the EU Partnership for Innovative SMEs: collaborative R&amp;D led by an innovative SME, with at least two partners from two Eurostars member states. Innovation Fund Denmark co-funds Danish partners at EUR 75,000-400,000 each. The call opens 17 December 2026 and closes 4 March 2027.</summary>
+  </entry>
+  <entry>
+    <title>Eurostars-3 Call 12 (Dutch share via RVO)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/nl-rvo-eurostars-3-call-12</id>
+    <link href="https://english.rvo.nl/subsidies-financing/eurostars" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Netherlands Enterprise Agency (RVO), Netherlands · EU · deadline 2027-03-04. Eurostars-3 call 12 for the Dutch share via RVO: an innovative SME leads a consortium of at least 2 organisations from at least 2 Eurostars countries, up to 36 months, civil only. Dutch rates: SME 50%, large company 40%, university/research institute 50%; maximum EUR 500,000 per Dutch share. EUR 22M yearly over 2 calls; call 12 opens 17 December 2026 and closes 4 March 2027.</summary>
+  </entry>
+  <entry>
+    <title>BDB Finance</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/bdb-finance</id>
+    <link href="https://www.bdb-bh.com/financial-services/finance/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Bahrain Development Bank · Bahrain · deadline rolling. Bahrain Development Bank financing (Islamic Sharia compliant and conventional) from BHD 3,000 for assets such as plant or machinery, or working capital, with repayment and grace periods for sectors including manufacturing, ICT, agribusiness, healthcare, tourism and education.</summary>
+  </entry>
+  <entry>
+    <title>BDB SME Financing Scheme (Sanad)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/bdb-sanad-financing</id>
+    <link href="https://www.bdb-bh.com/financial-services/sanad-financing/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Bahrain Development Bank · Bahrain · deadline rolling. Working-capital financing for registered SMEs across Bahrain. Competitive profit rates, grace period up to 12 months, repayment tenor up to 5 years. Eligibility: registered SME with valid CR in operation for minimum 36 months; final approval subject to BDB credit assessment.</summary>
+  </entry>
+  <entry>
+    <title>CDTI Neotec 2026 — grants for new technology-based companies</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/es-cdti-neotec-2026</id>
+    <link href="https://www.cdti.es/ayudas/ayudas-neotec-2026" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>CDTI (Centro para el Desarrollo Tecnológico y la Innovación), Spain · EU · deadline rolling. Spanish CDTI grant for new technology-based companies (max 3 years old, minimum share capital 20,000 EUR). The 2026 call (14 April to 14 May 2026, now closed) had a 20.4M EUR budget; grants up to 70% of eligible costs, max 250,000 EUR, or up to 85% / 325,000 EUR when hiring a PhD. Neotec keeps an annual call under the 2024-2027 Plan Estratégico; check the page for the next call dates.</summary>
+  </entry>
+  <entry>
+    <title>CDTI innovation projects (Proyectos de Innovación)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/es-cdti-proyectos-innovacion</id>
+    <link href="https://www.cdti.es/proyectos-de-innovacion" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>CDTI (Centro para el Desarrollo Tecnológico y la Innovación), Spain · EU · deadline rolling. CDTI partially repayable loans for applied, near-market innovation: Línea Directa de Innovación (emerging-technology adoption), Línea Directa de Expansión (technology investment in disadvantaged regions, including DANA-affected areas), LIEE lines for test and experimentation infrastructure, and FEMPA-cofinanced aquaculture and fish-processing investment.</summary>
+  </entry>
+  <entry>
+    <title>EIC Accelerator 2027</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/eic-accelerator-2027</id>
+    <link href="https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2027-ACCELERATOR-01" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>European Innovation Council and SMEs Executive Agency · EU · deadline rolling. Blended finance (grant up to EUR 2.5 M + equity up to EUR 10 M) for deep-tech startups and SMEs scaling innovative solutions. Call HORIZON-EIC-2027-ACCELERATOR-01 opened 10 November 2026; short proposals batched at 17:00 Brussels time on cut-off dates 20 Jan, 17 Mar, 1 Sep, 4 Nov 2027.</summary>
+  </entry>
+  <entry>
+    <title>Emirates Development Bank Credit Guarantee Scheme</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/edb-credit-guarantee</id>
+    <link href="https://edb.gov.ae/solutions/credit-guarantee-scheme" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Emirates Development Bank · UAE · deadline rolling. EDB provides partial guarantees to lending banks for UAE-national-owned SMEs and startups (51–100% UAE nationality). Start-up financing up to AED 1M (6 months–3 years vintage); SME financing up to AED 10M (&gt;3 years). Max LTV 50%, tenor up to 10 years, grace period up to 6 months. Shariah-compliant options available.</summary>
+  </entry>
+  <entry>
+    <title>Estrdad Fee Refund Initiative (2nd Edition)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/estrad-monshaat-2026</id>
+    <link href="https://www.monshaat.gov.sa/en/node/360739" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Monsha'at (SME General Authority) · Saudi Arabia · deadline rolling. Second edition of the Estrdad initiative refunding up to ten categories of government fees paid by startups in their first three years. Total pool SAR 1.5 billion; covers 80% of expatriate levy, commercial registration, municipal license, Saudi Post and chamber subscriptions, trademark and patent registration. Registration open until end of 2026, disbursements through 2028.</summary>
+  </entry>
+  <entry>
+    <title>Estrdad Initiative — Government Fee Refund for SMEs</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/estrad</id>
+    <link href="https://www.monshaat.gov.sa/en/node/360739" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Monsha'at (Small and Medium Enterprises General Authority) · Saudi Arabia · deadline rolling. Second edition of the Estrdad government fee refund initiative covering FY2024–2028. Supports micro, small and medium enterprises by refunding eligible government fees paid during their first three years of operation. Covers 80% reimbursement of expatriate worker fees, commercial registration, municipal licenses, chamber subscriptions, trademark registration and economic activity licenses.</summary>
+  </entry>
+  <entry>
+    <title>Export Bahrain E-commerce Facilitation</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/export-bahrain-ecommerce-facilitation</id>
+    <link href="https://export.bh/our-solutions/e-commerce-facilitation/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Export Bahrain · Bahrain · deadline rolling. Support for Bahrain-based businesses to sell on international marketplaces and build their own online stores: listing local products on major e-commerce platforms, web development, payment gateway and integrated shipping solutions, training and marketing support.</summary>
+  </entry>
+  <entry>
+    <title>Export Bahrain Export Credit Insurance</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/export-bahrain-export-credit-insurance</id>
+    <link href="https://export.bh/our-solutions/export-credit-insurance/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Export Bahrain · Bahrain · deadline rolling. First export credit insurance solution in Bahrain: protects exporters' receivables against buyer non-payment risk in export markets. Premium amounts and fees are subsidized per approved rates up to a limit. Eligibility: active Bahraini Commercial Registration, minimum local production standard, Export Bahrain subscriber.</summary>
+  </entry>
+  <entry>
+    <title>Export Bahrain Export Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/export-bahrain-export-financing</id>
+    <link href="https://export.bh/our-solutions/export-financing/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Export Bahrain · Bahrain · deadline rolling. Export Financing solutions delivered in partnership with partner banks and financial institutions: short-term financing and financial instruments for approved export deals and contracts at competitive rates. Aims to bridge the export financing gap and provide working capital liquidity for export transactions.</summary>
+  </entry>
+  <entry>
+    <title>Export Bahrain Internationalization &amp; Export Advisory Support</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/export-bahrain-internationalization-advisory</id>
+    <link href="https://export.bh/our-solutions/internationalization-export-advisory-support/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Export Bahrain · Bahrain · deadline rolling. Support for Bahraini businesses expanding into new markets: market and regulatory information, partner facilitation and commercial registration setup support in target countries, in collaboration with Export Bahrain partners and global networks.</summary>
+  </entry>
+  <entry>
+    <title>Export Bahrain Startup Exporter Solution</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/export-bahrain-startup-exporter</id>
+    <link href="https://export.bh/our-solutions/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Export Bahrain · Bahrain · deadline rolling. Startup Exporter Solution for first-time exporters (startups, SMEs and micro-businesses) and existing exporters adding new lines: small grants covering up to 20% of the initial value of a first export transaction, for businesses with an active Bahraini CR or Virtual CR (Sijili).</summary>
+  </entry>
+  <entry>
+    <title>Fifth Financing Program - Craft, Home and Mobile Businesses</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-sme-fifth-financing-craft</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=4" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. SMEs financing programme for craft products, home and production businesses, street vendor and mobile business activities, per the SME Development Authority funding programmes listing. Financing below OMR 20,000, in line with the regulations of the licensed authorities.</summary>
+  </entry>
+  <entry>
+    <title>First Financing Program - In-Country Value (ICV)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-sme-first-financing-icv</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=0" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Riyada First Financing Program supports SMEs through In-Country Value (ICV) opportunities secured via the Authority or directly by entrepreneurs, enabling industry localization across Vision 2040 sectors. Financing limit up to OMR 250,000 as decided by the committee. Applicants submit via the Oman Development Bank website.</summary>
+  </entry>
+  <entry>
+    <title>First Financing Program — In-Country Value (ICV)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/smea-first-financing-icv</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=0" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. SMEDA First Financing Program (ICV) supports business opportunities through strategic partnerships with private sector institutions/companies, fostering SME growth. Facilitates industry localization by enabling SMEs to provide essential services and production-related goods while strengthening market presence. Apply via Oman Development Bank website. Part of SMEDA's 10 financing programmes.</summary>
+  </entry>
+  <entry>
+    <title>Fourth Financing Program - Incubated Companies and Accelerators</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-sme-fourth-financing-incubated</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=3" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Riyada Fourth Financing Program supports projects in the incubation stage and institutions that establish and operate business incubators and accelerators. Financing up to OMR 70,000 at 2%, repayment up to 10 years with grace up to two years. Target sectors include technology, food security, logistics and creative industries.</summary>
+  </entry>
+  <entry>
+    <title>ICEX España — public support for internationalising Spanish companies</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/es-icex-internationalization</id>
+    <link href="https://www.icex.es/es" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>ICEX (España Exportación e Inversiones), Spain · EU · deadline rolling. ICEX (España Exportación e Inversiones) supports internationalisation of Spanish companies in all sectors and markets: international trade fairs and own events, matching with importers, distributors and investors, market studies, e-commerce tools, talent programmes (Becas ICEX, ICEX Vives), consulting and free financial advisory. Registration required.</summary>
+  </entry>
+  <entry>
+    <title>Innovation Coupon (Qatar Foundation RDI)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qf-innovation-coupon</id>
+    <link href="https://www.qf.org.qa/innovation-coupon" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Foundation — Research, Development and Innovation · Qatar · deadline rolling. Three time-limited tiers from idea to market: Tier 1 (up to QAR 50,000, individuals only, proof-of-concept); Tier 2 (up to QAR 100,000, individuals/startups/SMEs, 25% matching funds required); Tier 3 (up to QAR 200,000, demo-product stage, 50% matching funds). Qatar-based startups need 20%+ Qatari ownership; applications via innovation.coupon@qf.org.qa.</summary>
+  </entry>
+  <entry>
+    <title>Kafalah Loan Guarantee Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/kafalah-loan-guarantee</id>
+    <link href="https://www.smebank.gov.sa/en/services/programs/loan-guarantee" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Bank (SME Bank) · Saudi Arabia · deadline rolling. Kafalah provides government-backed loan guarantees up to 90% (up to SAR 15M medium, SAR 5M small, SAR 2.5M micro) via participating banks. Products: Regular, Start-Up (90% for enterprises ≤3 years), and sector-specific (Non-Profit, Entertainment, Cultural, Tourism, Export, Consulting, Dentistry). SAR 100B+ guarantees issued, 28K+ SMEs served. Apply via financiers or SME Bank Financing Gateway.</summary>
+  </entry>
+  <entry>
+    <title>Khalifa Fund SME Export Enablement Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/khalifa-fund-sme-export-enablement</id>
+    <link href="https://www.khalifafund.ae/program-initiatives/sme-export-enablement-program/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Khalifa Fund for Enterprise Development · UAE · deadline rolling. Khalifa Fund programme equipping SMEs with the tools and support necessary to enter international markets, through expert advisory services, capacity building and access to global trade platforms to enhance the competitiveness of UAE-based businesses and seize export opportunities.</summary>
+  </entry>
+  <entry>
+    <title>Khalifa Fund SME Financing Programmes</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/khalifa-fund-sme-financing</id>
+    <link href="https://www.khalifafund.ae/services/funding-scheme/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Khalifa Fund for Enterprise Development · UAE · deadline rolling. Financing ecosystem of seven programmes for Emirati entrepreneurs and Abu Dhabi-based businesses: First-time Founders Loan, AI &amp; Robotics Loan, Revolving Loan, Small Loan, Working Capital Loan, Fixed Assets Loan and Expansion Loan, covering establishment through expansion and operational efficiency.</summary>
+  </entry>
+  <entry>
+    <title>Khalifa Fund for Enterprise Development</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/khalifa-fund</id>
+    <link href="https://www.khalifafund.ae/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Khalifa Fund · UAE · deadline rolling. Abu Dhabi programme supporting small and medium enterprises. Check the official site for current programmes and terms.</summary>
+  </entry>
+  <entry>
+    <title>Kuwait National Fund SME Development</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/national-fund-sme</id>
+    <link href="https://www.nationalfund.gov.kw/en/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>National Fund for Small and Medium Enterprise Development · Kuwait · deadline rolling. Kuwaiti government fund providing up to KD 400,000 in SME financing (up to 80% of project capital). Targets SMEs employing 1–50 Kuwaiti workers. Apply via the National Fund e-services portal.</summary>
+  </entry>
+  <entry>
+    <title>MBRIF Guarantee Scheme</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/mbrif-guarantee-scheme</id>
+    <link href="https://mbrif.ae/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>UAE Ministry of Finance · UAE · deadline rolling. Federal UAE guarantee programme providing access to affordable debt finance without equity dilution. The Guarantee Scheme enables innovative companies to obtain bank financing backed by a government guarantee. Zero-fee policy; no equity taken. Separate from the MBRIF Accelerator programme.</summary>
+  </entry>
+  <entry>
+    <title>Monsha'at Business Accelerators Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/monshaat-business-accelerators</id>
+    <link href="https://www.monshaat.gov.sa/en/acc" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises General Authority (Monsha'at) · Saudi Arabia · deadline rolling. Monsha'at Business Accelerators deliver intensive 3-to-6-month programmes providing workspaces, mentorship, training workshops, and financial grants to startups and entrepreneurial companies. Partner organisations run sector-specific tracks (fintech, health care, e-commerce, edtech). Selected participants gain investor introductions and technical support. Free service; apply via monshaat.gov.sa.</summary>
+  </entry>
+  <entry>
+    <title>Monsha'at Business Accelerators Programme</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/monshaat-business-accelerators-2026</id>
+    <link href="https://www.monshaat.gov.sa/en/acc" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises General Authority (Monsha'at) · Saudi Arabia · deadline rolling. Monsha'at public-private partnership accelerating startups and entrepreneurial companies over 3-6 months with workspaces, mentorship, training and financial grants. Past cohorts include EdTech, E-Commerce, Fintech, Health Care, Entertainment, Woman Startup and Dates accelerators. No application fee. 92% satisfaction from 3,600+ participants.</summary>
+  </entry>
+  <entry>
+    <title>NBK FoundHER Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/nbk-foundher</id>
+    <link href="https://www.nbk.com/kuwait/personal/forms/nbk-foundher-program-application-form.html" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>National Bank of Kuwait (NBK) · GCC · deadline rolling. NBK launched FoundHER in October 2026 for Kuwaiti women entrepreneurs (founders or co-founders with at least 50% ownership). Supports businesses operating for at least one year — pre-revenue through early revenue stages. Includes capacity-building, practical mentorship, networking, and a final grant for selected projects. Applications open via nbk.com.</summary>
+  </entry>
+  <entry>
+    <title>NTDP LendTech Product</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/ntdp-lendtech</id>
+    <link href="https://www.sdb.gov.sa/en/facilities-financing" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>National Technology Development Program (NTDP) / Social Development Bank (SDB) · Saudi Arabia · deadline rolling. LendTech offers concessional loans up to SAR 8.5M for Saudi tech SMEs via SDB/NTDP. Fully online, no branch visits. Terms up to 5 years, competitive rates. Eligibility: HQ in KSA, ≥6 months from CR, no defaults, valid tech certificate. Micro ≤900K, Small ≤2.5M, Medium ≤8.5M. Part of NTDP Funding Wallet with Fuel, Loan Guarantee, Venture Debt.</summary>
+  </entry>
+  <entry>
+    <title>National Programme for Small and Medium Enterprises</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/uae-national-sme-programme</id>
+    <link href="https://www.moet.gov.ae/en/national-programme" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Ministry of Economy and Tourism UAE · UAE · deadline rolling. Federal programme established by Federal Law No. 2 of 2014 to enable Emirati entrepreneurs and SME owners to establish and develop their businesses. Member benefits include access to funding and financial support, technical and administrative expertise, skills workshops, and marketing channels. The law commits federal authorities to contract with UAE SMEs at no less than 10% of total contracts.</summary>
+  </entry>
+  <entry>
+    <title>Ninth Financing Program - SME Export Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-sme-ninth-financing-export</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=8" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Riyada Ninth Financing Program finances SMEs that export products to regional and global markets, covering a percentage of invoices, contracts or purchase orders from foreign buyers. Financed up to 80% of Credit Oman insurance coverage value, maximum OMR 300,000, at 2% annually. Requires Credit Oman approval.</summary>
+  </entry>
+  <entry>
+    <title>Oman Future Fund</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-future-fund</id>
+    <link href="https://www.futurefund.om/FutureFund/Home" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Oman Investment Authority · Oman · deadline rolling. OIA's Future Fund Oman (Jan 2024): 2B OMR over 5 years. Targets 8 sectors: tourism, industry, green energy, ICT, ports/logistics, mining, fisheries, agriculture. 90% to projects, 10% to SMEs (7%) and startups (3%). Up to OMR 100M/project, max 40% equity. Managed by Tanmia, ITHCA, Omantel, Cyfr Capital. Apply via futurefund.om; review up to 3 months.</summary>
+  </entry>
+  <entry>
+    <title>Oman SME Development Fund (Inma)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-inma-sme-fund</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Ministry of Finance / SME Development Authority · GCC · deadline rolling. Small and Medium Enterprises Development Fund (Inma) offers financing from RO50,000 to RO500,000 for SMEs at subsidized interest rates up to 2.15%. Covers assets, projects, working capital and bill discounting. Field visit programme and accounting support provided.</summary>
+  </entry>
+  <entry>
+    <title>QDB Agricultural Projects Financing Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-agricultural-projects-financing</id>
+    <link href="https://www.qdb.qa/financing-and-funding/direct-financing/agriculture-projects" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. QDB financing for Qatar-based licensed natural or industrial agriculture companies. Up to 80% of approved project cost, profit rate 1% natural or 3-5% industrial, tenor up to 15 years with up to 3 years grace. Covers equipment, infrastructure, utilities, raw materials and processing.</summary>
+  </entry>
+  <entry>
+    <title>QDB Co-Investment Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-co-investment-program</id>
+    <link href="https://www.qdb.qa/financing-and-funding/equity-and-investment/co-investment-program" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. QDB co-invests alongside certified private investors in early-stage Qatar-based startups and SMEs, with a focus on high-tech and innovative technologies and a ready minimum viable product. QDB co-invests up to QAR 11 million per deal. Investors lead due diligence and apply on behalf of the investee company.</summary>
+  </entry>
+  <entry>
+    <title>QDB Credit Guarantee Program (formerly Al-Dhameen)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-credit-guarantee-program</id>
+    <link href="https://www.qdb.qa/Financing-And-Funding/Credit-Guarantees" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. QDB partial guarantees let partner financial institutions finance Qatar-based companies, covering opex such as working capital and capex such as assets and project finance. Guarantee coverage is typically up to 50% of the financed amount, and up to 70% for low-ticket financing. Applications go through the National Funding Gate TAMKEEN.</summary>
+  </entry>
+  <entry>
+    <title>QDB Direct Financing and Advisory</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-direct-financing</id>
+    <link href="https://www.qdb.qa/Financing-And-Funding/Direct-Financing" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. QDB provides direct financing (up to 60% of project cost), advisory bundles, and programme-specific grants including the Go Digital transformation grant, M&amp;A sell-side advisory grant, trademark registration grant (Oqood), and certification export grant. Also runs the Reyada portal integrating enterprise development and training services.</summary>
+  </entry>
+  <entry>
+    <title>QDB Go Digital Program and Digital Transformation Grant</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-go-digital-program</id>
+    <link href="https://www.qdb.qa/develop-your-business/advisory-services/go-digital-program" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. QDB Go Digital: digital maturity assessment for Qatar companies, then support path. Low-readiness firms may get the Digital Transformation Grant covering 70% of cost for planning and implementation. Mature firms may get Technology Financing covering 85% of transformation value.</summary>
+  </entry>
+  <entry>
+    <title>QDB Green Financing Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-green-financing</id>
+    <link href="https://www.qdb.qa/financing-and-funding/direct-financing/green-financing" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. Clean Energy and Eco-Friendly Financing for Qatar-based SMEs in QDB-mandated sectors undertaking green projects or producing green products. Covers renewable energy, waste management, water treatment, recycling and CleanTech. Up to 85% of project cost for end users and 80% for producers, with preferential pricing below QDB normal rates.</summary>
+  </entry>
+  <entry>
+    <title>QDB Mergers and Acquisitions Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-ma-program</id>
+    <link href="https://www.qdb.qa/develop-your-business/advisory-services/mergers-and-acquisition" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. QDB M&amp;A Program with advisory services and portal for Qatari companies to grow, restructure or exit. QDB covers up to 70% of advisory costs via a dedicated M&amp;A grant, from initial evaluation and listing to due diligence and completing the transaction.</summary>
+  </entry>
+  <entry>
+    <title>QDB National Funding Gate (TAMKEEN)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-tamkeen-national-funding-gate</id>
+    <link href="https://www.qdb.qa/en/about/news/news/qatar-development-bank-launches-two-new-programs" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank (QDB) · Qatar · deadline rolling. Unified digital platform for business financing in Qatar launched by QDB in 2026. Covers grants, guarantees and loans including Situation Room programmes: Working Capital Stabilization Guarantee for services, Working Capital Stabilization Program for factories, Supply Chain Financing, Raw Material Inventory Financing, and Logistics Support Fund Grant.</summary>
+  </entry>
+  <entry>
+    <title>QDB Partial Guarantee Investment Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-partial-guarantee-investment-program</id>
+    <link href="https://www.qdb.qa/Financing-And-Funding/Equity-And-Investment/Partial-Guarantee-Program" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. QDB partial guarantee for accredited investors and clubs in Qatar investing in Qatar-based tech SMEs. Max coverage QAR 1.825 million (USD 500,000) per round, up to 50% of the investment or 33% of the round, valid up to 3 years. Annual fee 1% of guaranteed amount.</summary>
+  </entry>
+  <entry>
+    <title>QDB TechFlow Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-techflow-financing</id>
+    <link href="https://www.qdb.qa/financing-and-funding/direct-financing/techflow-financing" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. Shariah-compliant QDB financing for Qatar IT and Digital Cluster companies: up to 85% of awarded tech contract value covering hardware, software, R&amp;D and digital infrastructure. Tenor up to 8 years with 2 years grace, profit rate up to 5%, secured against contract value.</summary>
+  </entry>
+  <entry>
+    <title>QDB Technology and Digitalization Solution Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-technology-digitalization-financing</id>
+    <link href="https://www.qdb.qa/financing-and-funding/direct-financing/technology-financing" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. Financing for Qatar-based SMEs acquiring technology solutions (hardware, software or data) to digitize operations or upgrade machinery. Up to 85% of total project cost, preferential pricing starting from 0% in year 1, and a tenor of up to 15 years including up to 3 years grace. Eligibility follows a digital readiness assessment.</summary>
+  </entry>
+  <entry>
+    <title>QRDI Qatar Open Innovation (QOI)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qrdi-qatar-open-innovation</id>
+    <link href="https://qoi.qrdi.org.qa/web/en/challenges" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Research, Development and Innovation Council · Qatar · deadline rolling. Challenge-based pilot funding connecting Qatari entities with global innovators. Up to USD 100K per challenge to develop/pilot solution in Qatar. Access to datasets, trial environments, mentorship, potential commercial deployment. Multiple cycles on QOI platform.</summary>
+  </entry>
+  <entry>
+    <title>QRDI Small Business Innovation Grant (SBIG)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qrdi-small-business-innovation-grant</id>
+    <link href="https://innolight.qrdi.org.qa/opportunities/p/101" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Research, Development and Innovation Council · Qatar · deadline rolling. Phased non-dilutive funding for Qatari SMEs. Phase 1: up to QAR 800K, 6-12 months, TRL&lt;4. Phase 2: up to QAR 2.2M, 12-24 months, TRL 4+. Encourages academia-industry collaboration. Cycle closed; next cycle on Innolight.</summary>
+  </entry>
+  <entry>
+    <title>RAK SME — Saud bin Saqr Establishment for Youth Enterprise Development</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/rak-sme</id>
+    <link href="https://raksme.ae/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Government of Ras Al Khaimah · UAE · deadline rolling. Established by Emiri decree to nurture youth entrepreneurship in Ras Al Khaimah. Provides incubator services, business consultancy, training workshops, industrial and commercial land allocations, membership networking, and government procurement channel access for Emirati entrepreneurs aged 18+ with viable business ideas.</summary>
+  </entry>
+  <entry>
+    <title>Riyada SME Development Programme</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/riyada-oman-sme</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · GCC · deadline rolling. Riyada runs Omani SME policy including the Entrepreneurship Card, Al-Azm lending portfolio (over RO 44M approved by Dec 2025), business incubators (30 established, 137 enterprises incubated), craft house outlets across governorates, and training programmes (over 29,500 trainees in 2025). Apply for a Riyada card at sme.gov.om to access financing, licensing, and training benefits.</summary>
+  </entry>
+  <entry>
+    <title>Ruwad Financing Programme</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/ruwad-financing</id>
+    <link href="https://ruwad.ae/en/financing-program" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Sharjah Entrepreneurship Foundation (Ruwad) · UAE · deadline rolling. Interest-free microfinance up to AED 300,000 for new Emirati-owned enterprises in Sharjah (first-year payment holiday, no interest or bank charges). Direct financing above AED 300K via bank partnership — Ruwad covers 25% of guarantees and first year of bank profits. Indirect support includes licensing fee exemptions and exhibition discounts.</summary>
+  </entry>
+  <entry>
+    <title>SDB Entrepreneurs Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sdb-entrepreneurs-financing</id>
+    <link href="https://www.sdb.gov.sa/en/facilities-financing/financing-entrepreneurs" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Social Development Bank (SDB) · Saudi Arabia · deadline rolling. Long-term electronic financing for entrepreneurship projects and startups, supporting assets and operational costs. Amount SAR 50,000 to 500,000, repayment up to 9 years (108 months), grace period up to 12 months, scheduled monthly repayment. Administrative fees 9%, annual service fees 2%.</summary>
+  </entry>
+  <entry>
+    <title>SDB Excellence Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sdb-excellence-financing</id>
+    <link href="https://www.sdb.gov.sa/en/facilities-financing/excellence-financing" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Social Development Bank (SDB) · Saudi Arabia · deadline rolling. Electronic financing up to SAR 4 million for innovative/technical projects with investment cost up to SAR 12 million. Grace period up to 2 years, repayment up to 8 years with monthly installments. Fully digital, no branch visits. Administrative fees 9%, annual service fees 2%. Targets new/promising enterprises (≤3 years old) in invention, innovation, and emerging tech.</summary>
+  </entry>
+  <entry>
+    <title>SDB Franchise Financing (Fast-Track)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sdb-fast-track-franchise</id>
+    <link href="https://www.sdb.gov.sa/en/facilities-financing/fast-track-franchise" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Social Development Bank (SDB) · Saudi Arabia · deadline rolling. Fast-track franchise financing up to SAR 500,000 for approved brands on SDB platform. Repayment up to 7 years including grace period, single disbursement, monthly installments. Admin fees 7%, annual service fees 2%. Fully digital, no branch visits, no personal interview required. For brands listed on SDB portal (faster) or unlisted brands meeting criteria (≥2 years operation, ≥2 branches).</summary>
+  </entry>
+  <entry>
+    <title>SDB Short-term Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sdb-short-term-financing</id>
+    <link href="https://www.sdb.gov.sa/en/facilities-financing/liquidity-financing-short-term" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Social Development Bank (SDB) · Saudi Arabia · deadline rolling. Urgent digital financing for micro-enterprises in Saudi Arabia, entirely online with no branch visits. Amount up to SAR 500,000 for businesses with annual sales not exceeding SAR 40 million, repayment up to 18 months in one disbursement, monthly repayment. Administrative fees 10%, 3.5% annual service fee from year two if term exceeds 12 months.</summary>
+  </entry>
+  <entry>
+    <title>SDB Ufuq Financing (Afaq Financing)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sdb-ufuq-financing</id>
+    <link href="https://www.sdb.gov.sa/en/facilities-financing/horizon-financing" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Social Development Bank (SDB) · Saudi Arabia · deadline rolling. Digital financing for existing companies ≥3 years old with annual revenues SAR 3M–40M. Financing SAR 300K–10M, duration up to 60 months, grace period up to 12 months. Flexible repayment (monthly, quarterly, semi-annually, annually, or bullet). Admin fees 10%, annual service fees 3.5%. Fully digital, no branch visits. Guarantees: fines/solidarity or real estate.</summary>
+  </entry>
+  <entry>
+    <title>SIDF Tanafusiya Programme — Factory Digitalisation &amp; Energy Efficiency</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sidf-tanafusiya</id>
+    <link href="https://www.sidf.gov.sa/en/FinancialSolutions/Incentive-Programs/Tanafusiya" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Saudi Industrial Development Fund (SIDF) · Saudi Arabia · deadline rolling. Financing for existing factories adopting digital transformation or energy efficiency projects. Two tracks: energy efficiency (auditing and management systems) and Industry 4.0 digitization. Repayment ≥7 years, grace up to 24 months, fast-track within 8 weeks. Requires audited financials for past 3 years.</summary>
+  </entry>
+  <entry>
+    <title>SIDF Tawteen Programme — Supply Chain Localization Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sidf-tawteen</id>
+    <link href="https://www.sidf.gov.sa/en/FinancialSolutions/Incentive-Programs/Tawteen" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Saudi Industrial Development Fund (SIDF) · Saudi Arabia · deadline rolling. Preferential financing for SMEs that supply major Saudi partner companies (Aramco/IKTVA, SABIC/Nusaned, Ma'aden, STC/Rawafed, SEC/Bena). Replaces imported products with locally manufactured alternatives. Repayment period of no less than 7 years; grace period up to 24 months. Fast-track assessment for projects with a purchase agreement from a partner entity. Source: SIDF Tawteen programme page.</summary>
+  </entry>
+  <entry>
+    <title>SME Bank Agency Model</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sme-bank-agency-model</id>
+    <link href="https://www.smebank.gov.sa/en/media-center/news/small-and-medium-enterprises-bank-launches-second-phase-agency-model-target-sar-240-million-2025" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Bank (SME Bank) · Saudi Arabia · deadline rolling. SME Bank's Agency Model uses debt crowdfunding (Manafa, Lendo, Tameed) to finance SMEs. Phase 2 targets SAR 240M for 2025. Financing SAR 50K–1M, repayment up to 12 months, grace period up to 3 months. Phase 1 delivered SAR 88M+. Apply via Financing Gateway at tamweel.smebank.gov.sa.</summary>
+  </entry>
+  <entry>
+    <title>SME Bank Co-Financing Model</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sme-bank-co-financing-model</id>
+    <link href="https://www.smebank.gov.sa/en/services/programs/co-financing-model" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Bank (SME Bank) · Saudi Arabia · deadline rolling. SME Bank and a partner bank deposit allocated funds into a dedicated portfolio at the partner bank, which manages it and finances micro, small and medium enterprises directly. Payment period up to 5 years, maximum financing limit 15,000,000.</summary>
+  </entry>
+  <entry>
+    <title>SME Bank Microfinance</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sme-bank-microfinance</id>
+    <link href="https://smebank.gov.sa/en/services/programs/microfinance" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Bank (SME Bank) · Saudi Arabia · deadline rolling. Financing product targeting micro-enterprises to meet their short- and medium-term financing needs, supporting their continuity, growth, and ability to meet operational obligations. For Operations &amp; Growth stage across all activities.</summary>
+  </entry>
+  <entry>
+    <title>SME Bank NBFI Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sme-bank-nbfi-program</id>
+    <link href="https://www.smebank.gov.sa/en/services/programs/nbfi-program" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Bank (SME Bank) · Saudi Arabia · deadline rolling. SME Bank collaborates with a partner financing company to provide cash liquidity, increasing its capacity and number of loans to micro, small and medium enterprises while reducing financing costs. Payment period up to 3 years, maximum financing limit 15,000,000.</summary>
+  </entry>
+  <entry>
+    <title>SME Bank Revolving Credit Facility Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sme-bank-revolving-credit</id>
+    <link href="https://smebank.gov.sa/en/services/programs/revolving-credit" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Bank (SME Bank) · Saudi Arabia · deadline rolling. Short-term revolving credit facility for SMEs allowing businesses to reuse financing within the approved credit limit after repayment throughout the year. Targets Operations &amp; Growth stage SMEs across all activities. Apply via SME Bank's Financing Gateway at tamweel.smebank.gov.sa.</summary>
+  </entry>
+  <entry>
+    <title>SMEDA Emergency Financing for SMEs</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/smeda-emergency-financing</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=7" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. The Authority's eighth financing program provides rapid financial support to SMEs during emergencies such as natural disasters, economic crises, pandemics or agricultural and water crises, to mitigate the economic impact of unforeseen events and keep the enterprise operating.</summary>
+  </entry>
+  <entry>
+    <title>SMEDA Ninth Financing Program - Export Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/smeda-export-financing</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=8" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Financing against invoices, contracts or export purchase orders from foreign buyers, covering a percentage of their value so SMEs can fund production for export. Requires Credit Oman approval for export insurance coverage. Aims to raise national export levels and widen the geographic reach of Omani SMEs.</summary>
+  </entry>
+  <entry>
+    <title>SMEDA Second Financing Program - Industrial and Service Projects</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/smeda-industrial-service-financing</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=1" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Financing for industrial projects, manufacturing, service, franchising, mining, logistics, tourism and agricultural/fisheries projects. Up to OMR 250,000 with a 2% administrative fee; the committee may require up to 10% of investment cost from the applicant. Omani nationals aged 18-55 who complete the Authority training may apply via the Oman Development Bank.</summary>
+  </entry>
+  <entry>
+    <title>SMEDA Third Financing Program - Working Capital and Fixed Assets</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/smeda-working-capital-financing</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=2" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Financing for existing SME projects covering raw materials, inventory, salaries, transport, maintenance and fixed asset investment. Target sectors include manufacturing, technology and natural resources. Up to OMR 100,000 with a 2% administrative fee; repayment up to 10 years after a grace period of up to two years.</summary>
+  </entry>
+  <entry>
+    <title>Saudi EXIM Bank Pre-Export Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/saudi-exim-pre-export-financing</id>
+    <link href="https://saudiexim.gov.sa/en/FinServices/Pages/Pre-Export-Financing.aspx" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Saudi Export-Import Bank (Saudi EXIM Bank) · Saudi Arabia · deadline rolling. Short-term financing for local exporters to purchase production inputs pre-export. Up to 90% of supplier invoices. After purchase order with international buyer, Saudi EXIM disburses to suppliers. Exporter assigns export proceeds to Saudi EXIM; buyer pays Saudi EXIM which remits to exporter net of financing. All sectors eligible. Fully digital via Saudi EXIM portal.</summary>
+  </entry>
+  <entry>
+    <title>Second Financing Program - Industrial and Service Projects</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-sme-second-financing-industrial-service</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=1" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Riyada Second Financing Program backs industrial, manufacturing, service, franchising, mining, logistics, tourism and agricultural and fisheries projects for new and existing SMEs. Financing limit up to OMR 250,000. Applications are submitted via the Oman Development Bank website.</summary>
+  </entry>
+  <entry>
+    <title>Sheraa Entrepreneurs Resilience Fund</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sheraa-entrepreneurs-resilience-fund</id>
+    <link href="https://sheraa.ae/erf" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Sharjah Entrepreneurship Center (Sheraa) · UAE · deadline rolling. AED 5 million equity-free grant fund launched April 2026 by Sheraa to support Sharjah-based startups and SMEs in national resilience sectors including manufacturing, food security, and healthcare. Fast-tracked evaluation; combines non-repayable grants with operational support and marketing exposure. Priority given to portfolio companies and Sharjah-licensed businesses.</summary>
+  </entry>
+  <entry>
+    <title>Sixth Financing Program - OIA Subsidiary Contracts</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-sme-sixth-financing-oia-contracts</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=5" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Riyada Sixth Financing Program finances contract-based projects of SMEs holding official award letters for tenders or purchases from Oman Investment Authority subsidiaries. Financing limit up to OMR 250,000, fees up to 2%, repayment not exceeding 24 months aligned with project completion stages. All economic sectors.</summary>
+  </entry>
+  <entry>
+    <title>Tamkeen Digital Enablement &amp; AI Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/tamkeen-digital-enablement-ai-program</id>
+    <link href="https://tamkeen.bh/en/programs/digital-enablement/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Labour Fund Tamkeen · Bahrain · deadline rolling. Supports SMEs in Bahrain to adopt digital and AI technologies. Tamkeen supports up to 50% of eligible costs for adopting scalable digital software solutions and services; hardware, devices, training costs and basic productivity tools are not covered. Reimbursed after implementation and three months of use. Applies through Tamkeen's online portal.</summary>
+  </entry>
+  <entry>
+    <title>Tamkeen Digital Tools Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/tamkeen-digital-tools-program</id>
+    <link href="https://tamkeen.bh/en/programs/digital-enablement-program/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Labour Fund Tamkeen · Bahrain · deadline rolling. Helps virtual, micro, small and medium enterprises in Bahrain adopt digital tools by covering the access cost of tools offered through Tamkeen's partnered digital solution providers, for an approved support period. Enterprises apply through Tamkeen's online portal and must hold an active commercial registration.</summary>
+  </entry>
+  <entry>
+    <title>Tamkeen Financing Support Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/tamkeen-financing-support</id>
+    <link href="https://tamkeen.bh/en/programs/tamweel-2/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Labour Fund Tamkeen · Bahrain · deadline rolling. Sharia-compliant subsidized financing for micro, small and medium enterprises in Bahrain. Partner banks submit applications on behalf of enterprises. Tamkeen subsidizes part of the financing profit up to an approved cap.</summary>
+  </entry>
+  <entry>
+    <title>Tamkeen Isteshara Advisory Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/tamkeen-istesharra-advisory-program</id>
+    <link href="https://tamkeen.bh/en/programs/advisory/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Labour Fund Tamkeen · Bahrain · deadline rolling. Gives Bahraini enterprises access to professional consultants from Tamkeen's approved list. Support is up to 80% of advisory fees for micro enterprises and small enterprises under two years old, capped at BHD 5,000; up to 60% for small and medium enterprises aged two years and above, capped at BHD 7,500. Reimbursed on delivery of agreed outputs.</summary>
+  </entry>
+  <entry>
+    <title>Tamkeen SME Fund</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/tamkeen-sme-fund</id>
+    <link href="https://tamkeen.bh/en/programs/sme-fund/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Labour Fund Tamkeen · Bahrain · deadline rolling. National initiative expanding finance access for Bahraini mSMEs across key sectors. Partnership between BDB, BBK, NBB, Al Salam Bank, with Tamkeen support. Applications via BDB. Sharia'a-compliant financing up to 5 years, plus profit subsidies and guarantees within approved limits.</summary>
+  </entry>
+  <entry>
+    <title>Taziz Programme for SME Development — Ajman</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/taziz-ajman-sme</id>
+    <link href="https://www.ajmanded.ae/en/why-ajman/sme-programs/taziz-program" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Ajman Department of Economic Development · UAE · deadline rolling. Law No. 1 of 2020 establishing a supportive environment for young entrepreneurs and SMEs in Ajman. Members get 5-year exemption from local fees, 10% priority allocation of government contracts, feasibility study support, training, and access to advisory services. Open to citizens with project ideas or existing projects under 3 years old in Ajman.</summary>
+  </entry>
+  <entry>
+    <title>Third Financing Program - Working Capital and Fixed Assets</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-sme-third-financing-working-capital</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=2" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Riyada Third Financing Program provides financing for working capital and fixed assets for existing SME projects in manufacturing, technology, natural resources, commercial and service activities. Financing up to OMR 100,000 at 2%, subject to committee approval. Covers raw materials, salaries, transport and maintenance costs.</summary>
+  </entry>
+  <entry>
+    <title>Tomoh - Fast-growing SMEs Services</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/monshaat-tomoh-fast-growing-smes</id>
+    <link href="https://www.monshaat.gov.sa/en/node/12842" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises General Authority (Monsha'at) · Saudi Arabia · deadline rolling. Scale-up for Saudi SMEs with 20%+ growth for 3 years. 4 stages: Register, Diagnose via test, Design growth plan with Monsha'at providers, Use services. Access to financing, knowledge, markets. Requires: Saudi SME, Absher account, financial data (confidential). Platform: tomoh.monshaat.gov.sa</summary>
+  </entry>
+  <entry>
+    <title>Tourism Development Fund Commercial Banks Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/tdf-commercial-banks-program</id>
+    <link href="https://www.tdf.gov.sa/en/programs/co-financing-program/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Tourism Development Fund (TDF) · Saudi Arabia · deadline rolling. TDF-commercial banks partnership offering competitive financing for tourism MSMEs. Supports working capital and capex for tourism, hospitality, restaurants, hotels, exhibitions. Aligns with National Tourism Strategy. Apply via TDF portal. Term loans: SAR 3M micro, SAR 15M SME (per Finance Companies Program).</summary>
+  </entry>
+  <entry>
+    <title>Women Business Finance Scheme Riyadat</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/bdb-riyadat-women-business-finance</id>
+    <link href="https://www.bdb-bh.com/financial-services/women-business-finance-scheme-riyadat/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Bahrain Development Bank · Bahrain · deadline rolling. Sharia-compliant financing for Bahraini woman-owned startups and SMEs (at least 51% Bahraini women owned, active CR). Up to BHD 1M financing, tenor up to 7 years, Tamkeen subsidy of up to 50% of the profit rate (capped at 4% for SMEs), plus advisory and Playbook mentorship.</summary>
+  </entry>
+  <entry>
+    <title>Working Capital Stabilization Guarantee Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-situation-room-working-capital-stabilization-guarantee</id>
+    <link href="https://www.qdb.qa/about/news/initiatives/situationroom2026" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank (QDB) · Qatar · deadline rolling. Partial guarantees for wholesale/retail in food, healthcare, ancillary sectors. QDB guarantees partner bank financing for short-term obligations. Part of Situation Room for regional developments. Eligibility: Qatar-based companies/factories in priority sectors. Contact: situationroom@qdb.qa or +974 4430 0000.</summary>
+  </entry>
+</feed>
