@@ -59,6 +59,13 @@ test("a remembered funder comes back, junk values are ignored", () => {
   assert.equal(loadFilters(fakeStorage({ [PREFS_KEY]: JSON.stringify({ funder: "" }) })).funder, undefined);
 });
 
+test("a remembered source comes back, junk values are ignored", () => {
+  const storage = fakeStorage({ [PREFS_KEY]: JSON.stringify({ source: "eu-ft-api" }) });
+  assert.equal(loadFilters(storage).source, "eu-ft-api");
+  assert.equal(loadFilters(fakeStorage({ [PREFS_KEY]: JSON.stringify({ source: 42 }) })).source, undefined);
+  assert.equal(loadFilters(fakeStorage({ [PREFS_KEY]: JSON.stringify({ source: "" }) })).source, undefined);
+});
+
 test("a before date that is not YYYY-MM-DD is ignored", () => {
   const storage = fakeStorage({
     [PREFS_KEY]: JSON.stringify({ before: "31 December" }),

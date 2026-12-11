@@ -16,6 +16,7 @@ const els = {
   q: document.querySelector("#q"),
   before: document.querySelector("#before"),
   funder: document.querySelector("#funder"),
+  source: document.querySelector("#source"),
   results: document.querySelector("#results"),
   empty: document.querySelector("#empty"),
   emptyClear: document.querySelector("#empty-clear"),
@@ -67,6 +68,9 @@ els.before.value = params.get("before") || savedFilters.before || "";
 // The funder <select> fills from grants.json below; the wanted value is
 // remembered here and applied once the options exist.
 const wantedFunder = params.get("funder") || savedFilters.funder || "";
+// The source <select> fills from grants.json below; the wanted value is
+// remembered here and applied once the options exist.
+const wantedSource = params.get("source") || savedFilters.source || "";
 els.hideClosed.checked =
   params.get("hide-closed") === "1" || savedFilters.hideClosed === true;
 els.closingSoon.checked =
@@ -100,6 +104,7 @@ function currentFilters() {
     text: els.q.value,
     before: els.before.value,
     funder: els.funder.value,
+    source: els.source.value,
     sort: els.sort.value,
     hideClosed: els.hideClosed.checked,
     closingSoon: els.closingSoon.checked,
@@ -286,6 +291,7 @@ els.sector.addEventListener("change", render);
 els.q.addEventListener("input", debounce(render, 300));
 els.before.addEventListener("change", render);
 els.funder.addEventListener("change", render);
+els.source.addEventListener("change", render);
 els.sort.addEventListener("change", render);
 els.hideClosed.addEventListener("change", render);
 els.closingSoon.addEventListener("change", render);
@@ -362,6 +368,7 @@ function clearAllFilters() {
   els.q.value = "";
   els.before.value = "";
   els.funder.value = "";
+  els.source.value = "";
   els.hideClosed.checked = false;
   els.closingSoon.checked = false;
   els.closingSoon90.checked = false;
@@ -461,6 +468,15 @@ fetch("grants.json")
       els.funder.append(opt);
     }
     els.funder.value = uniqueFunders.includes(wantedFunder) ? wantedFunder : "";
+    // Source <select> from actual grant data (eu-ft-api, curated, etc.)
+    const uniqueSources = [...new Set(data.map((g) => g.source))].sort();
+    for (const s of uniqueSources) {
+      const opt = document.createElement("option");
+      opt.value = s;
+      opt.textContent = s;
+      els.source.append(opt);
+    }
+    els.source.value = uniqueSources.includes(wantedSource) ? wantedSource : "";
     // shared-link / remembered sector picks can finally be applied.
     applySectors(stickySectors);
     render();

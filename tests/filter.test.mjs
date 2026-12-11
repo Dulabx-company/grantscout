@@ -314,6 +314,45 @@ test("funder filter combined with sector filter works", () => {
   assert.equal(out[0].id, "c");
 });
 
+test("source filter keeps only eu-ft-api vs curated entries", () => {
+  const mixed = [
+    ...grants,
+    {
+      id: "d", title: "Delta EU Call", funder: "European Commission", region: "EU",
+      sectors: ["research"], deadline: "2026-09-01", url: "https://example.com/d",
+      summary: "Bulk EU feed entry.", source: "eu-ft-api",
+    },
+  ];
+  assert.deepEqual(filterGrants(mixed, { source: "eu-ft-api" }).map((g) => g.id), ["d"]);
+  assert.deepEqual(
+    filterGrants(mixed, { source: "curated" }).map((g) => g.id).sort(),
+    ["a", "b", "c"],
+  );
+  // unknown source matches nothing; empty source means no filtering
+  assert.equal(filterGrants(mixed, { source: "nope" }).length, 0);
+  assert.deepEqual(filterGrants(mixed, {}), mixed);
+  // composes with region
+  assert.deepEqual(
+    filterGrants(mixed, { source: "eu-ft-api", region: "EU" }).map((g) => g.id),
+    ["d"],
+  );
+  assert.equal(filterGrants(mixed, { source: "eu-ft-api", region: "UAE" }).length, 0);
+});
+
+test("buildQueryParams writes the source filter to shared links", () => {
+  assert.equal(buildQueryParams({ source: "eu-ft-api" }), "source=eu-ft-api");
+  assert.equal(buildQueryParams({ source: "" }), "");
+  const p = new URLSearchParams(buildQueryParams({ source: "curated", region: "EU" }));
+  assert.equal(p.get("source"), "curated");
+  assert.equal(p.get("region"), "EU");
+});
+
+test("countActiveFilters counts the source filter", () => {
+  assert.equal(countActiveFilters({ source: "eu-ft-api" }), 1);
+  assert.equal(countActiveFilters({ source: "" }), 0);
+  assert.equal(countActiveFilters({ region: "EU", source: "curated" }), 2);
+});
+
 test("text filter also matches the region name", () => {
   // "EU" / "UAE" appear nowhere in the grants' title, summary, funder or
   // sectors, only as their region — the search still finds them.

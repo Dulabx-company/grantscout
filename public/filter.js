@@ -62,7 +62,7 @@ export function resolveRegionParam(requested, availableRegions) {
     : "";
 }
 
-export function filterGrants(grants, { region = "", text = "", before = "", sector = "", sectors = [], hideClosed = false, closingSoon = false, closingSoon90 = false, funder = "", sectorIndex = null, watched = null } = {}) {
+export function filterGrants(grants, { region = "", text = "", before = "", sector = "", sectors = [], hideClosed = false, closingSoon = false, closingSoon90 = false, funder = "", source = "", sectorIndex = null, watched = null } = {}) {
   const words = text.toLowerCase().split(/\s+/).filter(Boolean);
   const want = sectors.length ? sectors : sector ? [sector] : [];
   // With a pre-built sector index the sector test is a Set lookup instead
@@ -75,6 +75,7 @@ export function filterGrants(grants, { region = "", text = "", before = "", sect
     if (region && g.region !== region) return false;
     if (sectorIds ? !sectorIds.has(g.id) : want.length && !want.some((s) => (g.sectors || []).includes(s))) return false;
     if (funder && g.funder.toLowerCase() !== funder.trim().toLowerCase()) return false;
+    if (source && g.source !== source) return false;
     if (words.length) {
       // Region joins the haystack so a keyword like "oman" or "uae" also
       // matches grants whose title/summary/funder/sectors never spell the
@@ -161,7 +162,7 @@ export function buildQueryParams(filters = {}) {
   // watchedOnly is deliberately left out of shared links: the watchlist
   // lives on the viewer's device only, so a recipient's "watched" set is
   // not this one.
-  const { region = "", sectors = [], text = "", before = "", sort = "", hideClosed = false, closingSoon = false, closingSoon90 = false, funder = "" } = filters;
+  const { region = "", sectors = [], text = "", before = "", sort = "", hideClosed = false, closingSoon = false, closingSoon90 = false, funder = "", source = "" } = filters;
   if (region) p.set("region", region);
   for (const s of sectors) p.append("sector", s);
   if (text) p.set("q", text);
@@ -171,6 +172,7 @@ export function buildQueryParams(filters = {}) {
   if (closingSoon) p.set("closing-30", "1");
   if (closingSoon90) p.set("closing-90", "1");
   if (funder) p.set("funder", funder);
+  if (source) p.set("source", source);
   return p.toString();
 }
 
@@ -206,10 +208,10 @@ export function filterBySectorIndex(index, wantedSectors) {
  * Count how many filter criteria are currently active.
  * Considers non-empty region, non-empty sectors array, non-empty search text,
  * non-empty deadline before filter, hideClosed toggle, closingSoon toggle,
- * and funder.
+ * funder, and source.
  */
 export function countActiveFilters(filters = {}) {
-  const { region = "", sectors = [], text = "", before = "", hideClosed = false, closingSoon = false, closingSoon90 = false, funder = "", watchedOnly = false } = filters;
+  const { region = "", sectors = [], text = "", before = "", hideClosed = false, closingSoon = false, closingSoon90 = false, funder = "", source = "", watchedOnly = false } = filters;
   let count = 0;
   if (region) count++;
   if (Array.isArray(sectors) && sectors.length > 0) count++;
@@ -220,6 +222,7 @@ export function countActiveFilters(filters = {}) {
   if (closingSoon90) count++;
   if (funder) count++;
   if (watchedOnly) count++;
+  if (source) count++;
   return count;
 }
 
