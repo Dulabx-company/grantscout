@@ -1,0 +1,11 @@
+{
+  "id": "innosuisse-start-up-innovation-projects",
+  "title": "Start-up Innovation Projects",
+  "funder": "Innosuisse (Swiss Innovation Agency)",
+  "region": "Switzerland",
+  "sectors": ["startup", "innovation", "smes"],
+  "deadline": "rolling",
+  "url": "https://www.innosuisse.admin.ch/en/start-up-innovation-projects",
+  "summary": "Supports science-based innovation projects of start-ups preparing their first market entry. Eligible: Swiss-based start-ups with fewer than 50 FTEs, under five years old at submission (ten in exceptional cases), bearing at least 30% of project costs; Innosuisse covers up to 70% of project costs. Rolling: submit at least eight weeks before an Innovation Council meeting; process around 16 weeks.",
+  "source": "curated"
+}
