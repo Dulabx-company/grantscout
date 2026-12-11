@@ -30,8 +30,8 @@ def sweden_entries() -> list[dict]:
     return [e for e in entries if e.get("region") == "Sweden"]
 
 
-def test_sweden_batch_has_eight_entries():
-    assert len(sweden_entries()) == 8
+def test_sweden_batch_has_thirteen_entries():
+    assert len(sweden_entries()) == 13
 
 
 def test_sweden_entries_are_valid_grants():
