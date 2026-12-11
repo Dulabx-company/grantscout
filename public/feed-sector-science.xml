@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — science grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-science.xml" rel="self" />
+  <entry>
+    <title>KFAS Fundamental Research Grant</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/kfas-fundamental-research-grant</id>
+    <link href="https://apply.kfas.org.kw/FormDetails/Index?Id=fd5163e4-b3f6-f011-8406-6045bd6a4103" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>[urgent] Kuwait Foundation for the Advancement of Sciences (KFAS) · Kuwait · deadline 2026-12-15. Non-dilutive fundamental research grant for curiosity-driven scientific discovery. Call open 14 Sep–15 Dec 2026 via KFAS GMS. Priority domains: health, STEAM education, energy, environment, food &amp; water security, future economies. International researchers must apply through a Kuwaiti institution.</summary>
+  </entry>
+  <entry>
+    <title>Grant for research infrastructure of national interest</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sv-vr-research-infrastructure-national-interest-2027</id>
+    <link href="https://www.vr.se/english/applying-for-funding/calls/2025-11-11-grant-for-research-infrastructure-of-national-interest.html" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Swedish Research Council · EU · deadline 2027-02-16. Swedish Research Council grant for research infrastructure of national interest, organisation applicants only: supports listed national infrastructures or Swedish participation in international infrastructure. Application period 2 December 2026 to 16 February 2027.</summary>
+  </entry>
+  <entry>
+    <title>FWF ESPRIT Programme</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/fwf-esprit</id>
+    <link href="https://www.fwf.ac.at/en/funding/portfolio/careers/esprit" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Austrian Science Fund (FWF), Austria · EU · deadline rolling. FWF career programme for early-stage postdoctoral researchers (career stage R2): skill development and career advancement; an ESPRIT grant pays the principal investigator salary for three years. Submissions are rolling.</summary>
+  </entry>
+  <entry>
+    <title>FWF Erwin Schroedinger Programme</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/fwf-erwin-schroedinger</id>
+    <link href="https://www.fwf.ac.at/en/funding/portfolio/careers/erwin-schroedinger" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Austrian Science Fund (FWF), Austria · EU · deadline rolling. FWF career programme (career stages R2-R3): a career-enhancing stay at an international research institution. Submissions are rolling.</summary>
+  </entry>
+  <entry>
+    <title>FWF Principal Investigator Projects</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/fwf-principal-investigator-projects</id>
+    <link href="https://www.fwf.ac.at/en/funding/portfolio/projects/principal-investigator-projects" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Austrian Science Fund (FWF), Austria · EU · deadline rolling. FWF project funding for individual, flexible and long-term thematically open basic research (career stages R1-R4); the funding amount is not capped and the maximum funding period is four years. Submissions are rolling.</summary>
+  </entry>
+  <entry>
+    <title>KFAS Research and Innovation Grants</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/kfas</id>
+    <link href="https://www.kfas.org.kw/research/grants" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Kuwait Foundation for the Advancement of Sciences · GCC · deadline rolling. Kuwait Foundation for the Advancement of Sciences grant programmes covering fundamental, applied, policy and young researcher grants, plus research infrastructure. Established in 1976, KFAS is a private non-profit supporting research, training and development in science, technology and innovation.</summary>
+  </entry>
+  <entry>
+    <title>Saudi Emerging Investigator Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/rdia-saudi-emerging-investigator</id>
+    <link href="https://saudiminds.rdia.gov.sa/account/national-priorities" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Research, Development and Innovation Authority (RDIA) · Saudi Arabia · deadline rolling. Supports early-career researchers in leading their first national projects in basic and applied sciences. Aims to advance knowledge and foster career growth, helping participants transition into distinguished Principal Investigators.</summary>
+  </entry>
+  <entry>
+    <title>in5 Innovation Centres</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/in5-innovation-centres</id>
+    <link href="https://infive.ae/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>TECOM Group (Dubai Holding) · UAE · deadline rolling. Dubai enabling platform for startups and entrepreneurs since 2013, with incubation centres for tech in Dubai Internet City, media in Dubai Production City, design in Dubai Design District and science in Dubai Science Park. Offers subsidised business setup, prototyping labs, studios and creative spaces.</summary>
+  </entry>
+</feed>

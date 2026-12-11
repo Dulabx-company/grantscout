@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — chip-design grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-chip-design.xml" rel="self" />
+  <entry>
+    <title>Chips JU/EuroCDP – Chip Design and Prototyping Support for SMEs</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/dk-innofond-chips-ju-eurocdp-chip-design-smes</id>
+    <link href="https://danmarksinnovationsfond.dk/en/calls/chips-ju-eurocdp-support-for-chip-design-and-prototypes-for-smes/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Innovation Fund Denmark · Denmark · deadline 2027-01-12. Chips JU and EuroCDP call offering support for chip design and prototyping aimed at SMEs, with Innovation Fund Denmark co-funding for Danish participants. The call opened 4 November 2026 and closes 12 January 2027.</summary>
+  </entry>
+  <entry>
+    <title>Chips JU – Quantum Chips Design</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/dk-innofond-chips-ju-quantum-chips-design</id>
+    <link href="https://danmarksinnovationsfond.dk/en/calls/chips-ju-quantum-chips-design/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Innovation Fund Denmark · Denmark · deadline 2027-03-31. Chips JU Quantum Chips Design call to establish a coordinated pan-European quantum design community and enable efficient design, simulation and verification of quantum chips via the European cloud-based semiconductor design platform. Opened 1 December 2026; application deadline 31 March 2027.</summary>
+  </entry>
+</feed>

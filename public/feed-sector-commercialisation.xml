@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — commercialisation grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-commercialisation.xml" rel="self" />
+  <entry>
+    <title>ICURe Exploit 2027–2029</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/innovate-uk-icure-exploit-2027-2029</id>
+    <link href="https://www.ukri.org/opportunity/icure-exploit-2027-to-2029/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Innovate UK · EU · deadline 2027-01-15. Up to £7M over three years (FY2027–2029) for UK academic institutions to exploit university research into commercial impact. Open from 16 Nov 2026; deadline 15 Jan 2027.</summary>
+  </entry>
+  <entry>
+    <title>Innovation Partnership Programme</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/enterprise-ireland-innovation-partnership-programme</id>
+    <link href="https://www.enterprise-ireland.com/en/supports/innovation-partnership-programme" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Enterprise Ireland · EU · deadline rolling. Manufacturing or internationally traded services companies based in Ireland collaborate with Irish research institutes on new or improved products, processes or services. Up to 80% of research costs, with up to 100% capital funding for large equipment. Outline proposals can be submitted at any time; the company must contribute at least 20% cash.</summary>
+  </entry>
+</feed>

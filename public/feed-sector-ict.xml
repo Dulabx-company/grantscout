@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — ict grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-ict.xml" rel="self" />
+  <entry>
+    <title>EUREKA CELTIC-NEXT calls 2027: ICT projects</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/se-vinnova-eureka-celtic-next-ict-2027</id>
+    <link href="https://www.vinnova.se/en/calls-for-proposals/eureka-cluster-financing/eureka-celtic-next-information-and-2026-04273" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Vinnova (Swedish Innovation Agency) · Sweden · deadline 2027-04-23. Vinnova co-funding for Swedish partners in CELTIC-NEXT international ICT projects (digital security, AI, 5G/6G, IoT) with at least two organisations from at least two EUREKA countries and at least one Swedish SME. Up to SEK 15 million per project; Vinnova covers max 50% of eligible costs.</summary>
+  </entry>
+  <entry>
+    <title>BDB Finance</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/bdb-finance</id>
+    <link href="https://www.bdb-bh.com/financial-services/finance/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Bahrain Development Bank · Bahrain · deadline rolling. Bahrain Development Bank financing (Islamic Sharia compliant and conventional) from BHD 3,000 for assets such as plant or machinery, or working capital, with repayment and grace periods for sectors including manufacturing, ICT, agribusiness, healthcare, tourism and education.</summary>
+  </entry>
+  <entry>
+    <title>Oman Future Fund</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-future-fund</id>
+    <link href="https://www.futurefund.om/FutureFund/Home" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Oman Investment Authority · Oman · deadline rolling. OIA's Future Fund Oman (Jan 2024): 2B OMR over 5 years. Targets 8 sectors: tourism, industry, green energy, ICT, ports/logistics, mining, fisheries, agriculture. 90% to projects, 10% to SMEs (7%) and startups (3%). Up to OMR 100M/project, max 40% equity. Managed by Tanmia, ITHCA, Omantel, Cyfr Capital. Apply via futurefund.om; review up to 3 months.</summary>
+  </entry>
+</feed>

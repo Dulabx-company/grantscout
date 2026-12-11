@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — women entrepreneurs grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-women-entrepreneurs.xml" rel="self" />
+  <entry>
+    <title>Women Business Finance Scheme Riyadat</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/bdb-riyadat-women-business-finance</id>
+    <link href="https://www.bdb-bh.com/financial-services/women-business-finance-scheme-riyadat/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Bahrain Development Bank · Bahrain · deadline rolling. Sharia-compliant financing for Bahraini woman-owned startups and SMEs (at least 51% Bahraini women owned, active CR). Up to BHD 1M financing, tenor up to 7 years, Tamkeen subsidy of up to 50% of the profit rate (capped at 4% for SMEs), plus advisory and Playbook mentorship.</summary>
+  </entry>
+  <entry>
+    <title>Women in Tech Bahrain</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/fintech-bay-women-in-tech-bahrain</id>
+    <link href="https://www.bahrainfintechbay.com/women-in-tech-bahrain" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Bahrain FinTech Bay · Bahrain · deadline rolling. Women in Tech Bahrain programme for Bahraini citizen or resident women founders aged 18-35 with a Bahrain-headquartered tech-based business addressing an SDG issue. Offers equity-free funding up to USD 35,000 from Standard Chartered Bank, Standard Chartered network access, workshops and mentorship.</summary>
+  </entry>
+</feed>

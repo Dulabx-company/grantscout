@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — accelerators grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-accelerators.xml" rel="self" />
+  <entry>
+    <title>Fourth Financing Program - Incubated Companies and Accelerators</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-sme-fourth-financing-incubated</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=3" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Riyada Fourth Financing Program supports projects in the incubation stage and institutions that establish and operate business incubators and accelerators. Financing up to OMR 70,000 at 2%, repayment up to 10 years with grace up to two years. Target sectors include technology, food security, logistics and creative industries.</summary>
+  </entry>
+  <entry>
+    <title>Fourth Financing Program — Financing Incubated Companies and Business Accelerators</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/smea-fourth-financing-incubators-accelerators</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=3" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. SMEDA Fourth Financing supports incubation-stage projects and institutions running incubators/accelerators. Applicant may contribute up to 10% of project cost. Eligibility: Omani national 18-55, relevant qualifications, SMEDA training done. Requires Riyada card and full-time management. Up to OMR 70,000 with a 2% administrative fee; apply via Oman Development Bank.</summary>
+  </entry>
+</feed>

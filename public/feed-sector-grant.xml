@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — grant grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-grant.xml" rel="self" />
+  <entry>
+    <title>QDB Go Digital Program and Digital Transformation Grant</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-go-digital-program</id>
+    <link href="https://www.qdb.qa/develop-your-business/advisory-services/go-digital-program" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. QDB Go Digital: digital maturity assessment for Qatar companies, then support path. Low-readiness firms may get the Digital Transformation Grant covering 70% of cost for planning and implementation. Mature firms may get Technology Financing covering 85% of transformation value.</summary>
+  </entry>
+  <entry>
+    <title>QDB Mergers and Acquisitions Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-ma-program</id>
+    <link href="https://www.qdb.qa/develop-your-business/advisory-services/mergers-and-acquisition" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. QDB M&amp;A Program with advisory services and portal for Qatari companies to grow, restructure or exit. QDB covers up to 70% of advisory costs via a dedicated M&amp;A grant, from initial evaluation and listing to due diligence and completing the transaction.</summary>
+  </entry>
+</feed>

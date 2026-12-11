@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — challenge grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-challenge.xml" rel="self" />
+  <entry>
+    <title>Cyber Security Innovation Challenge 2026</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/research-ireland-cyber-security-innovation-challenge-2026</id>
+    <link href="https://www.researchireland.ie/funding/cyber-security/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Research Ireland · EU · deadline 2027-01-19. Innovation Challenge run with the National Cyber Security Centre, funding interdisciplinary teams in Ireland on cyber threat detection, post-quantum cryptography, SME cyber resilience and critical national infrastructure. Projects run 24 months; teams receive up to EUR 250,000 first, with a EUR 1 million prize for the strongest proposal. Deadline 19 January 2027.</summary>
+  </entry>
+  <entry>
+    <title>QRDI Qatar Open Innovation (QOI)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qrdi-qatar-open-innovation</id>
+    <link href="https://qoi.qrdi.org.qa/web/en/challenges" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Research, Development and Innovation Council · Qatar · deadline rolling. Challenge-based pilot funding connecting Qatari entities with global innovators. Up to USD 100K per challenge to develop/pilot solution in Qatar. Access to datasets, trial environments, mentorship, potential commercial deployment. Multiple cycles on QOI platform.</summary>
+  </entry>
+</feed>

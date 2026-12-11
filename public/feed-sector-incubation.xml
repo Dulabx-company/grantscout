@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — incubation grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-incubation.xml" rel="self" />
+  <entry>
+    <title>CODE AI Catalyst</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/mcit-code-ai-catalyst</id>
+    <link href="https://mcit.gov.sa/en/node/261719" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Center of Digital Entrepreneurship (CODE) / Ministry of Communications and Information Technology (MCIT) · Saudi Arabia · deadline rolling. 4-month AI accelerator launched Nov 2026 by CODE under MCIT. Aims to support 280 AI startups from MVP to market entry. Specialized mentorship, workshops, technical support, digital tools, expert/investor/strategic partner networking. Official launch page and registration form linked.</summary>
+  </entry>
+  <entry>
+    <title>CODE AI Incubator</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/mcit-code-ai-incubator</id>
+    <link href="https://mcit.gov.sa/index.php/en/node/195885" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Center of Digital Entrepreneurship (CODE) / Ministry of Communications and Information Technology (MCIT) · Saudi Arabia · deadline rolling. 4-month AI incubator (first cohort Oct 2025). 15 startups, 30+ mentors, 250+ training hours. Mentorship, funding, technical resources to build market-ready AI products. Demo Day for investors. Part of MCIT's tech entrepreneurship ecosystem efforts.</summary>
+  </entry>
+  <entry>
+    <title>CODE Nine66 Game Development Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/mcit-code-nine66</id>
+    <link href="https://mcit.gov.sa/en/code" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Center of Digital Entrepreneurship (CODE) / Ministry of Communications and Information Technology (MCIT) · Saudi Arabia · deadline rolling. Game development programme combining Game Jams with project incubation. Empowers developers, artists, designers to create commercial video games and establish game studios. Part of CODE's hub with coworking, business services, incubation, acceleration.</summary>
+  </entry>
+  <entry>
+    <title>Digital &amp; Beyond Ventures Platform</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-digital-beyond-ventures</id>
+    <link href="https://www.qdb.qa/about/news/news/digital-and-beyond-ventures" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank (QDB) and Ooredoo · Qatar · deadline rolling. Joint investment platform from Digital &amp; Beyond incubator (2016, 35+ startups, QAR 4M). QDB manages fund/programmes; Ooredoo gives market access. Targets ~10 Qatar advanced-tech startups/year via hackathons, pre-accelerator, accelerator, early-stage investment. Focus: corporate-ready solutions, regional scaling. Signed Feb 2026 at Web Summit Qatar.</summary>
+  </entry>
+  <entry>
+    <title>Fourth Financing Program - Incubated Companies and Accelerators</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-sme-fourth-financing-incubated</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=3" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Riyada Fourth Financing Program supports projects in the incubation stage and institutions that establish and operate business incubators and accelerators. Financing up to OMR 70,000 at 2%, repayment up to 10 years with grace up to two years. Target sectors include technology, food security, logistics and creative industries.</summary>
+  </entry>
+  <entry>
+    <title>Fourth Financing Program — Financing Incubated Companies and Business Accelerators</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/smea-fourth-financing-incubators-accelerators</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=3" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. SMEDA Fourth Financing supports incubation-stage projects and institutions running incubators/accelerators. Applicant may contribute up to 10% of project cost. Eligibility: Omani national 18-55, relevant qualifications, SMEDA training done. Requires Riyada card and full-time management. Up to OMR 70,000 with a 2% administrative fee; apply via Oman Development Bank.</summary>
+  </entry>
+  <entry>
+    <title>Innovation Centers Support Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/ria-innovation-centers-support</id>
+    <link href="https://orp.moheri.gov.om/section/innovation?id=innovation_centers" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Research and Innovation Authority (RIA) · Oman · deadline rolling. RIA Innovation Centers Support Program establishes new innovation centres and empowers existing ones in higher education institutions. Develops infrastructure/operational capabilities, provides incubation/acceleration/support. Transforms research outputs into knowledge-based startups. Regulatory guide in Arabic. Supports innovators, researchers, entrepreneurs with commercialisation pathway.</summary>
+  </entry>
+  <entry>
+    <title>Monsha'at Business Accelerators Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/monshaat-business-accelerators</id>
+    <link href="https://www.monshaat.gov.sa/en/acc" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises General Authority (Monsha'at) · Saudi Arabia · deadline rolling. Monsha'at Business Accelerators deliver intensive 3-to-6-month programmes providing workspaces, mentorship, training workshops, and financial grants to startups and entrepreneurial companies. Partner organisations run sector-specific tracks (fintech, health care, e-commerce, edtech). Selected participants gain investor introductions and technical support. Free service; apply via monshaat.gov.sa.</summary>
+  </entry>
+  <entry>
+    <title>RAK SME — Saud bin Saqr Establishment for Youth Enterprise Development</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/rak-sme</id>
+    <link href="https://raksme.ae/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Government of Ras Al Khaimah · UAE · deadline rolling. Established by Emiri decree to nurture youth entrepreneurship in Ras Al Khaimah. Provides incubator services, business consultancy, training workshops, industrial and commercial land allocations, membership networking, and government procurement channel access for Emirati entrepreneurs aged 18+ with viable business ideas.</summary>
+  </entry>
+  <entry>
+    <title>Riyada SME Development Programme</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/riyada-oman-sme</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · GCC · deadline rolling. Riyada runs Omani SME policy including the Entrepreneurship Card, Al-Azm lending portfolio (over RO 44M approved by Dec 2025), business incubators (30 established, 137 enterprises incubated), craft house outlets across governorates, and training programmes (over 29,500 trainees in 2025). Apply for a Riyada card at sme.gov.om to access financing, licensing, and training benefits.</summary>
+  </entry>
+  <entry>
+    <title>Tech Champions Program (5th Edition - Fintech)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/mcit-tech-champions-5</id>
+    <link href="https://mcit.gov.sa/en/node/183217" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Center of Digital Entrepreneurship (CODE) / Ministry of Communications and Information Technology (MCIT) · Saudi Arabia · deadline rolling. 5th edition (Jul 2025) targeting fintech founders building AI-based business models. 4-month programme with two specialized incubators offering technical/admin support and mentorship from local/international experts. Focuses on prototype and scalable-stage startups; access to investors, potential funding, and MVPLAB seats. A national initiative for digital entrepreneurship.</summary>
+  </entry>
+  <entry>
+    <title>University Startup Capacity Development Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/monshaat-university-startup-capacity-development</id>
+    <link href="https://www.monshaat.gov.sa/en/node/12574" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Monsha'at (Small and Medium Enterprises General Authority) · Saudi Arabia · deadline rolling. National incubation for students/recent grads (within 2 yrs) to turn projects into startups. Three incubators in Riyadh, Al-Qassim, Al-Ahsa. 6-month incubation with workshops, mentoring, legal/accounting/marketing services, workspace, licensing support, investor networking. Targets early-stage tech-driven projects with initial business model. Free.</summary>
+  </entry>
+</feed>

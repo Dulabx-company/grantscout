@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — industrial grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-industrial.xml" rel="self" />
+  <entry>
+    <title>Future Factories Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/mim-future-factories-program</id>
+    <link href="https://future-factories.mim.gov.sa/en" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Ministry of Industry and Mineral Resources (MIM) · Saudi Arabia · deadline rolling. National programme to transform 4,000 factories with Industry 4.0 and Operational Excellence. Uses SIRI to assess maturity, target SIRI Level 2+. Open to all licensed factories. Provides consulting, assessment, roadmaps, training via digital capability centres, and incentive access (incl. digital grants) for achievers. Free SIRI assessment and roadmap.</summary>
+  </entry>
+  <entry>
+    <title>Innovative Factories Grants</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/mim-innovative-factories-grants</id>
+    <link href="https://www.mim.gov.sa/en/initiatives-programs/industrial-sector-initiatives/industrial-sector-support-initiative/Innovative-Factories-Promotion-Initiative" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Ministry of Industry and Mineral Resources (MIM) · Saudi Arabia · deadline rolling. Grants up to SAR 2M (max 70% of cost) for industrial R&amp;D and innovation projects at TRL 4–7. For national factories, inventors, entrepreneurs, and joint factory-R&amp;D projects. Requires Saudi nationality/license, implementation plan, financial capacity. 20% upfront; milestone-based payments (min 3). Budget caps: 40% workforce, 75% equipment, 15% travel/training, 15% misc. Apply to iip@mim.gov.sa.</summary>
+  </entry>
+  <entry>
+    <title>MIM Standard Incentive Grants</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/mim-standard-incentive-grants</id>
+    <link href="https://industry.sa/en/services/standard_incentive" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Ministry of Industry and Mineral Resources (MIM) · Saudi Arabia · deadline rolling. Non-repayable grants up to SAR 50M/project (max 35% of costs) for manufacturing products with no local production. Split 50% construction, 50% production. Min 25% equity. Via Senaei platform. SAR 10B allocated. Phase 1: chemicals, automotive, machinery. 12-week service. Localizes value chains, boosts non-oil exports.</summary>
+  </entry>
+  <entry>
+    <title>Raw Material Inventory Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-situation-room-raw-material-inventory-financing</id>
+    <link href="https://www.qdb.qa/about/news/initiatives/situationroom2026" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank (QDB) · Qatar · deadline rolling. Direct QDB financing for factories in priority sectors (food, healthcare, ancillary industries) to strengthen raw material inventory and prepare for potential supply chain disruptions. Part of QDB Situation Room suite for regional developments. Eligibility: Qatar-based factories in priority sectors. Contact: situationroom@qdb.qa or +974 4430 0000.</summary>
+  </entry>
+  <entry>
+    <title>SIDF Mutajadeda Renewable Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sidf-renewable-program</id>
+    <link href="https://www.sidf.gov.sa/en/FinancialSolutions/Incentive-Programs/Mutajadeda" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Saudi Industrial Development Fund (SIDF) · Saudi Arabia · deadline rolling. Financing for renewable energy: component manufacturing, independent production, distributed generation. Dedicated manufacturing track: repayment up to 12 years, grace up to 36 months, up to 75% of project cost. Targets manufacturing at all stages. Source: Monshaat catalyst listing &amp; SIDF Renewable Program page.</summary>
+  </entry>
+  <entry>
+    <title>Saudi EXIM Bank Jusoor Initiative (Bridges Initiative)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/saudi-exim-jusoor-initiative</id>
+    <link href="https://saudiexim.gov.sa/en/FinServices/Pages/Jusoor.aspx" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Saudi Export-Import Bank (Saudi EXIM Bank) · Saudi Arabia · deadline rolling. Strategic initiative for manufacturers to access global supply chain financing via trade credit insurance. Reinsurance with 70+ countries' ECAs/insurers. Manufacturer submits form to Saudi EXIM; supplier's ECA insures; Saudi EXIM reinsures. Covers raw materials, equipment, capital goods for strategic industries (mining, automotive, aviation, renewables). All sectors except crude oil.</summary>
+  </entry>
+  <entry>
+    <title>Second Financing Program - Industrial and Service Projects</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-sme-second-financing-industrial-service</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=1" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Riyada Second Financing Program backs industrial, manufacturing, service, franchising, mining, logistics, tourism and agricultural and fisheries projects for new and existing SMEs. Financing limit up to OMR 250,000. Applications are submitted via the Oman Development Bank website.</summary>
+  </entry>
+  <entry>
+    <title>Shareek Partnership Programme (MISA)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/shareek-misa</id>
+    <link href="https://misa.gov.sa/en/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Ministry of Investment Saudi Arabia (MISA) · Saudi Arabia · deadline rolling. Government partnership programme facilitating investment collaborations between MISA and major investors. Minimum cumulative Saudi investment of USD 5.2 billion by 2030; qualifying projects eligible for additional USD 106 million in government funding alongside loans, grants and co-investment. Special regulatory support included.</summary>
+  </entry>
+  <entry>
+    <title>Tanafusiya Accelerator Track — Industry 4.0 &amp; Energy Efficiency Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/mim-tanafusiya-accelerator</id>
+    <link href="https://www.mim.gov.sa/en/initiatives-programs/industrial-sector-initiatives/industrial-sector-support-initiative/Promising-Factories-Initiative" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Ministry of Industry and Mineral Resources (MIM) / Saudi Industrial Development Fund (SIDF) · Saudi Arabia · deadline rolling. Financing for brownfield factories adopting automation, digitization, energy efficiency (Industry 4.0). Up to 75% of cost, grace period to 24 months, tenor min 7 years. Requires: active licensed factory, proven tech, feasibility, SIDF Tanafusiya loan, apply via ministry platform. Targets competitiveness via smart machine systems. Must implement within initiative period.</summary>
+  </entry>
+  <entry>
+    <title>Working Capital Stabilization Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-situation-room-working-capital-stabilization</id>
+    <link href="https://www.qdb.qa/about/news/initiatives/situationroom2026" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank (QDB) · Qatar · deadline rolling. Direct financing for factories in priority sectors (food, healthcare, ancillary industries) tailored to operational working capital needs. Part of QDB Situation Room suite for regional developments. Supports Qatar-based factories facing liquidity challenges from supply chain disruptions or rising costs. Contact: situationroom@qdb.qa or +974 4430 0000.</summary>
+  </entry>
+</feed>

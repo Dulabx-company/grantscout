@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — automation grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-automation.xml" rel="self" />
+  <entry>
+    <title>QDB Technology and Digitalization Solution Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-technology-digitalization-financing</id>
+    <link href="https://www.qdb.qa/financing-and-funding/direct-financing/technology-financing" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. Financing for Qatar-based SMEs acquiring technology solutions (hardware, software or data) to digitize operations or upgrade machinery. Up to 85% of total project cost, preferential pricing starting from 0% in year 1, and a tenor of up to 15 years including up to 3 years grace. Eligibility follows a digital readiness assessment.</summary>
+  </entry>
+  <entry>
+    <title>Tanafusiya Accelerator Track — Industry 4.0 &amp; Energy Efficiency Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/mim-tanafusiya-accelerator</id>
+    <link href="https://www.mim.gov.sa/en/initiatives-programs/industrial-sector-initiatives/industrial-sector-support-initiative/Promising-Factories-Initiative" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Ministry of Industry and Mineral Resources (MIM) / Saudi Industrial Development Fund (SIDF) · Saudi Arabia · deadline rolling. Financing for brownfield factories adopting automation, digitization, energy efficiency (Industry 4.0). Up to 75% of cost, grace period to 24 months, tenor min 7 years. Requires: active licensed factory, proven tech, feasibility, SIDF Tanafusiya loan, apply via ministry platform. Targets competitiveness via smart machine systems. Must implement within initiative period.</summary>
+  </entry>
+</feed>

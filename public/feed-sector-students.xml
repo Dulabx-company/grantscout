@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — students grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-students.xml" rel="self" />
+  <entry>
+    <title>Graduation Project to Startup Transformation Program (Upgrade)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/ria-upgrade-program</id>
+    <link href="https://orp.moheri.gov.om/section/innovation?id=upgradeprogram" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Research and Innovation Authority (RIA) · Oman · deadline rolling. RIA Upgrade Program transforms final-year undergraduate graduation projects into innovation-based emerging companies. Provides financial, advisory, and technical support from programme partners. Targets students in higher education institutions. Includes submission process for project evaluation. Aims to build sustainable, innovation-driven startups from academic research outputs.</summary>
+  </entry>
+  <entry>
+    <title>KISR Student Training Programs (Spring and Summer)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/kisr-student-training-programs</id>
+    <link href="https://www.kisr.edu.kw/en/careers-training/student-programs/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Kuwait Institute for Scientific Research · Kuwait · deadline rolling. KISR's student training programs cover school and college students: a two-week spring program for 8th and 9th grade students in an area such as water resources, environment and energy conservation, and a five-week summer program for high school, technical college and university students, using KISR's laboratories. KISR's page lists no application deadline. Contact: sstp@kisr.edu.kw.</summary>
+  </entry>
+</feed>

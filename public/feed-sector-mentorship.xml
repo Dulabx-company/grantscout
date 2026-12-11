@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — mentorship grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-mentorship.xml" rel="self" />
+  <entry>
+    <title>KFAS Young Researcher Grants</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/kuwait-kfas-young-researcher-grants</id>
+    <link href="https://www.kfas.org.kw/research/grants/Young-Researcher-Grants" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>[urgent] Kuwait Foundation for the Advancement of Sciences · GCC · deadline 2026-12-15. KFAS grants for young researchers (no PhD, under 33) to lead applied or fundamental research at local institutions under PhD-qualified mentor. Minimum bachelor's degree required. Open to Research/Higher Education, Public/Governmental, and Not-for-Profit sectors. Applications via KFAS Research Grants Management System with institutional letter of intent. 2026 call: 15 Sep to 15 Dec 2026.</summary>
+  </entry>
+  <entry>
+    <title>CODE AI Catalyst</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/mcit-code-ai-catalyst</id>
+    <link href="https://mcit.gov.sa/en/node/261719" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Center of Digital Entrepreneurship (CODE) / Ministry of Communications and Information Technology (MCIT) · Saudi Arabia · deadline rolling. 4-month AI accelerator launched Nov 2026 by CODE under MCIT. Aims to support 280 AI startups from MVP to market entry. Specialized mentorship, workshops, technical support, digital tools, expert/investor/strategic partner networking. Official launch page and registration form linked.</summary>
+  </entry>
+  <entry>
+    <title>CODE AI Incubator</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/mcit-code-ai-incubator</id>
+    <link href="https://mcit.gov.sa/index.php/en/node/195885" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Center of Digital Entrepreneurship (CODE) / Ministry of Communications and Information Technology (MCIT) · Saudi Arabia · deadline rolling. 4-month AI incubator (first cohort Oct 2025). 15 startups, 30+ mentors, 250+ training hours. Mentorship, funding, technical resources to build market-ready AI products. Demo Day for investors. Part of MCIT's tech entrepreneurship ecosystem efforts.</summary>
+  </entry>
+  <entry>
+    <title>CODE Tech Founders Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/code-tech-founders-4</id>
+    <link href="https://mcit.gov.sa/en/code" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Center of Digital Entrepreneurship (CODE) / Ministry of Communications and Information Technology (MCIT) · Saudi Arabia · deadline rolling. Tech Founders scales Saudi tech firms globally via local capacity building, immersion in Silicon Valley/London, and digital support. Run with Founders Factory and Imperial College London: bootcamps, workshops, expert/investor meetings, field visits, conferences. Cohorts of ~20 founders. 7th cohort Jan 2026. Part of The Multiverse. Apply via CODE at mcit.gov.sa/en/code.</summary>
+  </entry>
+  <entry>
+    <title>Empower by Boubyan</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/boubyan-empower-programme</id>
+    <link href="https://www.bankboubyan.com/en/empower-by-boubyan" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Boubyan Bank · Kuwait · deadline rolling. Empower by Boubyan connects founders with resources, partnerships and opportunities in Kuwait. Tracks cover networking events, mentorship for early-stage founders, partnerships for growth, and venture investment aligned with Boubyan digital innovation vision. Apply via the application form.</summary>
+  </entry>
+  <entry>
+    <title>NBK FoundHER Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/nbk-foundher</id>
+    <link href="https://www.nbk.com/kuwait/personal/forms/nbk-foundher-program-application-form.html" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>National Bank of Kuwait (NBK) · GCC · deadline rolling. NBK launched FoundHER in October 2026 for Kuwaiti women entrepreneurs (founders or co-founders with at least 50% ownership). Supports businesses operating for at least one year — pre-revenue through early revenue stages. Includes capacity-building, practical mentorship, networking, and a final grant for selected projects. Applications open via nbk.com.</summary>
+  </entry>
+  <entry>
+    <title>Tech Champions Program (5th Edition - Fintech)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/mcit-tech-champions-5</id>
+    <link href="https://mcit.gov.sa/en/node/183217" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Center of Digital Entrepreneurship (CODE) / Ministry of Communications and Information Technology (MCIT) · Saudi Arabia · deadline rolling. 5th edition (Jul 2025) targeting fintech founders building AI-based business models. 4-month programme with two specialized incubators offering technical/admin support and mentorship from local/international experts. Focuses on prototype and scalable-stage startups; access to investors, potential funding, and MVPLAB seats. A national initiative for digital entrepreneurship.</summary>
+  </entry>
+</feed>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — productivity grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-productivity.xml" rel="self" />
+  <entry>
+    <title>Digital Process Innovation</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/enterprise-ireland-digital-process-innovation</id>
+    <link href="https://www.enterprise-ireland.com/en/supports/digital-process-innovation" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Enterprise Ireland · EU · deadline rolling. For Enterprise Ireland client SMEs and large companies investing in digital technology for improved productivity: 50% of eligible costs, up to a maximum grant of €150,000. Covers implementing innovative new ways of working, new digital technology systems or customer experiences, and salary, overhead, consultancy and materials costs. No application deadline is listed.</summary>
+  </entry>
+  <entry>
+    <title>KFAS Practical Solutions Application</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/kuwait-kfas-practical-solutions</id>
+    <link href="https://app.kfas.org.kw/Practical%20Solutions%20Application/Form1.aspx" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Kuwait Foundation for the Advancement of Sciences · GCC · deadline rolling. KFAS supports practical solutions with potential for mass adoption across 5+ Kuwait companies. Eligible: private companies, academic institutes, NGOs in Kuwait. Solutions must be market-ready, widely deployable, address business needs in science/tech/innovation. Max 6 months. Grant covers demonstration costs only, not profit. Apply via KFAS online portal.</summary>
+  </entry>
+</feed>

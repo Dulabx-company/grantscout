@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — r&amp;d grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-r-d.xml" rel="self" />
+  <entry>
+    <title>Innovative Factories Grants</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/mim-innovative-factories-grants</id>
+    <link href="https://www.mim.gov.sa/en/initiatives-programs/industrial-sector-initiatives/industrial-sector-support-initiative/Innovative-Factories-Promotion-Initiative" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Ministry of Industry and Mineral Resources (MIM) · Saudi Arabia · deadline rolling. Grants up to SAR 2M (max 70% of cost) for industrial R&amp;D and innovation projects at TRL 4–7. For national factories, inventors, entrepreneurs, and joint factory-R&amp;D projects. Requires Saudi nationality/license, implementation plan, financial capacity. 20% upfront; milestone-based payments (min 3). Budget caps: 40% workforce, 75% equipment, 15% travel/training, 15% misc. Apply to iip@mim.gov.sa.</summary>
+  </entry>
+  <entry>
+    <title>KFAS Co-Funding Support for In-House R&amp;D</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/kuwait-kfas-cofunding-inhouse-rd</id>
+    <link href="https://app.kfas.org.kw/coFunding%20Support%20Form/Form1.aspx" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Kuwait Foundation for the Advancement of Sciences · GCC · deadline rolling. KFAS ERD Program co-funds private sector R&amp;D: (1) feasibility studies 3-6 months; (2) R&amp;D project implementation 6 months to 2 years. For Kuwait-licensed companies (priority to KFAS-contributing shareholding companies). Requires Knowledge Provider partner. Applications to enterprisesupport@kfas.org.kw or in-person.</summary>
+  </entry>
+  <entry>
+    <title>KFAS Private Sector Projects Co-Funding Grant</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/kfas-private-sector-projects</id>
+    <link href="https://apply.kfas.org.kw/FormDetails/Index?Id=f75163e4-b3f6-f011-8406-6045bd6a4103" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Kuwait Foundation for the Advancement of Sciences · Kuwait · deadline rolling. KFAS Private Sector Co-Funding Grant for Kuwait-based private sector entities registered with the Ministry of Commerce and Industry, with a clear R&amp;D or technology development component and ability to co-fund part of the project. Available from 1 January 2026.</summary>
+  </entry>
+  <entry>
+    <title>NCA CyberIC Innovation</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/nca-cyberic-innovation</id>
+    <link href="https://nca.gov.sa/en/innovation-and-investment/cyberic-innovation/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>National Cybersecurity Authority (NCA) · Saudi Arabia · deadline rolling. NCA-NEOM partnership programme to empower cybersecurity innovators to turn ideas into market-ready products, attract investment, and position Saudi Arabia as a cybersecurity innovation hub.</summary>
+  </entry>
+  <entry>
+    <title>QRDI Small Business Innovation Grant (SBIG)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qrdi-small-business-innovation-grant</id>
+    <link href="https://innolight.qrdi.org.qa/opportunities/p/101" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Research, Development and Innovation Council · Qatar · deadline rolling. Phased non-dilutive funding for Qatari SMEs. Phase 1: up to QAR 800K, 6-12 months, TRL&lt;4. Phase 2: up to QAR 2.2M, 12-24 months, TRL 4+. Encourages academia-industry collaboration. Cycle closed; next cycle on Innolight.</summary>
+  </entry>
+  <entry>
+    <title>QRDI Technology Development Grant (TDG)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qrdi-technology-development-grant</id>
+    <link href="https://innolight.qrdi.org.qa/opportunities/p/54" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Research, Development and Innovation Council · Qatar · deadline rolling. Co-funding for Qatari companies developing new products/processes/services. Up to QAR 10M per project over 3 years. Applicants must co-fund. Open to SMEs, MNCs, large local enterprises. Cycle closed; contact tdg@qrdi.org.qa for next cycle.</summary>
+  </entry>
+  <entry>
+    <title>US-Ireland R&amp;D Partnership Programme</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/research-ireland-us-ireland-rd-partnership-programme</id>
+    <link href="https://www.researchireland.ie/funding/us-ireland/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Research Ireland · EU · deadline rolling. Tri-partite projects between the US, the Republic of Ireland and Northern Ireland on seven themes: sensors and sensor networks, nanoscale science and engineering, telecommunications, energy and sustainability, cybersecurity, health, agriculture. The US investigator submits to NSF or NIH, which set the assessment. Awards are EUR 350,000-700,000 for up to 5 years and are accepted on a rolling basis.</summary>
+  </entry>
+</feed>

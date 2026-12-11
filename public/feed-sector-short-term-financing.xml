@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — short-term-financing grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-short-term-financing.xml" rel="self" />
+  <entry>
+    <title>SME Bank Microfinance</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sme-bank-microfinance</id>
+    <link href="https://smebank.gov.sa/en/services/programs/microfinance" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Bank (SME Bank) · Saudi Arabia · deadline rolling. Financing product targeting micro-enterprises to meet their short- and medium-term financing needs, supporting their continuity, growth, and ability to meet operational obligations. For Operations &amp; Growth stage across all activities.</summary>
+  </entry>
+  <entry>
+    <title>SME Bank Revolving Credit Facility Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sme-bank-revolving-credit</id>
+    <link href="https://smebank.gov.sa/en/services/programs/revolving-credit" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Bank (SME Bank) · Saudi Arabia · deadline rolling. Short-term revolving credit facility for SMEs allowing businesses to reuse financing within the approved credit limit after repayment throughout the year. Targets Operations &amp; Growth stage SMEs across all activities. Apply via SME Bank's Financing Gateway at tamweel.smebank.gov.sa.</summary>
+  </entry>
+</feed>

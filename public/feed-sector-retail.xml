@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — retail grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-retail.xml" rel="self" />
+  <entry>
+    <title>Supply Chain Financing for Priority Products</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-situation-room-supply-chain-financing</id>
+    <link href="https://www.qdb.qa/about/news/initiatives/situationroom2026" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank (QDB) · Qatar · deadline rolling. Financing to ensure steady flow of priority goods and products. QDB provides financing for wholesale and retail trade companies in food, healthcare, and ancillary sectors to maintain supply chain continuity. Part of QDB Situation Room activated for regional developments. Eligibility: Qatar-based companies in priority sectors. Contact: situationroom@qdb.qa or +974 4430 0000.</summary>
+  </entry>
+  <entry>
+    <title>Working Capital Stabilization Guarantee Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-situation-room-working-capital-stabilization-guarantee</id>
+    <link href="https://www.qdb.qa/about/news/initiatives/situationroom2026" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank (QDB) · Qatar · deadline rolling. Partial guarantees for wholesale/retail in food, healthcare, ancillary sectors. QDB guarantees partner bank financing for short-term obligations. Part of Situation Room for regional developments. Eligibility: Qatar-based companies/factories in priority sectors. Contact: situationroom@qdb.qa or +974 4430 0000.</summary>
+  </entry>
+</feed>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — Sweden grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sweden.xml" rel="self" />
+  <entry>
+    <title>Innovative Startups 2026</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/se-vinnova-innovative-startups-2026</id>
+    <link href="https://www.vinnova.se/en/calls-for-proposals/innovative-startups/innovative-startups-2026" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Vinnova (Swedish Innovation Agency) · Sweden · deadline 2027-01-12. Vinnova Innovative Startups 2026 for knowledge-intensive startups testing whether an innovative idea has a market. Swedish limited companies up to 10 years old, max 10 employees and SEK 10 million turnover/balance-sheet total; up to SEK 500,000 for projects of up to nine months starting March 2027.</summary>
+  </entry>
+  <entry>
+    <title>European collaborations for sustainable food systems — FutureFoodS call 3</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/se-vinnova-futurefoods-call-3-2027</id>
+    <link href="https://www.vinnova.se/en/calls-for-proposals/partnership-futurefoods/european-collaborations-for-sustainable-2026-03975" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Vinnova (Swedish Innovation Agency) · Sweden · deadline 2027-01-13. Vinnova funding for Swedish participation in FutureFoodS call 3 on sustainable food systems (focus after harvest, from raw materials to eating habits); consortia of at least three partners from three countries, including at least one non-academic Swedish actor. Up to EUR 300,000 per project (EUR 450,000 if a Swedish actor coordinates).</summary>
+  </entry>
+  <entry>
+    <title>5G and automation for operational industrial benefit</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/se-vinnova-5g-automation-industry-2027</id>
+    <link href="https://www.vinnova.se/en/calls-for-proposals/advanced-digitalization-industrial-2024-04161/5g-and-automation-for-operational-2026-02219" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Vinnova (Swedish Innovation Agency) · Sweden · deadline 2027-01-19. Vinnova Advanced Digitalisation call for consortia (at least two parties including one Swedish industrial company) developing, testing and verifying solutions where 5G standalone creates operational benefit in industry. Grants of SEK 3-15 million covering up to 50% of eligible costs; projects run 12-36 months.</summary>
+  </entry>
+  <entry>
+    <title>Efficient product development of cyber-physical systems through advanced digitalisation</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/se-vinnova-cyber-physical-product-development-2027</id>
+    <link href="https://www.vinnova.se/en/calls-for-proposals/advanced-digitalization-industrial-2024-04161/efficient-product-development-of-2026-01892" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Vinnova (Swedish Innovation Agency) · Sweden · deadline 2027-01-19. Vinnova call for industry-driven projects using advanced digitalisation and AI for efficient product development of cyber-physical systems, from requirements to verification and regulatory compliance. Consortia with at least two industrial companies; up to SEK 8 million per project covering max 50% of eligible costs, 12-24 months.</summary>
+  </entry>
+  <entry>
+    <title>European collaboration for cell- and gene therapies in precision medicine (EP PerMed JTC 2027)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/se-vinnova-ep-permed-cell-gene-therapies-2027</id>
+    <link href="https://www.vinnova.se/en/calls-for-proposals/european-partnership-for-personalised-medicine/european-collaboration-for-cell-and-2026-03892" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Vinnova (Swedish Innovation Agency) · Sweden · deadline 2027-01-27. Vinnova funding for Swedish participation in the EP PerMed JTC 2027 call on developing and validating innovative cell and gene therapies; consortia of at least three partners from three countries. Up to SEK 3 million per Swedish participant (SEK 5 million for two), projects up to three years.</summary>
+  </entry>
+  <entry>
+    <title>Innovative solutions of the future in life science</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/se-vinnova-life-science-innovative-solutions-2027</id>
+    <link href="https://www.vinnova.se/en/calls-for-proposals/call-for-proposals-for-initiating-2026-01816/innovative-solutions-of-the-future-in-2026-01895" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Vinnova (Swedish Innovation Agency) · Sweden · deadline 2027-02-09. Vinnova Advanced Life Science call for collaborative projects where companies, academia and healthcare actors develop innovative technologies, products and processes. Up to SEK 3 million per project, max 50% of eligible costs, duration up to 12 months.</summary>
+  </entry>
+  <entry>
+    <title>Chips JU Calls 2026: European collaborative projects in electronic components and systems</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/se-vinnova-chips-ju-ecs-2026</id>
+    <link href="https://www.vinnova.se/en/calls-for-proposals/chips-ju/chips-ju-calls-2026-european-2026-00518" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Vinnova (Swedish Innovation Agency) · Sweden · deadline 2027-03-31. Vinnova co-funding for Swedish companies, universities and research institutes joining European Chips JU collaborative projects in electronic components and systems (e.g. mobility, energy, industrial digitalisation, health). Up to EUR 750,000 per large company/university/institute and EUR 450,000 per SME.</summary>
+  </entry>
+  <entry>
+    <title>EUREKA CELTIC-NEXT calls 2027: ICT projects</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/se-vinnova-eureka-celtic-next-ict-2027</id>
+    <link href="https://www.vinnova.se/en/calls-for-proposals/eureka-cluster-financing/eureka-celtic-next-information-and-2026-04273" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Vinnova (Swedish Innovation Agency) · Sweden · deadline 2027-04-23. Vinnova co-funding for Swedish partners in CELTIC-NEXT international ICT projects (digital security, AI, 5G/6G, IoT) with at least two organisations from at least two EUREKA countries and at least one Swedish SME. Up to SEK 15 million per project; Vinnova covers max 50% of eligible costs.</summary>
+  </entry>
+</feed>

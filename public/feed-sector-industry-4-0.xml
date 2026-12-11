@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — industry 4.0 grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-industry-4-0.xml" rel="self" />
+  <entry>
+    <title>Future Factories Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/mim-future-factories-program</id>
+    <link href="https://future-factories.mim.gov.sa/en" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Ministry of Industry and Mineral Resources (MIM) · Saudi Arabia · deadline rolling. National programme to transform 4,000 factories with Industry 4.0 and Operational Excellence. Uses SIRI to assess maturity, target SIRI Level 2+. Open to all licensed factories. Provides consulting, assessment, roadmaps, training via digital capability centres, and incentive access (incl. digital grants) for achievers. Free SIRI assessment and roadmap.</summary>
+  </entry>
+  <entry>
+    <title>Tanafusiya Accelerator Track — Industry 4.0 &amp; Energy Efficiency Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/mim-tanafusiya-accelerator</id>
+    <link href="https://www.mim.gov.sa/en/initiatives-programs/industrial-sector-initiatives/industrial-sector-support-initiative/Promising-Factories-Initiative" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Ministry of Industry and Mineral Resources (MIM) / Saudi Industrial Development Fund (SIDF) · Saudi Arabia · deadline rolling. Financing for brownfield factories adopting automation, digitization, energy efficiency (Industry 4.0). Up to 75% of cost, grace period to 24 months, tenor min 7 years. Requires: active licensed factory, proven tech, feasibility, SIDF Tanafusiya loan, apply via ministry platform. Targets competitiveness via smart machine systems. Must implement within initiative period.</summary>
+  </entry>
+</feed>

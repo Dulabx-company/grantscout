@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — industry grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-industry.xml" rel="self" />
+  <entry>
+    <title>5G and automation for operational industrial benefit</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/se-vinnova-5g-automation-industry-2027</id>
+    <link href="https://www.vinnova.se/en/calls-for-proposals/advanced-digitalization-industrial-2024-04161/5g-and-automation-for-operational-2026-02219" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Vinnova (Swedish Innovation Agency) · Sweden · deadline 2027-01-19. Vinnova Advanced Digitalisation call for consortia (at least two parties including one Swedish industrial company) developing, testing and verifying solutions where 5G standalone creates operational benefit in industry. Grants of SEK 3-15 million covering up to 50% of eligible costs; projects run 12-36 months.</summary>
+  </entry>
+  <entry>
+    <title>Efficient product development of cyber-physical systems through advanced digitalisation</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/se-vinnova-cyber-physical-product-development-2027</id>
+    <link href="https://www.vinnova.se/en/calls-for-proposals/advanced-digitalization-industrial-2024-04161/efficient-product-development-of-2026-01892" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Vinnova (Swedish Innovation Agency) · Sweden · deadline 2027-01-19. Vinnova call for industry-driven projects using advanced digitalisation and AI for efficient product development of cyber-physical systems, from requirements to verification and regulatory compliance. Consortia with at least two industrial companies; up to SEK 8 million per project covering max 50% of eligible costs, 12-24 months.</summary>
+  </entry>
+  <entry>
+    <title>Industry Fellowship Programme</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/research-ireland-industry-fellowship-programme</id>
+    <link href="https://www.researchireland.ie/funding/industry-fellowship/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Research Ireland · EU · deadline rolling. Researchers (faculty staff, postdoctoral researchers, late-stage PhD candidates) undertake a fellowship inside a company on a co-developed research project, backed by an Irish research body and an eligible for-profit industry partner. Fellowships last 1-12 months full time or up to 24 months part time; assessments are rolling from 31 March 2027.</summary>
+  </entry>
+  <entry>
+    <title>Oman Future Fund</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-future-fund</id>
+    <link href="https://www.futurefund.om/FutureFund/Home" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Oman Investment Authority · Oman · deadline rolling. OIA's Future Fund Oman (Jan 2024): 2B OMR over 5 years. Targets 8 sectors: tourism, industry, green energy, ICT, ports/logistics, mining, fisheries, agriculture. 90% to projects, 10% to SMEs (7%) and startups (3%). Up to OMR 100M/project, max 40% equity. Managed by Tanmia, ITHCA, Omantel, Cyfr Capital. Apply via futurefund.om; review up to 3 months.</summary>
+  </entry>
+  <entry>
+    <title>SMEDA Second Financing Program - Industrial and Service Projects</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/smeda-industrial-service-financing</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=1" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Financing for industrial projects, manufacturing, service, franchising, mining, logistics, tourism and agricultural/fisheries projects. Up to OMR 250,000 with a 2% administrative fee; the committee may require up to 10% of investment cost from the applicant. Omani nationals aged 18-55 who complete the Authority training may apply via the Oman Development Bank.</summary>
+  </entry>
+</feed>

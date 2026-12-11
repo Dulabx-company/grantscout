@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — youth grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-youth.xml" rel="self" />
+  <entry>
+    <title>KISR Student Training Programs (Spring and Summer)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/kisr-student-training-programs</id>
+    <link href="https://www.kisr.edu.kw/en/careers-training/student-programs/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Kuwait Institute for Scientific Research · Kuwait · deadline rolling. KISR's student training programs cover school and college students: a two-week spring program for 8th and 9th grade students in an area such as water resources, environment and energy conservation, and a five-week summer program for high school, technical college and university students, using KISR's laboratories. KISR's page lists no application deadline. Contact: sstp@kisr.edu.kw.</summary>
+  </entry>
+  <entry>
+    <title>RAK SME — Saud bin Saqr Establishment for Youth Enterprise Development</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/rak-sme</id>
+    <link href="https://raksme.ae/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Government of Ras Al Khaimah · UAE · deadline rolling. Established by Emiri decree to nurture youth entrepreneurship in Ras Al Khaimah. Provides incubator services, business consultancy, training workshops, industrial and commercial land allocations, membership networking, and government procurement channel access for Emirati entrepreneurs aged 18+ with viable business ideas.</summary>
+  </entry>
+  <entry>
+    <title>SDB Entrepreneurs Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sdb-entrepreneurs-financing</id>
+    <link href="https://www.sdb.gov.sa/en/facilities-financing/financing-entrepreneurs" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Social Development Bank (SDB) · Saudi Arabia · deadline rolling. Long-term electronic financing for entrepreneurship projects and startups, supporting assets and operational costs. Amount SAR 50,000 to 500,000, repayment up to 9 years (108 months), grace period up to 12 months, scheduled monthly repayment. Administrative fees 9%, annual service fees 2%.</summary>
+  </entry>
+  <entry>
+    <title>Taziz Programme for SME Development — Ajman</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/taziz-ajman-sme</id>
+    <link href="https://www.ajmanded.ae/en/why-ajman/sme-programs/taziz-program" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Ajman Department of Economic Development · UAE · deadline rolling. Law No. 1 of 2020 establishing a supportive environment for young entrepreneurs and SMEs in Ajman. Members get 5-year exemption from local fees, 10% priority allocation of government contracts, feasibility study support, training, and access to advisory services. Open to citizens with project ideas or existing projects under 3 years old in Ajman.</summary>
+  </entry>
+</feed>

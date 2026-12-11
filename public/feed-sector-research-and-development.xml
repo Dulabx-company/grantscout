@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — research-and-development grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-research-and-development.xml" rel="self" />
+  <entry>
+    <title>UK-Singapore CRD 2026</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/innovate-uk-uk-singapore-crd-2026</id>
+    <link href="https://www.ukri.org/opportunity/uk-singapore-crd-2026/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>[urgent] Innovate UK · EU · deadline 2026-12-16. UK registered businesses can apply for a share of up to £3 million to develop innovative proposals with Singapore. UK and Singapore collaborations only: the UK lead must be a UK registered business of any size and must collaborate with a separate, non-linked Singapore registered business applying under the equivalent Enterprise Singapore programme. Deadline 16 December 2026.</summary>
+  </entry>
+  <entry>
+    <title>Innovation Hub Wolooj - R&amp;D Programme</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/cbk-wolooj-innovation-hub</id>
+    <link href="https://www.cbk.gov.kw/en/legislation-and-regulation/innovation-hub/overview" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Central Bank of Kuwait · Kuwait · deadline rolling. The CBK's Innovation Hub Wolooj drives innovation in AI, digitalization, information security, FinTech, and SupTech/RegTech, and accepts two types of requests: forward-looking R&amp;D research and testing of products/services ready for the banking sector. It provides resources and a testing environment for the innovation ecosystem. No application deadline is listed.</summary>
+  </entry>
+  <entry>
+    <title>Innovation Partnership Programme</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/enterprise-ireland-innovation-partnership-programme</id>
+    <link href="https://www.enterprise-ireland.com/en/supports/innovation-partnership-programme" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Enterprise Ireland · EU · deadline rolling. Manufacturing or internationally traded services companies based in Ireland collaborate with Irish research institutes on new or improved products, processes or services. Up to 80% of research costs, with up to 100% capital funding for large equipment. Outline proposals can be submitted at any time; the company must contribute at least 20% cash.</summary>
+  </entry>
+</feed>

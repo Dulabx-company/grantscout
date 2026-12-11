@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — liquidity grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-liquidity.xml" rel="self" />
+  <entry>
+    <title>SDB Short-term Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sdb-short-term-financing</id>
+    <link href="https://www.sdb.gov.sa/en/facilities-financing/liquidity-financing-short-term" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Social Development Bank (SDB) · Saudi Arabia · deadline rolling. Urgent digital financing for micro-enterprises in Saudi Arabia, entirely online with no branch visits. Amount up to SAR 500,000 for businesses with annual sales not exceeding SAR 40 million, repayment up to 18 months in one disbursement, monthly repayment. Administrative fees 10%, 3.5% annual service fee from year two if term exceeds 12 months.</summary>
+  </entry>
+  <entry>
+    <title>SME Bank NBFI Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sme-bank-nbfi-program</id>
+    <link href="https://www.smebank.gov.sa/en/services/programs/nbfi-program" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Bank (SME Bank) · Saudi Arabia · deadline rolling. SME Bank collaborates with a partner financing company to provide cash liquidity, increasing its capacity and number of loans to micro, small and medium enterprises while reducing financing costs. Payment period up to 3 years, maximum financing limit 15,000,000.</summary>
+  </entry>
+</feed>

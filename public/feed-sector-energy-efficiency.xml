@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — energy-efficiency grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-energy-efficiency.xml" rel="self" />
+  <entry>
+    <title>AI Hardware: Increasing Energy Efficiency — Strand 2</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/innovate-uk-ai-hardware-energy-efficiency-strand2</id>
+    <link href="https://www.ukri.org/opportunity/ai-hardware-increasing-energy-efficiency-strand-2/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Innovate UK · EU · deadline 2027-01-20. Open to UK startups, spin-outs, universities and SMEs. Single applicants or consortia with at least one UK SME. Clear commercialisation plan required. Deadline 20 Jan 2027.</summary>
+  </entry>
+  <entry>
+    <title>Increasing energy efficiency of AI systems strand one</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/innovate-uk-increasing-energy-efficiency-of-ai-systems-strand-one</id>
+    <link href="https://www.ukri.org/opportunity/increasing-energy-efficiency-of-ai-systems-strand-one/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Innovate UK · EU · deadline 2027-01-20. Open to startups, spin-outs, universities and UK registered SMEs, from a £32 million fund. Project grant requests must be between £100,000 and £500,000 for phase one feasibility studies in financial year 2027 and 2028, with progression to phase two prototyping up to £3 million. Deadline 20 January 2027.</summary>
+  </entry>
+  <entry>
+    <title>SIDF Tanafusiya Programme — Factory Digitalisation &amp; Energy Efficiency</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sidf-tanafusiya</id>
+    <link href="https://www.sidf.gov.sa/en/FinancialSolutions/Incentive-Programs/Tanafusiya" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Saudi Industrial Development Fund (SIDF) · Saudi Arabia · deadline rolling. Financing for existing factories adopting digital transformation or energy efficiency projects. Two tracks: energy efficiency (auditing and management systems) and Industry 4.0 digitization. Repayment ≥7 years, grace up to 24 months, fast-track within 8 weeks. Requires audited financials for past 3 years.</summary>
+  </entry>
+</feed>

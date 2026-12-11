@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — mining grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-mining.xml" rel="self" />
+  <entry>
+    <title>RAMP 2026: First transnational call of the European Raw Materials Partnership</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/anr-ramp-2026</id>
+    <link href="https://anr.fr/fr/detail/call/premier-appel-a-projets-transnational-du-partenariat-europeen-sur-les-matieres-premieres-ramp-ap/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Agence nationale de la recherche (ANR) and CNRTEC New Caledonia, European Partnership RAMP · EU · deadline 2027-02-15. First joint call of the European Raw Materials Partnership (RAMP): transnational R&amp;I projects across the whole value chain, from mine to recycling, for green and digital transitions. 40 funding agencies from 27 countries; national and regional commitments over EUR 40 million. Six thematic modules. Pre-proposals by 22/09/2026; full proposals by 15/02/2027.</summary>
+  </entry>
+  <entry>
+    <title>Oman Future Fund</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-future-fund</id>
+    <link href="https://www.futurefund.om/FutureFund/Home" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Oman Investment Authority · Oman · deadline rolling. OIA's Future Fund Oman (Jan 2024): 2B OMR over 5 years. Targets 8 sectors: tourism, industry, green energy, ICT, ports/logistics, mining, fisheries, agriculture. 90% to projects, 10% to SMEs (7%) and startups (3%). Up to OMR 100M/project, max 40% equity. Managed by Tanmia, ITHCA, Omantel, Cyfr Capital. Apply via futurefund.om; review up to 3 months.</summary>
+  </entry>
+  <entry>
+    <title>SMEDA Second Financing Program - Industrial and Service Projects</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/smeda-industrial-service-financing</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=1" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Financing for industrial projects, manufacturing, service, franchising, mining, logistics, tourism and agricultural/fisheries projects. Up to OMR 250,000 with a 2% administrative fee; the committee may require up to 10% of investment cost from the applicant. Omani nationals aged 18-55 who complete the Authority training may apply via the Oman Development Bank.</summary>
+  </entry>
+</feed>

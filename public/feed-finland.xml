@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — Finland grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-finland.xml" rel="self" />
+  <entry>
+    <title>Eureka SMART Call 2026</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/fi-business-finland-eureka-smart-2026</id>
+    <link href="https://www.businessfinland.fi/en/services/funding/calls/2026/eureka-smart-call-2026/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Business Finland · Finland · deadline 2027-01-26. Business Finland Eureka SMART Call 2026, an industry-driven Eureka Cluster promoting advanced manufacturing technologies through international consortia. Companies and research organisations may participate; Business Finland may fund joint Co-Innovation applications. Project Outline deadline 26 January 2027 on the SMART timetable.</summary>
+  </entry>
+  <entry>
+    <title>R&amp;D Funding Call for Creative Industries</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/fi-business-finland-creative-industries-rd-2026</id>
+    <link href="https://www.businessfinland.fi/en/services/funding/calls/2026/rd-funding-call-for-creative-industries-and-companies-that-utilize-creative-know-how/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Business Finland · Finland · deadline 2027-03-01. Business Finland R&amp;D funding call for creative industries and companies that utilise creative know-how, allocating EUR 9 million to accelerate growth and renewal of Finland's creative economy through research and development. The call runs 30 November 2026 to 1 March 2027.</summary>
+  </entry>
+  <entry>
+    <title>Xecs Quantum Call 2026</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/fi-business-finland-xecs-quantum-2026</id>
+    <link href="https://www.businessfinland.fi/en/services/funding/calls/2026/xecs-quantum-call-2026/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Business Finland · Finland · deadline 2027-03-05. Business Finland Xecs Quantum Call 2026 supporting collaborative research and development projects that accelerate industrialisation and commercialisation of quantum technologies through international collaboration. Application period 23 June 2026 to 5 March 2027; national applications to Business Finland by 19 March 2027.</summary>
+  </entry>
+  <entry>
+    <title>Energy Aid</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/fi-business-finland-energy-aid</id>
+    <link href="https://www.businessfinland.fi/en/services/funding/funding-services/energy-aid/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Business Finland · Finland · deadline rolling. Business Finland Energy Aid continuous call for companies and organisations of all sizes supporting investment and audit projects carried out in Finland that improve energy efficiency and savings or promote renewable energy through new technology. No fixed application deadline is listed on the page.</summary>
+  </entry>
+</feed>

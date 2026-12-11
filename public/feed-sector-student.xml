@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — student grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-student.xml" rel="self" />
+  <entry>
+    <title>University Startup Accelerator Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/monshaat-university-startup-accelerator</id>
+    <link href="https://www.monshaat.gov.sa/en/node/13973" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Monsha'at (Small and Medium Enterprises General Authority) · Saudi Arabia · deadline rolling. Acceleration for students, recent grads (within 2 yrs), and university staff to build investment-ready startups. With universities in Riyadh, Jeddah, Abha. 3-month in-person + 3-month virtual. Grants, workshops, mentoring, legal/accounting/marketing consulting, workspace, investor connections. Free.</summary>
+  </entry>
+  <entry>
+    <title>University Startup Capacity Development Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/monshaat-university-startup-capacity-development</id>
+    <link href="https://www.monshaat.gov.sa/en/node/12574" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Monsha'at (Small and Medium Enterprises General Authority) · Saudi Arabia · deadline rolling. National incubation for students/recent grads (within 2 yrs) to turn projects into startups. Three incubators in Riyadh, Al-Qassim, Al-Ahsa. 6-month incubation with workshops, mentoring, legal/accounting/marketing services, workspace, licensing support, investor networking. Targets early-stage tech-driven projects with initial business model. Free.</summary>
+  </entry>
+</feed>

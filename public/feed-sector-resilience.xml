@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — resilience grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-resilience.xml" rel="self" />
+  <entry>
+    <title>Entrepreneurs Resilience Fund (Sheraa)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/entrepreneurs-resilience-fund</id>
+    <link href="https://www.sheraa.ae/erf" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Sharjah Entrepreneurship Center (Sheraa) · UAE · deadline rolling. AED 5 million equity-free fund delivering non-dilutive grants plus in-kind advisory and marketing support to UAE startups and SMEs operating in sectors critical to national resilience (manufacturing, food security, healthcare, logistics). Minimum one year of operations required. Priority to Sheraa portfolio companies and Sharjah-licensed businesses.</summary>
+  </entry>
+  <entry>
+    <title>SMEDA Emergency Financing for SMEs</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/smeda-emergency-financing</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=7" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. The Authority's eighth financing program provides rapid financial support to SMEs during emergencies such as natural disasters, economic crises, pandemics or agricultural and water crises, to mitigate the economic impact of unforeseen events and keep the enterprise operating.</summary>
+  </entry>
+</feed>

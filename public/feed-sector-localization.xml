@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — localization grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-localization.xml" rel="self" />
+  <entry>
+    <title>First Financing Program — In-Country Value (ICV)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/smea-first-financing-icv</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=0" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. SMEDA First Financing Program (ICV) supports business opportunities through strategic partnerships with private sector institutions/companies, fostering SME growth. Facilitates industry localization by enabling SMEs to provide essential services and production-related goods while strengthening market presence. Apply via Oman Development Bank website. Part of SMEDA's 10 financing programmes.</summary>
+  </entry>
+  <entry>
+    <title>MIM Standard Incentive Grants</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/mim-standard-incentive-grants</id>
+    <link href="https://industry.sa/en/services/standard_incentive" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Ministry of Industry and Mineral Resources (MIM) · Saudi Arabia · deadline rolling. Non-repayable grants up to SAR 50M/project (max 35% of costs) for manufacturing products with no local production. Split 50% construction, 50% production. Min 25% equity. Via Senaei platform. SAR 10B allocated. Phase 1: chemicals, automotive, machinery. 12-week service. Localizes value chains, boosts non-oil exports.</summary>
+  </entry>
+  <entry>
+    <title>SIDF Tawteen Programme — Supply Chain Localization Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sidf-tawteen</id>
+    <link href="https://www.sidf.gov.sa/en/FinancialSolutions/Incentive-Programs/Tawteen" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Saudi Industrial Development Fund (SIDF) · Saudi Arabia · deadline rolling. Preferential financing for SMEs that supply major Saudi partner companies (Aramco/IKTVA, SABIC/Nusaned, Ma'aden, STC/Rawafed, SEC/Bena). Replaces imported products with locally manufactured alternatives. Repayment period of no less than 7 years; grace period up to 24 months. Fast-track assessment for projects with a purchase agreement from a partner entity. Source: SIDF Tawteen programme page.</summary>
+  </entry>
+</feed>

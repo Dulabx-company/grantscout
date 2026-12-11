@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — commercialization grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-commercialization.xml" rel="self" />
+  <entry>
+    <title>KFAS Applied Research Grants</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/kuwait-kfas-applied-research-grants</id>
+    <link href="https://www.kfas.org.kw/research/grants/Applied-Research-Grants" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>[urgent] Kuwait Foundation for the Advancement of Sciences · GCC · deadline 2026-12-15. KFAS grants for Applied Research Proposals creating practical solutions for specific end-users through innovation in practice, products, or procedures. Outcomes may lead to commercialization, patents, or policies. Open to Research/Higher Education, Public/Governmental, and Not-for-Profit sectors. Applications via KFAS Research Grants Management System. 2026 call: 15 Sep to 15 Dec 2026.</summary>
+  </entry>
+  <entry>
+    <title>Graduation Project to Startup Transformation Program (Upgrade)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/ria-upgrade-program</id>
+    <link href="https://orp.moheri.gov.om/section/innovation?id=upgradeprogram" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Research and Innovation Authority (RIA) · Oman · deadline rolling. RIA Upgrade Program transforms final-year undergraduate graduation projects into innovation-based emerging companies. Provides financial, advisory, and technical support from programme partners. Targets students in higher education institutions. Includes submission process for project evaluation. Aims to build sustainable, innovation-driven startups from academic research outputs.</summary>
+  </entry>
+  <entry>
+    <title>QRDI Small Business Innovation Grant (SBIG)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qrdi-small-business-innovation-grant</id>
+    <link href="https://innolight.qrdi.org.qa/opportunities/p/101" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Research, Development and Innovation Council · Qatar · deadline rolling. Phased non-dilutive funding for Qatari SMEs. Phase 1: up to QAR 800K, 6-12 months, TRL&lt;4. Phase 2: up to QAR 2.2M, 12-24 months, TRL 4+. Encourages academia-industry collaboration. Cycle closed; next cycle on Innolight.</summary>
+  </entry>
+  <entry>
+    <title>VentureOne — ATRC Technology Commercialization</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/ventureone-atrc</id>
+    <link href="https://www.ventureone.ae/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Advanced Technology Research Council (ATRC) · UAE · deadline rolling. VentureOne is the commercialisation arm of Abu Dhabi's Advanced Technology Research Council. It partners with the Technology Innovation Institute (TII) to launch deep-tech ventures from lab research to market, covering AI, food-tech, and other advanced domains. Supports ventures through early and growth stages with industry and government partnerships.</summary>
+  </entry>
+</feed>

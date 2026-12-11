@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — quantum-technologies grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-quantum-technologies.xml" rel="self" />
+  <entry>
+    <title>Innovation Impact Challenge QDNL</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/nl-rvo-innovation-impact-challenge-qdnl</id>
+    <link href="https://english.rvo.nl/subsidies-financing/innovation-impact-challenge/qdnl" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Netherlands Enterprise Agency (RVO), Netherlands · EU · deadline 2027-01-25. Innovation Impact Challenge QDNL: quantum computing and simulation, communication and networks, or sensing applied to water, energy, physical or digital infrastructure. Phase 1 feasibility studies up to EUR 200,000 (CAT budgets EUR 600,000 / 800,000 / 600,000); Phase 2 up to EUR 1.5M per project. Proposals from 9 November 2026 to 25 January 2027.</summary>
+  </entry>
+  <entry>
+    <title>TechBridge UK Call 2026: Quantum Technologies</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/nl-rvo-techbridge-uk-quantum-2026</id>
+    <link href="https://english.rvo.nl/subsidies-financing/techbridge/uk-call-2026-quantum-technologies" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Netherlands Enterprise Agency (RVO), Netherlands · EU · deadline 2027-02-09. TechBridge UK call 2026: Dutch-UK collaboration to develop, prototype and test second-generation quantum technology for civil applications, maximum 24 months, at least one Dutch and one UK company, no party or country over 70% of costs. Dutch budget EUR 1.2M, maximum EUR 300,000 per Dutch consortium; applications 2 November 2026 to 9 February 2027.</summary>
+  </entry>
+  <entry>
+    <title>Grand Solutions 2027 (Phase 1): Quantum Technologies</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/dk-innofond-grand-solutions-quantum-2027</id>
+    <link href="https://danmarksinnovationsfond.dk/en/calls/grand-solutions-2027-phase-1-quantum-technologies/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Innovation Fund Denmark · Denmark · deadline 2027-03-02. Grand Solutions 2027 phase 1 on quantum technologies: a two-phase Innovation Fund Denmark call where phase 1 is a Letter of Interest submitted in e-grant. E-grant opens for Letters of Interest on 18 December 2026 and the phase 1 deadline is 2 March 2027.</summary>
+  </entry>
+  <entry>
+    <title>Chips JU – Quantum Chips Design</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/dk-innofond-chips-ju-quantum-chips-design</id>
+    <link href="https://danmarksinnovationsfond.dk/en/calls/chips-ju-quantum-chips-design/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Innovation Fund Denmark · Denmark · deadline 2027-03-31. Chips JU Quantum Chips Design call to establish a coordinated pan-European quantum design community and enable efficient design, simulation and verification of quantum chips via the European cloud-based semiconductor design platform. Opened 1 December 2026; application deadline 31 March 2027.</summary>
+  </entry>
+  <entry>
+    <title>Chips JU – Quantum Chips Enabling Technologies</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/dk-innofond-chips-ju-quantum-chips-enabling</id>
+    <link href="https://danmarksinnovationsfond.dk/en/calls/chips-ju-quantum-chips-enabling-technologies/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Innovation Fund Denmark · Denmark · deadline 2027-03-31. Chips JU Quantum Chips Enabling Technologies call covering electronics, cryogenics, packaging and interfacing subsystems that support quantum chip platforms. Opened 1 December 2026; application deadline 31 March 2027.</summary>
+  </entry>
+</feed>

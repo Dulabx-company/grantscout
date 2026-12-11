@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — logistics grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-logistics.xml" rel="self" />
+  <entry>
+    <title>Entrepreneurs Resilience Fund (Sheraa)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/entrepreneurs-resilience-fund</id>
+    <link href="https://www.sheraa.ae/erf" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Sharjah Entrepreneurship Center (Sheraa) · UAE · deadline rolling. AED 5 million equity-free fund delivering non-dilutive grants plus in-kind advisory and marketing support to UAE startups and SMEs operating in sectors critical to national resilience (manufacturing, food security, healthcare, logistics). Minimum one year of operations required. Priority to Sheraa portfolio companies and Sharjah-licensed businesses.</summary>
+  </entry>
+  <entry>
+    <title>Logistics Support Program for Imports</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-situation-room-logistics-support-imports</id>
+    <link href="https://www.qdb.qa/about/news/initiatives/situationroom2026" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank (QDB) · Qatar · deadline rolling. Financial assistance to offset rising shipping and transportation costs for factories in priority sectors (food, healthcare, ancillary industries) importing relevant materials. Dedicated programme under QDB Situation Room activated for regional developments. Eligibility: Qatar-based factories in priority sectors. Contact: situationroom@qdb.qa or +974 4430 0000.</summary>
+  </entry>
+  <entry>
+    <title>QDB Direct Financing and Advisory</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-direct-financing</id>
+    <link href="https://www.qdb.qa/Financing-And-Funding/Direct-Financing" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. QDB provides direct financing (up to 60% of project cost), advisory bundles, and programme-specific grants including the Go Digital transformation grant, M&amp;A sell-side advisory grant, trademark registration grant (Oqood), and certification export grant. Also runs the Reyada portal integrating enterprise development and training services.</summary>
+  </entry>
+  <entry>
+    <title>Second Financing Program - Industrial and Service Projects</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-sme-second-financing-industrial-service</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=1" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Riyada Second Financing Program backs industrial, manufacturing, service, franchising, mining, logistics, tourism and agricultural and fisheries projects for new and existing SMEs. Financing limit up to OMR 250,000. Applications are submitted via the Oman Development Bank website.</summary>
+  </entry>
+</feed>

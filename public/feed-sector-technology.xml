@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — technology grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-technology.xml" rel="self" />
+  <entry>
+    <title>Innovation Credit (Innovatiekrediet)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/nl-rvo-innovation-credit</id>
+    <link href="https://english.rvo.nl/subsidies-financing/innovation-credit" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Netherlands Enterprise Agency (RVO), Netherlands · EU · deadline 2026-12-31. RVO Innovation Credit for companies developing a new product, process or service, or a drug/device clinically: up to 50% with collaboration (45% for small firms alone), and at least 55% of project costs from other sources. EUR 50M budget for 2026 (EUR 10M clinical, EUR 10M technical, EUR 30M both); applications run 1 January to 31 December 2026.</summary>
+  </entry>
+  <entry>
+    <title>Innovative Startups 2026</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sv-vinnova-innovative-startups-2026</id>
+    <link href="https://www.vinnova.se/en/calls-for-proposals/innovative-startups/innovative-startups-2026" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Vinnova · EU · deadline 2027-01-12. Vinnova Innovative Startups 2026 for knowledge-intensive start-ups with international potential: up to SEK 500,000 for young Swedish limited companies to test a market-ready innovative idea. Closes 12 January 2027.</summary>
+  </entry>
+  <entry>
+    <title>TechBridge Germany Call 2026: Next-Generation Battery Technologies and Manufacturing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/nl-rvo-techbridge-germany-battery-2026</id>
+    <link href="https://english.rvo.nl/subsidies-financing/techbridge/germany-call-2026-battery-technologies-manufacturing" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Netherlands Enterprise Agency (RVO), Netherlands · EU · deadline 2027-01-19. TechBridge Germany call 2026: Dutch-German R&amp;D collaboration to develop, prototype and test sustainable battery technologies, civil applications, maximum 36 months, at least one Dutch and one German company, no partner or country over 70% of costs. Dutch budget EUR 2M, maximum EUR 2M per Dutch consortium; applications 1 October 2026 to 19 January 2027.</summary>
+  </entry>
+  <entry>
+    <title>Eureka SMART Call 2026</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/fi-business-finland-eureka-smart-2026</id>
+    <link href="https://www.businessfinland.fi/en/services/funding/calls/2026/eureka-smart-call-2026/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Business Finland · Finland · deadline 2027-01-26. Business Finland Eureka SMART Call 2026, an industry-driven Eureka Cluster promoting advanced manufacturing technologies through international consortia. Companies and research organisations may participate; Business Finland may fund joint Co-Innovation applications. Project Outline deadline 26 January 2027 on the SMART timetable.</summary>
+  </entry>
+  <entry>
+    <title>Xecs Quantum Call 2026</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/fi-business-finland-xecs-quantum-2026</id>
+    <link href="https://www.businessfinland.fi/en/services/funding/calls/2026/xecs-quantum-call-2026/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Business Finland · Finland · deadline 2027-03-05. Business Finland Xecs Quantum Call 2026 supporting collaborative research and development projects that accelerate industrialisation and commercialisation of quantum technologies through international collaboration. Application period 23 June 2026 to 5 March 2027; national applications to Business Finland by 19 March 2027.</summary>
+  </entry>
+  <entry>
+    <title>Innovation Fund Denmark open calls 2027</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/dk-innofond-find-funding-calls-2027</id>
+    <link href="https://danmarksinnovationsfond.dk/en/find-funding/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Innovation Fund Denmark · Denmark · deadline 2027-03-31. Innovation Fund Denmark current and upcoming calls including Chips JU chip design support for SMEs closing 12 January 2027, the THCS health workforce call closing 21 January 2027, NordForsk Womens Health closing 2 March 2027, and Chips JU quantum chips design closing 31 March 2027. Confirm each call on the official page.</summary>
+  </entry>
+  <entry>
+    <title>NWO Open Technology Programme 2027</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/nwo-open-technology-programme-2027</id>
+    <link href="https://www.nwo.nl/en/calls/open-technology-programme-2027" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Dutch Research Council (NWO) · EU · deadline 2027-12-10. Applied and technical-scientific research without disciplinary boundaries, run by NWO's Applied and Engineering Sciences domain. Rolling submissions 12 January to 10 December 2027 (14:00 CET) from Dutch universities and KNAW/NWO institutes. Up to EUR 950,000 per project (EUR 1,050,000 with investments over EUR 150,000), 3-6 years, co-funding of at least 10 per cent. Call budget EUR 25.9M.</summary>
+  </entry>
+  <entry>
+    <title>CDTI Cervera technology-transfer R&amp;D projects</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/es-cdti-cervera</id>
+    <link href="https://www.cdti.es/ayudas/proyectos-de-id-de-transferencia-tecnologica-cervera-0" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>CDTI (Centro para el Desarrollo Tecnológico y la Innovación), Spain · EU · deadline rolling. Partially repayable R&amp;D loans for SMEs and mid-cap companies that contract R&amp;D to knowledge centres in 11 priority Cervera technologies including AI, quantum computing, advanced materials and circular economy. Open year-round; up to 90% of total budget, minimum 175,000 EUR fundable; 33% non-repayable tranche; 10-15 year repayment.</summary>
+  </entry>
+  <entry>
+    <title>CODE Tech Founders Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/code-tech-founders-4</id>
+    <link href="https://mcit.gov.sa/en/code" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Center of Digital Entrepreneurship (CODE) / Ministry of Communications and Information Technology (MCIT) · Saudi Arabia · deadline rolling. Tech Founders scales Saudi tech firms globally via local capacity building, immersion in Silicon Valley/London, and digital support. Run with Founders Factory and Imperial College London: bootcamps, workshops, expert/investor meetings, field visits, conferences. Cohorts of ~20 founders. 7th cohort Jan 2026. Part of The Multiverse. Apply via CODE at mcit.gov.sa/en/code.</summary>
+  </entry>
+  <entry>
+    <title>Digital &amp; Beyond Ventures Platform</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-digital-beyond-ventures</id>
+    <link href="https://www.qdb.qa/about/news/news/digital-and-beyond-ventures" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank (QDB) and Ooredoo · Qatar · deadline rolling. Joint investment platform from Digital &amp; Beyond incubator (2016, 35+ startups, QAR 4M). QDB manages fund/programmes; Ooredoo gives market access. Targets ~10 Qatar advanced-tech startups/year via hackathons, pre-accelerator, accelerator, early-stage investment. Focus: corporate-ready solutions, regional scaling. Signed Feb 2026 at Web Summit Qatar.</summary>
+  </entry>
+  <entry>
+    <title>Dubai Future Accelerators</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/dfa</id>
+    <link href="https://www.dubaifuture.ae/initiatives/future-design-and-acceleration/dubai-future-accelerators/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Dubai Future Foundation · UAE · deadline rolling. Pilot contract + co-working + mentorship programme (no cash grant). Open to global companies solving Dubai government challenges. Application via DFF challenges page.</summary>
+  </entry>
+  <entry>
+    <title>Dubai Future Accelerators</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/dubai-future-accelerators</id>
+    <link href="https://www.dubaifuture.ae/initiatives/future-design-and-acceleration/dubai-future-accelerators/how-it-works/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Dubai Future Foundation · UAE · deadline rolling. 0%-equity programme connecting startups with Dubai government entities to co-create solutions for prespecified public-sector challenges. Selected teams fly to Dubai with fully paid travel and accommodation for a multi-week cohort ending in a pilot deployment. Run by Dubai Future Foundation; challenges open continuously.</summary>
+  </entry>
+  <entry>
+    <title>Dubai SME Innovation Attraction Programme for Startups</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/dubai-sme-innovation-attraction</id>
+    <link href="https://www.moet.gov.ae/en/mohammed-bin-rashid-establishment-for-sme-development-dubai-sme" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Mohammed Bin Rashid Establishment for SME Development (Dubai SME) · UAE · deadline rolling. Dubai SME programme aiming to attract emerging startups in aerospace, information technology, education, energy efficiency, transport and mobility, and health and medicine from around the world seeking to expand to Dubai, with referral via a partnership with Hewlett Packard Enterprise to its HPE Digital Life Garage accelerator.</summary>
+  </entry>
+  <entry>
+    <title>Entrepreneurship Card — Income Tax Reduction/Exemption for Innovation Startups</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/smea-entrepreneurship-card-tax-incentive</id>
+    <link href="https://www.sme.gov.om/startup-forums/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. SMEDA Entrepreneurship Card incentive (first package, May 2025): reduced income tax rate of 3% on annual net profit for establishments with capital ≤ OMR 60,000, revenue ≤ OMR 150,000, ≤ 25 employees. Card holders employing 2+ Omanis &gt;6 months qualify for 0% rate. Permanent incentive. Apply via Tax Authority online system with activity license, exemption application, commercial registration.</summary>
+  </entry>
+  <entry>
+    <title>Hub71 Access Programme</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/hub71-access-programme</id>
+    <link href="https://www.hub71.com/program/access-programme" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Government of Abu Dhabi · UAE · deadline rolling. Abu Dhabi tech ecosystem programme for pre-seed to Series A startups establishing operations in the UAE capital. Selected companies receive AED 250,000 in in-kind incentives plus AED 250,000 cash incentive in exchange for equity via SAFE note over a 12-month programme. Cohort 21 applications currently open with deadline February 2027.</summary>
+  </entry>
+  <entry>
+    <title>Innovative Factories Grants</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/mim-innovative-factories-grants</id>
+    <link href="https://www.mim.gov.sa/en/initiatives-programs/industrial-sector-initiatives/industrial-sector-support-initiative/Innovative-Factories-Promotion-Initiative" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Ministry of Industry and Mineral Resources (MIM) · Saudi Arabia · deadline rolling. Grants up to SAR 2M (max 70% of cost) for industrial R&amp;D and innovation projects at TRL 4–7. For national factories, inventors, entrepreneurs, and joint factory-R&amp;D projects. Requires Saudi nationality/license, implementation plan, financial capacity. 20% upfront; milestone-based payments (min 3). Budget caps: 40% workforce, 75% equipment, 15% travel/training, 15% misc. Apply to iip@mim.gov.sa.</summary>
+  </entry>
+  <entry>
+    <title>Innovative solutions of the future in advanced life science</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sv-vinnova-2026-01816</id>
+    <link href="https://www.vinnova.se/en/calls-for-proposals/call-for-proposals-for-initiating-2026-01816/innovative-solutions-of-the-future-in-2026-01895/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Vinnova · EU · deadline rolling. Apply for funding for collaborative projects where companies, academia and other relevant actors together develop innovative and sustainable technologies, products and processes in life science that meet the needs of the future. Up to SEK 3 million over 12 months.</summary>
+  </entry>
+  <entry>
+    <title>KFAS Research and Innovation Grants</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/kfas</id>
+    <link href="https://www.kfas.org.kw/research/grants" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Kuwait Foundation for the Advancement of Sciences · GCC · deadline rolling. Kuwait Foundation for the Advancement of Sciences grant programmes covering fundamental, applied, policy and young researcher grants, plus research infrastructure. Established in 1976, KFAS is a private non-profit supporting research, training and development in science, technology and innovation.</summary>
+  </entry>
+  <entry>
+    <title>MBRIF Accelerator Programme</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/mbrif-accelerator</id>
+    <link href="https://mbrif.ae/accelerator-2/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Mohammed bin Rashid Innovation Fund (UAE Ministry of Finance) · UAE · deadline rolling. Federal zero-equity accelerator run by the Mohammed bin Rashid Innovation Fund. No fees and no equity taken. Priority sectors include tech, education, clean energy, water, transport, health and space, for startups based in the UAE or building a presence there.</summary>
+  </entry>
+  <entry>
+    <title>MBRIF Guarantee Scheme</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/mbrif-guarantee-scheme</id>
+    <link href="https://mbrif.ae/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>UAE Ministry of Finance · UAE · deadline rolling. Federal UAE guarantee programme providing access to affordable debt finance without equity dilution. The Guarantee Scheme enables innovative companies to obtain bank financing backed by a government guarantee. Zero-fee policy; no equity taken. Separate from the MBRIF Accelerator programme.</summary>
+  </entry>
+  <entry>
+    <title>Mohammed Bin Rashid Innovation Fund</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/mbrif</id>
+    <link href="https://www.mbrif.ae/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>UAE Ministry of Finance · UAE · deadline rolling. Federal UAE programme supporting innovative companies. Check the official site for current eligibility and how to apply.</summary>
+  </entry>
+  <entry>
+    <title>NTDP LendTech Product</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/ntdp-lendtech</id>
+    <link href="https://www.sdb.gov.sa/en/facilities-financing" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>National Technology Development Program (NTDP) / Social Development Bank (SDB) · Saudi Arabia · deadline rolling. LendTech offers concessional loans up to SAR 8.5M for Saudi tech SMEs via SDB/NTDP. Fully online, no branch visits. Terms up to 5 years, competitive rates. Eligibility: HQ in KSA, ≥6 months from CR, no defaults, valid tech certificate. Micro ≤900K, Small ≤2.5M, Medium ≤8.5M. Part of NTDP Funding Wallet with Fuel, Loan Guarantee, Venture Debt.</summary>
+  </entry>
+  <entry>
+    <title>NTDP MVPLab Grant</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/ntdp-mvplab</id>
+    <link href="https://ntdp.mcit.gov.sa/mvplab" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>National Technology Development Program (MCIT) · Saudi Arabia · deadline rolling. Grants of up to SAR 150,000 to entrepreneurs who have completed the MVP stage or have a feasibility study. Includes workspace, mentorship, training and strategic connections. Has supported over 1,179 projects and helped graduates secure more than SAR 250 million in follow-on investment.</summary>
+  </entry>
+  <entry>
+    <title>OTF Wadi Accelerator</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-otf-wadi-accelerator</id>
+    <link href="https://omanstartuphub.om/ecosystem_supporter_companies/otf-wadi-accelerator" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Oman Technology Fund · Oman · deadline rolling. OTF Wadi Accelerator is Oman Technology Fund's acceleration programme offering a 3-month training programme, mentorship and initial funding of USD 100K to 10 startups per batch, plus additional seed funding and business services. Support type listed as Acceleration and Funding on Oman Startup Hub.</summary>
+  </entry>
+  <entry>
+    <title>Oman Research and Innovation Authority Funding</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-ria</id>
+    <link href="https://www.ria.gov.om/section/research" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Oman Research and Innovation Authority · GCC · deadline rolling. Oman's national research and innovation authority. National research grants and innovation funding. Oman Research Portal directs enquiries to the Research and Innovation Authority.</summary>
+  </entry>
+  <entry>
+    <title>Oman Technology Fund (OTF) Techween</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-otf-techween</id>
+    <link href="https://omanstartuphub.om/ecosystem_supporter_companies/otf-techween" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Oman Technology Fund · GCC · deadline rolling. OTF Techween is a 3-month pre-seed fund program offering USD 50K funding to idea-stage ventures. Provides co-working space and 3-month coaching/mentoring program. Accepts 10 startups per batch. Includes training program, mentorship, and Digital Demo Day for showcasing.</summary>
+  </entry>
+  <entry>
+    <title>QDB Go Digital Program and Digital Transformation Grant</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-go-digital-program</id>
+    <link href="https://www.qdb.qa/develop-your-business/advisory-services/go-digital-program" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. QDB Go Digital: digital maturity assessment for Qatar companies, then support path. Low-readiness firms may get the Digital Transformation Grant covering 70% of cost for planning and implementation. Mature firms may get Technology Financing covering 85% of transformation value.</summary>
+  </entry>
+  <entry>
+    <title>QDB Partial Guarantee Investment Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-partial-guarantee-investment-program</id>
+    <link href="https://www.qdb.qa/Financing-And-Funding/Equity-And-Investment/Partial-Guarantee-Program" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. QDB partial guarantee for accredited investors and clubs in Qatar investing in Qatar-based tech SMEs. Max coverage QAR 1.825 million (USD 500,000) per round, up to 50% of the investment or 33% of the round, valid up to 3 years. Annual fee 1% of guaranteed amount.</summary>
+  </entry>
+  <entry>
+    <title>QDB Pre-Accelerator Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-pre-accelerator</id>
+    <link href="https://www.qdb.qa/about/news" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. Eight-week venture-building programme for early-stage startups with an MVP, running Oct–Nov each cycle. Offers up to USD 75,000 investment in exchange for 6% equity. Applications typically close September; next cohort timeline TBA. Covers B2B SaaS, AI, fintech enterprise, supply chain, agritech, edtech and proptech.</summary>
+  </entry>
+  <entry>
+    <title>QDB TechFlow Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-techflow-financing</id>
+    <link href="https://www.qdb.qa/financing-and-funding/direct-financing/techflow-financing" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. Shariah-compliant QDB financing for Qatar IT and Digital Cluster companies: up to 85% of awarded tech contract value covering hardware, software, R&amp;D and digital infrastructure. Tenor up to 8 years with 2 years grace, profit rate up to 5%, secured against contract value.</summary>
+  </entry>
+  <entry>
+    <title>QDB Technology and Digitalization Solution Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-technology-digitalization-financing</id>
+    <link href="https://www.qdb.qa/financing-and-funding/direct-financing/technology-financing" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. Financing for Qatar-based SMEs acquiring technology solutions (hardware, software or data) to digitize operations or upgrade machinery. Up to 85% of total project cost, preferential pricing starting from 0% in year 1, and a tenor of up to 15 years including up to 3 years grace. Eligibility follows a digital readiness assessment.</summary>
+  </entry>
+  <entry>
+    <title>QRDI Small Business Innovation Grant (SBIG)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qrdi-small-business-innovation-grant</id>
+    <link href="https://innolight.qrdi.org.qa/opportunities/p/101" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Research, Development and Innovation Council · Qatar · deadline rolling. Phased non-dilutive funding for Qatari SMEs. Phase 1: up to QAR 800K, 6-12 months, TRL&lt;4. Phase 2: up to QAR 2.2M, 12-24 months, TRL 4+. Encourages academia-industry collaboration. Cycle closed; next cycle on Innolight.</summary>
+  </entry>
+  <entry>
+    <title>QRDI Technology Development Grant (TDG)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qrdi-technology-development-grant</id>
+    <link href="https://innolight.qrdi.org.qa/opportunities/p/54" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Research, Development and Innovation Council · Qatar · deadline rolling. Co-funding for Qatari companies developing new products/processes/services. Up to QAR 10M per project over 3 years. Applicants must co-fund. Open to SMEs, MNCs, large local enterprises. Cycle closed; contact tdg@qrdi.org.qa for next cycle.</summary>
+  </entry>
+  <entry>
+    <title>RDIA National Quantum Computing Hub</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/rdia-national-quantum-hub</id>
+    <link href="https://rdia.gov.sa/en/programs/infrastructure/national-quantum/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Research, Development and Innovation Authority (RDIA) · Saudi Arabia · deadline rolling. National initiative with Aramco to position KSA as a global leader in quantum science and technology, anchored by the National Quantum Alliance announced at LEAP 2025. Focus: quantum R&amp;D, talent development, national quantum labs, and entrepreneurship/venture building with funding incentives and soft-landing for quantum startups.</summary>
+  </entry>
+  <entry>
+    <title>RDIA Saudi Innovation Grants Program (SIGP)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/rdia-sigp</id>
+    <link href="https://rdia.gov.sa" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Research, Development and Innovation Authority · Saudi Arabia · deadline rolling. Innovation grants of up to SAR 4 million per project under the RDIA Saudi Innovation Grants Program. Designed to support technology-driven innovation and applied research with commercial potential in Saudi Arabia. Applications submitted via the SaudiMinds portal.</summary>
+  </entry>
+  <entry>
+    <title>SDB Excellence Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sdb-excellence-financing</id>
+    <link href="https://www.sdb.gov.sa/en/facilities-financing/excellence-financing" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Social Development Bank (SDB) · Saudi Arabia · deadline rolling. Electronic financing up to SAR 4 million for innovative/technical projects with investment cost up to SAR 12 million. Grace period up to 2 years, repayment up to 8 years with monthly installments. Fully digital, no branch visits. Administrative fees 9%, annual service fees 2%. Targets new/promising enterprises (≤3 years old) in invention, innovation, and emerging tech.</summary>
+  </entry>
+  <entry>
+    <title>SMEDA Third Financing Program - Working Capital and Fixed Assets</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/smeda-working-capital-financing</id>
+    <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=2" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Financing for existing SME projects covering raw materials, inventory, salaries, transport, maintenance and fixed asset investment. Target sectors include manufacturing, technology and natural resources. Up to OMR 100,000 with a 2% administrative fee; repayment up to 10 years after a grace period of up to two years.</summary>
+  </entry>
+  <entry>
+    <title>Startup Grant 2</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/no-innovation-norway-startup-grant-2</id>
+    <link href="https://www.innovasjonnorge.no/en/tjeneste/oppstartstilskudd-2" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Innovation Norway · Norway · deadline rolling. Innovation Norway Startup Grant 2 for innovative startups facing a demanding technology development process: up to NOK 1 million, covering up to 50 percent of approved project costs, for companies incorporated less than five years ago. Applications are ongoing; Innovation Norway states the 2026 budget was reduced by 60 percent.</summary>
+  </entry>
+  <entry>
+    <title>Startup Qatar Investment Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-startup-qatar-investment-program</id>
+    <link href="https://startupqatar.qa/en" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Qatar Development Bank (Invest Qatar) · Qatar · deadline rolling. Two-track investment programme for technology startups: START offers up to USD 1.1 million for companies launching in Qatar; GROW offers up to USD 5.5 million for established global startups expanding into Qatar. Released in tranches against milestones across 16 priority sectors. QDB reports QAR 138 million invested in 35+ companies as of 2025.</summary>
+  </entry>
+  <entry>
+    <title>US-Ireland R&amp;D Partnership Programme</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/research-ireland-us-ireland-rd-partnership-programme</id>
+    <link href="https://www.researchireland.ie/funding/us-ireland/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Research Ireland · EU · deadline rolling. Tri-partite projects between the US, the Republic of Ireland and Northern Ireland on seven themes: sensors and sensor networks, nanoscale science and engineering, telecommunications, energy and sustainability, cybersecurity, health, agriculture. The US investigator submits to NSF or NIH, which set the assessment. Awards are EUR 350,000-700,000 for up to 5 years and are accepted on a rolling basis.</summary>
+  </entry>
+  <entry>
+    <title>in5 Innovation Centres</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/in5-innovation-centres</id>
+    <link href="https://infive.ae/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>TECOM Group (Dubai Holding) · UAE · deadline rolling. Dubai enabling platform for startups and entrepreneurs since 2013, with incubation centres for tech in Dubai Internet City, media in Dubai Production City, design in Dubai Design District and science in Dubai Science Park. Offers subsidised business setup, prototyping labs, studios and creative spaces.</summary>
+  </entry>
+</feed>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — postdoctoral grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-10T14:11:32Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-postdoctoral.xml" rel="self" />
+  <entry>
+    <title>KAUST Global Fellowship Program (KGFP)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/kaust-kgfp</id>
+    <link href="https://kgfp.kaust.edu.sa/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>King Abdullah University of Science and Technology (KAUST) · Saudi Arabia · deadline 2027-01-15. Merit-based fellowship for early-career (postdoctoral) researchers at KAUST with up to USD 40,000 per year in research grant funding. Call 2027 two-stage process: Stage 2 full proposals (by invitation) open 15 November to 15 January. Published deadline 15 January 2027.</summary>
+  </entry>
+  <entry>
+    <title>KISR Post-Doctoral Research Program (PDRP)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/kisr-postdoctoral-research</id>
+    <link href="https://www.kisr.edu.kw/en/careers-training/postgraduate-research/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Kuwait Institute for Scientific Research · Kuwait · deadline rolling. KISR's Post-Doctoral Research Program (PDRP) offers newly graduated PhDs in science and engineering a place in scientific research programs at KISR research centers, in fields such as petroleum, energy, water, food resources, and environment that suit their degree. No financial commitment from the participant. Applications go through KISR's Manpower Development Department (mdd@kisr.edu.kw).</summary>
+  </entry>
+  <entry>
+    <title>RDIA/Saudi NIH Postdoctoral Fellowship for Young PhDs (Health &amp; Wellness)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/rdia-research-fellowship-health-wellness</id>
+    <link href="https://rdia.gov.sa/en/programs/infrastructure/research-fellowship/" />
+    <updated>2026-12-10T14:11:32Z</updated>
+    <summary>Research, Development and Innovation Authority (RDIA) and Saudi National Institute of Health (Saudi NIH) · Saudi Arabia · deadline rolling. Postdoctoral fellowship, in collaboration with the US NIH, for Saudi PhDs (degree within the last 5 years, affiliated with a Saudi institution) to conduct research at an NIH lab in the United States. Up to SAR 750,000 per candidate covering stipend, health insurance and relocation, for up to 2 years. Focus: infectious disease, immunology, autoimmunity, antimicrobial resistance.</summary>
+  </entry>
+</feed>
