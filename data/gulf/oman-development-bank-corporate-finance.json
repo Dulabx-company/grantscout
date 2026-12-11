@@ -1,0 +1,11 @@
+{
+  "id": "oman-development-bank-corporate-finance",
+  "title": "Oman Development Bank Corporate Finance",
+  "funder": "Oman Development Bank",
+  "region": "Oman",
+  "sectors": ["corporate", "financing", "industry", "tourism", "logistics", "mining", "agriculture"],
+  "deadline": "rolling",
+  "url": "https://db.om/service/corporate-finance",
+  "summary": "Corporate finance: long-term development loans at 3% for fixed assets and initial working capital, up to OMR 5 million (up to OMR 7.5 million for in-country-value projects), financing 80% of total project cost, terms up to 15 years including grace. Sectors include industry, tourism, logistics, mining, agriculture, health, education and IT.",
+  "source": "curated"
+}

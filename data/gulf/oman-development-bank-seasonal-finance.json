@@ -1,0 +1,11 @@
+{
+  "id": "oman-development-bank-seasonal-finance",
+  "title": "Oman Development Bank Seasonal (Mawsami) Agricultural Finance",
+  "funder": "Oman Development Bank",
+  "region": "Oman",
+  "sectors": ["agriculture", "seasonal-loans", "vegetables", "farming"],
+  "deadline": "rolling",
+  "url": "https://db.om/service/seasonal-loan",
+  "summary": "Mawsami seasonal agricultural finance: short-term loans for a vegetable growing cycle, up to OMR 50,000 per crop, financing 70% of total cost at a subsidized interest rate not exceeding 3%, repaid in two instalments within 9 months of first disbursement. Each crop is treated as a separate loan based on planted area.",
+  "source": "curated"
+}

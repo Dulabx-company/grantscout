@@ -1,0 +1,11 @@
+{
+  "id": "oman-development-bank-sme-finance",
+  "title": "Oman Development Bank SME Finance",
+  "funder": "Oman Development Bank",
+  "region": "Oman",
+  "sectors": ["smes", "financing", "industry", "tourism", "agriculture", "fisheries", "health", "education"],
+  "deadline": "rolling",
+  "url": "https://db.om/service/SME-Finance",
+  "summary": "Development Bank SME finance: short- and long-term development loans at 3% interest for fixed assets and working capital, up to OMR 500,000, financing 80% of total project cost, terms up to 15 years including grace. Sectors include education, health, industry, IT, agriculture and livestock, tourism, logistics, mining and fisheries.",
+  "source": "curated"
+}
