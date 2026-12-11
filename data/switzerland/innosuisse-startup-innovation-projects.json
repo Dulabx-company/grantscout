@@ -1,0 +1,11 @@
+{
+  "id": "innosuisse-startup-innovation-projects",
+  "title": "Start-up Innovation Projects",
+  "funder": "Innosuisse - Swiss Innovation Agency",
+  "region": "Switzerland",
+  "sectors": ["innovation", "startups", "market-entry", "pre-market"],
+  "deadline": "rolling",
+  "url": "https://www.innosuisse.admin.ch/en/start-up-innovation-projects",
+  "summary": "Innosuisse supports science-based projects of start-ups with significant innovation potential that have not yet entered the market. Projects must be based on application-oriented research and prepare start-ups for first market entry. Only the start-up is supported (no research partners). Funding covers transition from prototyping/validation to first market launch across all subject areas.",
+  "source": "curated"
+}

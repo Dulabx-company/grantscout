@@ -1,0 +1,11 @@
+{
+  "id": "innosuisse-innovation-cheque",
+  "title": "Innovation Cheque",
+  "funder": "Innosuisse - Swiss Innovation Agency",
+  "region": "Switzerland",
+  "sectors": ["innovation", "smes", "startups", "preliminary-study", "voucher"],
+  "deadline": "rolling",
+  "url": "https://www.innosuisse.admin.ch/en/innovation-cheque",
+  "summary": "SMEs, start-ups and organisations with fewer than 250 FTEs can apply for an innovation cheque worth up to CHF 15,000 to finance a preliminary study (concept development, idea studies, innovation and market potential analysis) with a Swiss research partner. Innosuisse finances 100% of the research partner's costs up to the limit. One cheque per organisation every two years.",
+  "source": "curated"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "innosuisse-thematic-eu-partnerships",
+  "title": "Thematic EU Partnerships",
+  "funder": "Innosuisse - Swiss Innovation Agency / Horizon Europe",
+  "region": "Switzerland",
+  "sectors": ["innovation", "international", "eu", "horizon-europe", "partnerships", "kdt", "thcs"],
+  "deadline": "call-dependent",
+  "url": "https://www.innosuisse.admin.ch/en/thematic-eu-partnerships",
+  "summary": "Swiss participation in Horizon Europe's thematic partnerships. Key partnerships: Key Digital Technologies (KDT) - accelerating high-quality microelectronic components for green/digital transition; Transforming Health and Care Systems (THCS) - international collaboration to transform healthcare systems. Swiss companies and research institutions can participate in these partnerships to solve major challenges across thematic areas.",
+  "source": "curated"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "innosuisse-eurostars-projects",
+  "title": "Eurostars Projects",
+  "funder": "Innosuisse - Swiss Innovation Agency / Eureka / European Union",
+  "region": "Switzerland",
+  "sectors": ["innovation", "international", "smes", "eurostars", "eureka", "market-driven"],
+  "deadline": "call-dependent",
+  "url": "https://www.innosuisse.admin.ch/en/eurostars-projects",
+  "summary": "Eurostars is a funding programme for innovative SMEs leading international project consortia in market-driven R&D and innovation projects. Open to SMEs, large companies, research organisations and universities from 33 European countries plus Canada, South Africa, South Korea. No thematic restrictions. Swiss partners must submit national part on Innolink under Int. Projects - Eurostars Call. Joint initiative of Eureka and EU (European Partnership on Innovative SMEs).",
+  "source": "curated"
+}

@@ -118,7 +118,7 @@ def _iter_entries(directory: Path):
 def main() -> int:
     root = Path(__file__).resolve().parent.parent
     failed = False
-    for sub in ("gulf", "eu"):
+    for sub in ("gulf", "eu", "switzerland"):
         directory = root / "data" / sub
         for label, entry in _iter_entries(directory):
             problems = validate(entry)

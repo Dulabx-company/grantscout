@@ -1,0 +1,11 @@
+{
+  "id": "snf-nrp",
+  "title": "National Research Programmes (NRPs)",
+  "funder": "Swiss National Science Foundation (SNSF)",
+  "region": "Switzerland",
+  "sectors": ["research", "societal-challenges", "transdisciplinary", "interdisciplinary", "policy-relevant"],
+  "deadline": "call-dependent",
+  "url": "https://www.snf.ch/en/ELxP53n5RBBa08a2/funding/programmes/national-research-programmes",
+  "summary": "NRPs make scientific contributions to solving societal challenges of national importance, launched by the Federal Council. Interdisciplinary and transdisciplinary focus with coordinated individual projects. Duration up to 6 years. Topics include climate change, health crises, social inequality, migration, development cooperation. 50-year history of driving progress in Switzerland. Increasing involvement of non-academic practitioners and public.",
+  "source": "curated"
+}
