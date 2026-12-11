@@ -1,0 +1,11 @@
+{
+  "id": "innosuisse-innovation-cheque",
+  "title": "Innovation Cheque (Preliminary Study Voucher)",
+  "funder": "Innosuisse (Swiss Innovation Agency)",
+  "region": "Switzerland",
+  "sectors": ["innovation", "smes", "research"],
+  "deadline": "rolling",
+  "url": "https://www.innosuisse.admin.ch/en/innovation-cheque",
+  "summary": "A voucher of up to CHF 15,000 covering 100% of the costs charged by a Swiss research partner for a preliminary study of an innovative idea. Open to SMEs, start-ups and organisations based in Switzerland with fewer than 250 FTEs, in any thematic area; no such voucher in the previous two years. Applications at any time; decision in four to six weeks.",
+  "source": "curated"
+}
