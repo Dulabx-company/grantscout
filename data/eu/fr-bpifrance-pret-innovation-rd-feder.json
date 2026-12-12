@@ -1,0 +1,11 @@
+{
+  "id": "fr-bpifrance-pret-innovation-rd-feder",
+  "title": "Bpifrance Innovation R&D Loan — ERDF (Prêt Innovation R&D FEDER)",
+  "funder": "Bpifrance",
+  "region": "EU",
+  "sectors": ["innovation", "R&D", "industrial research", "experimental development"],
+  "deadline": "rolling",
+  "url": "https://www.bpifrance.fr/catalogue-offres/pret-innovation-rd-feder-pi-rd-feder",
+  "summary": "Zero-interest loan up to EUR 3,000,000 (subject to regional convention and capped at twice equity/quasi-equity) for technological innovation projects before industrial/commercial launch, in FEDER partner regions. For EU-definition SMEs and mid-caps under 499 FTE registered in France with an establishment in the region; 5-8 year term with 12-36 month deferral; no file fees.",
+  "source": "curated"
+}
