@@ -87,12 +87,51 @@ def test_sector_pill_announces_toggle_state() -> None:
         "whether the sector filter is active"
     )
     assert re.search(
-        r'tag\.setAttribute\("aria-pressed",\s*String\(.*els\.sector\.options',
+        r'tag\.setAttribute\("aria-pressed",\s*String\(pillPressed\(',
         text,
-    ), "aria-pressed must be derived from the matching sector option's selected state"
+    ), "aria-pressed must be derived from the matching sector option's selected state (via pillPressed)"
     # The pressed state must also be visible, not conveyed by colour alone
     # to sighted users.
     html = INDEX_HTML.read_text(encoding="utf-8")
     assert '.sector-tag[aria-pressed="true"]' in html, (
         'a pressed sector pill needs a visible [aria-pressed="true"] style'
+    )
+
+
+def test_sector_pill_touch_target() -> None:
+    # Pills are the primary touch filter on mobile: WCAG 2.5.8 (AA) needs
+    # a 24px minimum target; the old 2px 6px padding gave ~22px tall,
+    # cramped targets. Pin a real min-height and breathing room.
+    html = INDEX_HTML.read_text(encoding="utf-8")
+    m = re.search(r"\.sector-tag\s*\{(.*?)\}", html, re.S)
+    assert m, "the .sector-tag pill rule must remain"
+    rule = m.group(1)
+    mm = re.search(r"min-height:\s*([\d.]+)rem", rule)
+    assert mm and float(mm.group(1)) >= 1.5, (
+        ".sector-tag needs min-height >= 1.5rem (24px) for touch use"
+    )
+    assert re.search(r"\.sector-tags\s*\{[^}]*gap:\s*0\.35rem", html, re.S), (
+        "pills need flex-wrap gap so adjacent targets do not touch"
+    )
+
+
+def test_sector_pill_focus_restored_after_toggle() -> None:
+    # A pill click calls render(), which rebuilds the results list and
+    # destroys the clicked button. Without focus management a keyboard
+    # user is dumped on <body> after every toggle. app.js must record
+    # the clicked pill, then restore focus via pillFocusTarget() —
+    # same pill if its card survived, else the sector <select>.
+    text = APP_JS.read_text(encoding="utf-8")
+    assert "pendingPillFocus = { grantId: g.id, sector: s }" in text, (
+        "pill click must record the clicked grant/sector for focus restore"
+    )
+    assert "pillFocusTarget(pills, clicked)" in text, (
+        "render() must resolve the focus target via pillFocusTarget()"
+    )
+    assert 'querySelectorAll(".sector-tag")' in text, (
+        "render() must inventory the pills it just rendered"
+    )
+    assert "el.focus()" in text, "the surviving pill must be re-focused"
+    assert "els.sector.focus()" in text, (
+        "when the card is filtered out, focus must land on the sector <select>"
     )
