@@ -147,8 +147,25 @@ function render() {
 
     const meta = document.createElement("p");
     meta.className = "meta";
-    const sectors = g.sectors && g.sectors.length ? `${g.sectors.join(" · ")} · ` : "";
-    meta.textContent = `${sectors}${g.funder} · ${g.region} · ${g.deadline}`;
+    meta.textContent = `${g.funder} · ${g.region} · ${g.deadline}`;
+
+    // Sector tags: each grant's sectors are rendered as clickable pills.
+    if (g.sectors && g.sectors.length) {
+      const tagContainer = document.createElement("div");
+      tagContainer.className = "sector-tags";
+      for (const s of g.sectors) {
+        const tag = document.createElement("span");
+        tag.className = "sector-tag";
+        tag.textContent = s;
+        tag.title = `Filter by ${s}`;
+        tag.addEventListener("click", () => {
+          const opt = [...els.sector.options].find((o) => o.value === s);
+          if (opt) { opt.selected = !opt.selected; render(); }
+        });
+        tagContainer.appendChild(tag);
+      }
+      meta.appendChild(tagContainer);
+    }
 
     const dl = daysLeft(g.deadline);
     if (dl) {
