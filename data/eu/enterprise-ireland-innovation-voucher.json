@@ -1,0 +1,16 @@
+{
+  "id": "enterprise-ireland-innovation-voucher",
+  "title": "Innovation Voucher",
+  "funder": "Enterprise Ireland",
+  "region": "EU",
+  "sectors": [
+    "innovation",
+    "smes",
+    "research-and-development",
+    "knowledge-transfer"
+  ],
+  "deadline": "rolling",
+  "url": "https://www.enterprise-ireland.com/en/supports/innovation-voucher",
+  "summary": "For SMEs seeking innovative input from Ireland and Northern Ireland publicly funded knowledge providers: Standard EUR 10K vouchers, Co-Funded Vouchers up to EUR 20,000. All vouchers are valid for 18 months and available all year round. No application deadline is listed.",
+  "source": "curated"
+}
