@@ -6,6 +6,7 @@ import { loadWatched, saveWatched } from "./watched.js";
 import { watchBadge } from "./watchbadge.js";
 import { shortlistMarkdown, MAX_SHORTLIST } from "./shortlist.js";
 import { watchedIcs, watchedIcsCount } from "./watchedics.js";
+import { pillPressed, toggleSector, pillFocusTarget } from "./sectorpill.js";
 
 const SECTORS = []; // populated from grants.json at runtime
 
@@ -120,6 +121,9 @@ function syncURL() {
 
 let allGrants = [];
 let sectorIndex = null;
+// Set by a sector-pill click just before render(): where keyboard focus
+// should go once the rebuilt list replaces the clicked button.
+let pendingPillFocus = null;
 // The watchlist lives on the viewer's device only (localStorage via
 // watched.js): it is never sent to a server and never part of a shared
 // link — only the viewer's own "Watched only" view.
@@ -156,6 +160,9 @@ function render() {
     if (g.sectors && g.sectors.length) {
       tagContainer = document.createElement("div");
       tagContainer.className = "sector-tags";
+      // Snapshot the selected sectors once per card so each pill's
+      // aria-pressed mirrors the <select> state at render time.
+      const selectedNow = selectedSectors();
       for (const s of g.sectors) {
         const tag = document.createElement("button");
         tag.type = "button";
@@ -166,10 +173,19 @@ function render() {
         // toggle, so aria-pressed mirrors whether its sector option is
         // currently selected. Recomputed on every render, so the pill on a
         // surviving card stays correct after the click re-render.
-        tag.setAttribute("aria-pressed", String([...els.sector.options].some((o) => o.value === s && o.selected)));
+        tag.setAttribute("aria-pressed", String(pillPressed(selectedNow, s)));
+        tag.dataset.grant = g.id;
+        tag.dataset.sector = s;
         tag.addEventListener("click", () => {
           const opt = [...els.sector.options].find((o) => o.value === s);
-          if (opt) { opt.selected = !opt.selected; render(); }
+          if (!opt) return;
+          applySectors(toggleSector(selectedNow, s));
+          // render() rebuilds the results list and destroys the clicked
+          // button; remember it (and the grant) so focus can be restored
+          // to the same pill, or to the sector <select> if the card was
+          // filtered out by the toggle.
+          pendingPillFocus = { grantId: g.id, sector: s };
+          render();
         });
         tagContainer.appendChild(tag);
       }
@@ -293,6 +309,29 @@ function render() {
   if (els.closingSoon90Count) els.closingSoon90Count.textContent = closing90Label;
 
   updateCalendarCounts();
+
+  // Restore focus after a sector-pill toggle: render() destroyed the
+  // clicked button, so without this keyboard focus falls back to <body>
+  // and the user loses their place. Re-focus the same pill if its card
+  // survived; if the toggle filtered the card out, land on the sector
+  // <select>, which shows the new selection.
+  if (pendingPillFocus) {
+    const clicked = pendingPillFocus;
+    pendingPillFocus = null;
+    const pills = [...els.results.querySelectorAll(".sector-tag")].map((el) => ({
+      grantId: el.dataset.grant,
+      sector: el.dataset.sector,
+    }));
+    const target = pillFocusTarget(pills, clicked);
+    if (target.kind === "pill") {
+      const el = els.results.querySelector(
+        `.sector-tag[data-grant="${CSS.escape(clicked.grantId)}"][data-sector="${CSS.escape(clicked.sector)}"]`,
+      );
+      if (el) el.focus();
+    } else if (target.kind === "sector-select") {
+      els.sector.focus();
+    }
+  }
 }
 
 // Fill in the dated-deadline count next to each calendar subscribe link.
