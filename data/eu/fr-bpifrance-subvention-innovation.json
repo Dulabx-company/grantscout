@@ -1,0 +1,11 @@
+{
+  "id": "fr-bpifrance-subvention-innovation",
+  "title": "Bpifrance Innovation Grant (Subvention Innovation)",
+  "funder": "Bpifrance",
+  "region": "EU",
+  "sectors": ["innovation", "R&D", "feasibility", "SMEs"],
+  "deadline": "rolling",
+  "url": "https://www.bpifrance.fr/catalogue-offres/subvention-innovation",
+  "summary": "Grant for European-definition SMEs to fund internal and external R&D for innovation projects in maturation or feasibility phase. Covers up to 50% of eligible expenses (up to 70% depending on company category); maximum grant EUR 50,000 under conditions. Programme duration up to 24 months; no expenses incurred before application date are eligible.",
+  "source": "curated"
+}
