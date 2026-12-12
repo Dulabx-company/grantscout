@@ -4,8 +4,8 @@
   "funder": "Research Council of Norway",
   "region": "Norway",
   "sectors": ["research and development", "tax deduction", "companies"],
-  "deadline": "2027-01-20",
+  "deadline": "rolling",
   "url": "https://www.forskningsradet.no/en/call-for-proposals/2026/skattefunn---tax-deduction-scheme-for-companies-with-research-and-development-projects/",
-  "summary": "The SkatteFUNN Tax Deduction Scheme is a right-based tax deduction scheme designed to stimulate research and development (R&D) activities in Norwegian companies. Official page states application deadline: 20 Jan 2027.",
+  "summary": "The SkatteFUNN Tax Deduction Scheme is a right-based tax deduction scheme designed to stimulate research and development (R&D) activities in Norwegian companies. Official page lists Application deadline: Open-ended.",
   "source": "curated"
 }
