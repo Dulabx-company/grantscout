@@ -150,11 +150,15 @@ function render() {
     meta.textContent = `${g.funder} · ${g.region} · ${g.deadline}`;
 
     // Sector tags: each grant's sectors are rendered as clickable pills.
+    // A <div> cannot live inside the <p class=meta>, so hold it aside and
+    // append it to the article after meta below.
+    let tagContainer = null;
     if (g.sectors && g.sectors.length) {
-      const tagContainer = document.createElement("div");
+      tagContainer = document.createElement("div");
       tagContainer.className = "sector-tags";
       for (const s of g.sectors) {
-        const tag = document.createElement("span");
+        const tag = document.createElement("button");
+        tag.type = "button";
         tag.className = "sector-tag";
         tag.textContent = s;
         tag.title = `Filter by ${s}`;
@@ -164,7 +168,6 @@ function render() {
         });
         tagContainer.appendChild(tag);
       }
-      meta.appendChild(tagContainer);
     }
 
     const dl = daysLeft(g.deadline);
@@ -214,7 +217,9 @@ function render() {
       render();
     });
 
-    article.append(a, meta, summary, watch);
+    article.append(a, meta);
+    if (tagContainer) article.append(tagContainer);
+    article.append(summary, watch);
     els.results.append(article);
   }
   syncURL();
