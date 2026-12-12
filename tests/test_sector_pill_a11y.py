@@ -75,3 +75,24 @@ def test_tag_container_not_inside_meta() -> None:
     assert re.search(r"if\s*\(tagContainer\)\s*article\.append\(tagContainer\)", text), (
         "tag container must be appended to the article after meta"
     )
+
+
+def test_sector_pill_announces_toggle_state() -> None:
+    text = APP_JS.read_text(encoding="utf-8")
+    # The pill is a filter toggle: it must announce pressed/unpressed like
+    # the Watch button does (aria-pressed), mirrored from the sector
+    # <select> option, recomputed on every render().
+    assert 'tag.setAttribute("aria-pressed"' in text, (
+        'sector pills must set aria-pressed="" so assistive tech announces '
+        "whether the sector filter is active"
+    )
+    assert re.search(
+        r'tag\.setAttribute\("aria-pressed",\s*String\(.*els\.sector\.options',
+        text,
+    ), "aria-pressed must be derived from the matching sector option's selected state"
+    # The pressed state must also be visible, not conveyed by colour alone
+    # to sighted users.
+    html = INDEX_HTML.read_text(encoding="utf-8")
+    assert '.sector-tag[aria-pressed="true"]' in html, (
+        'a pressed sector pill needs a visible [aria-pressed="true"] style'
+    )

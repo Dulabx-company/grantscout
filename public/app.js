@@ -162,6 +162,11 @@ function render() {
         tag.className = "sector-tag";
         tag.textContent = s;
         tag.title = `Filter by ${s}`;
+        // Announce toggle state like the Watch button: a pill is a filter
+        // toggle, so aria-pressed mirrors whether its sector option is
+        // currently selected. Recomputed on every render, so the pill on a
+        // surviving card stays correct after the click re-render.
+        tag.setAttribute("aria-pressed", String([...els.sector.options].some((o) => o.value === s && o.selected)));
         tag.addEventListener("click", () => {
           const opt = [...els.sector.options].find((o) => o.value === s);
           if (opt) { opt.selected = !opt.selected; render(); }
