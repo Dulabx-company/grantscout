@@ -1,0 +1,14 @@
+{
+  "id": "pt-fct-premios",
+  "title": "FCT Science and Technology Prizes (Prémios)",
+  "funder": "Fundação para a Ciência e a Tecnologia (FCT), Portugal",
+  "region": "EU",
+  "sectors": [
+    "science",
+    "recognition"
+  ],
+  "deadline": "rolling",
+  "url": "https://www.fct.pt/financiamento/premios/",
+  "summary": "FCT supports and promotes science and technology prizes: Prémio Arquivo.pt, Prémio João Monjardino, L'Oréal Portugal Honorary Medals for Women in Science, Prémio for the Impact of Science on the Economy and Society in Portugal, Fundação Belmiro de Azevedo Prize, Fernando Gil International Prize in Philosophy of Science, and the Maratona da Saúde prizes.",
+  "source": "curated"
+}

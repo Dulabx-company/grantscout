@@ -1,0 +1,15 @@
+{
+  "id": "pt-fct-emprego-cientifico",
+  "title": "FCT Scientific Employment Incentive (Estímulo ao Emprego Científico)",
+  "funder": "Fundação para a Ciência e a Tecnologia (FCT), Portugal",
+  "region": "EU",
+  "sectors": [
+    "research",
+    "career",
+    "employment"
+  ],
+  "deadline": "rolling",
+  "url": "https://www.fct.pt/financiamento/programas-de-financiamento/emprego-cientifico/",
+  "summary": "FCT incentive for hiring researchers: the individual modality finances public or private R&D institutions hiring PhDs in all fields; the institutional modality funds career stabilization via biennial FCT-Tenure calls; doctoral hiring under the transitional norm of DL 57/2016 is also covered. 2,552 contracts in execution, EUR 122M invested in 2021, 21% of FCT total investment. Regulation 1083/2023.",
+  "source": "curated"
+}

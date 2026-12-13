@@ -1,0 +1,15 @@
+{
+  "id": "pt-fct-projetos-id",
+  "title": "FCT R&D, Innovation Projects (Projetos I&D)",
+  "funder": "Fundação para a Ciência e a Tecnologia (FCT), Portugal",
+  "region": "EU",
+  "sectors": [
+    "research",
+    "innovation",
+    "SMEs"
+  ],
+  "deadline": "rolling",
+  "url": "https://www.fct.pt/financiamento/programas-de-financiamento/projetos-id/",
+  "summary": "FCT regularly opens calls for scientific research and technology-development projects by research teams: an annual open call in all scientific fields plus calls for specific thematic areas. Current rules: 2025 republication of the national-funded projects regulation, simplified-cost fixed-amounts methodology (19/12/2025) and VAT refund rules for national science-system entities.",
+  "source": "curated"
+}
