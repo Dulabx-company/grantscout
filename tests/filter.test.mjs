@@ -9,6 +9,7 @@ import "./watched.test.mjs";
 import "./watchbadge.test.mjs";
 import "./shortlist.test.mjs";
 import "./sectorpill.test.mjs";
+import "./watchfocus.test.mjs";
 
 const grants = [
   {
