@@ -48,6 +48,9 @@ def collect(root: Path) -> list[dict]:
     pl_dir = root / "data" / "pl"
     if pl_dir.exists():
         entries.extend(load_dir(pl_dir))
+    sk_dir = root / "data" / "sk"
+    if sk_dir.exists():
+        entries.extend(load_dir(sk_dir))
 
     seen: set[str] = set()
     unique: list[dict] = []

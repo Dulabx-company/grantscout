@@ -9,7 +9,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-REGIONS = {"EU", "UAE", "Qatar", "Saudi Arabia", "GCC", "Kuwait", "Oman", "Bahrain", "Norway", "Denmark", "Finland", "Sweden", "Netherlands", "Switzerland", "Austria", "Belgium", "Czechia", "Hungary", "Poland"}
+REGIONS = {"EU", "UAE", "Qatar", "Saudi Arabia", "GCC", "Kuwait", "Oman", "Bahrain", "Norway", "Denmark", "Finland", "Sweden", "Netherlands", "Switzerland", "Austria", "Belgium", "Czechia", "Hungary", "Poland", "Slovakia"}
 SOURCES = {"eu-ft-api", "curated"}
 ID_RE = re.compile(r"^[a-z0-9-]+$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -118,7 +118,7 @@ def _iter_entries(directory: Path):
 def main() -> int:
     root = Path(__file__).resolve().parent.parent
     failed = False
-    for sub in ("gulf", "eu", "hu", "pl"):
+    for sub in ("gulf", "eu", "hu", "pl", "sk"):
         directory = root / "data" / sub
         for label, entry in _iter_entries(directory):
             problems = validate(entry)
