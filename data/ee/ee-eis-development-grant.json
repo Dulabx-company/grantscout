@@ -1,0 +1,11 @@
+{
+  "id": "ee-eis-development-grant",
+  "title": "Development grant (EIS)",
+  "funder": "Estonian Business and Innovation Agency (EIS / Enterprise Estonia)",
+  "region": "Estonia",
+  "sectors": ["innovation", "smes", "research-collaboration", "prototyping"],
+  "deadline": "rolling",
+  "url": "https://eis.ee/en/services/development-grant/",
+  "summary": "Rolling support for SMEs in the Estonian Business Register to create innovative products, services or technologies with research institutions, testing labs or IP experts. Covers up to 70% of eligible costs, max EUR 35,000, 30% self-financing, applicable up to twice. Includes prototyping, testing, feasibility studies, patent protection and certification.",
+  "source": "curated"
+}
