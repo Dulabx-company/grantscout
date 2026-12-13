@@ -1,0 +1,11 @@
+{
+  "id": "at-aws-garantie",
+  "title": "aws Garantie",
+  "funder": "Austria Wirtschaftsservice (aws)",
+  "region": "Austria",
+  "sectors": ["smes", "finance", "guarantees"],
+  "deadline": "rolling",
+  "url": "https://www.aws.at/aws-garantie/",
+  "summary": "Guarantee for investment and working-capital bank loans for companies of all sizes located in Austria: up to 80% of a loan, max EUR 30M aws obligo per project (EUR 50M per company/group). Application at any time (Einreichtermin: jederzeit), first come first serve via the house bank.",
+  "source": "curated"
+}
