@@ -1,0 +1,14 @@
+{
+  "id": "pt-fct-infraestruturas-investigacao",
+  "title": "FCT National Research Infrastructure Roadmap (Roteiro Nacional)",
+  "funder": "Fundação para a Ciência e a Tecnologia (FCT), Portugal",
+  "region": "EU",
+  "sectors": [
+    "scientific infrastructure",
+    "research"
+  ],
+  "deadline": "rolling",
+  "url": "https://www.fct.pt/financiamento/programas-de-financiamento/infraestruturas-de-investigacao/",
+  "summary": "FCT coordinates the national roadmap of research infrastructures (Roteiro Nacional de Infraestruturas de Investigação): 56 infrastructures across 6 thematic domains, covering large scientific equipment, scientific collections and databases, observatories, imaging and aseptic chambers, and computing systems. Includes maturity assessments of strategically relevant infrastructures.",
+  "source": "curated"
+}

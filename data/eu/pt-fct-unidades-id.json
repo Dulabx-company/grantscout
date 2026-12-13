@@ -1,0 +1,14 @@
+{
+  "id": "pt-fct-unidades-id",
+  "title": "FCT Support for R&D Units and Associated Labs (Instituições de I&D)",
+  "funder": "Fundação para a Ciência e a Tecnologia (FCT), Portugal",
+  "region": "EU",
+  "sectors": [
+    "research",
+    "institutions"
+  ],
+  "deadline": "rolling",
+  "url": "https://www.fct.pt/financiamento/programas-de-financiamento/instituicoes-de-id/",
+  "summary": "FCT supports organizations doing research: R&D units, associated laboratories, collaborative laboratories and academic clinical centres, governed by the Science Law (DL 63/2019). Multi-year funding rules in force from 1 January 2025, Lei 55/2025. Calls cover unit evaluation, periodic evaluation and the annual team update process.",
+  "source": "curated"
+}

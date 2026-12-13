@@ -1,0 +1,16 @@
+{
+  "id": "pt-fct-computacao-avancada",
+  "title": "FCT Advanced Computing Projects (Rede Nacional de Computação Avançada)",
+  "funder": "Fundação para a Ciência e a Tecnologia (FCT), Portugal",
+  "region": "EU",
+  "sectors": [
+    "HPC",
+    "AI",
+    "quantum",
+    "SMEs"
+  ],
+  "deadline": "rolling",
+  "url": "https://www.fct.pt/financiamento/programas-de-financiamento/computacao/",
+  "summary": "FCT's advanced-computing services (FCCN with the National Centre for Advanced Computing, CNCA) run an annual open call for advanced-computing projects in all scientific fields, EuroHPC JU calls for European supercomputers, virtual labs for HPC/AI/quantum, and InovIA vouchers giving startups and SMEs facilitated access to supercomputers. Governed by Regulation 10/2022.",
+  "source": "curated"
+}
