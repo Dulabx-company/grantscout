@@ -7,6 +7,7 @@ import { watchBadge } from "./watchbadge.js";
 import { shortlistMarkdown, MAX_SHORTLIST } from "./shortlist.js";
 import { watchedIcs, watchedIcsCount } from "./watchedics.js";
 import { pillPressed, toggleSector, pillFocusTarget } from "./sectorpill.js";
+import { watchFocusTarget } from "./watchfocus.js";
 
 const SECTORS = []; // populated from grants.json at runtime
 
@@ -124,6 +125,9 @@ let sectorIndex = null;
 // Set by a sector-pill click just before render(): where keyboard focus
 // should go once the rebuilt list replaces the clicked button.
 let pendingPillFocus = null;
+// Same idea for the Watch toggle: a Watch click re-renders and destroys
+// the clicked button, so record its grant and restore focus below.
+let pendingWatchFocus = null;
 // The watchlist lives on the viewer's device only (localStorage via
 // watched.js): it is never sent to a server and never part of a shared
 // link — only the viewer's own "Watched only" view.
@@ -227,6 +231,7 @@ function render() {
     const watch = document.createElement("button");
     watch.type = "button";
     watch.className = "watch";
+    watch.dataset.grant = g.id;
     watch.title = "Save to your watchlist (this device only)";
     const isWatched = watched.has(g.id);
     watch.setAttribute("aria-pressed", String(isWatched));
@@ -235,6 +240,10 @@ function render() {
       if (watched.has(g.id)) watched.delete(g.id);
       else watched.add(g.id);
       saveWatched(window.localStorage, watched);
+      // render() rebuilds the list and destroys this button; remember
+      // the grant so focus returns to its Watch button (or the
+      // Watched-only toggle if unwatching filtered the card out).
+      pendingWatchFocus = g.id;
       render();
     });
 
@@ -330,6 +339,28 @@ function render() {
       if (el) el.focus();
     } else if (target.kind === "sector-select") {
       els.sector.focus();
+    }
+  }
+
+  // Restore focus after a Watch toggle, same reason as the pills above:
+  // render() destroyed the clicked Watch button. Put focus back on that
+  // grant's Watch button if its card survived; in the Watched-only view
+  // unwatching filters the card out, so land on the toggle that explains
+  // why the list shrank.
+  if (pendingWatchFocus) {
+    const clickedId = pendingWatchFocus;
+    pendingWatchFocus = null;
+    const visibleIds = [...els.results.querySelectorAll(".watch")].map(
+      (el) => el.dataset.grant,
+    );
+    const target = watchFocusTarget(visibleIds, clickedId);
+    if (target.kind === "watch") {
+      const el = els.results.querySelector(
+        `.watch[data-grant="${CSS.escape(clickedId)}"]`,
+      );
+      if (el) el.focus();
+    } else if (target.kind === "watched-toggle") {
+      els.watchedOnly.focus();
     }
   }
 }
