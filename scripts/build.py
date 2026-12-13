@@ -42,6 +42,9 @@ def collect(root: Path) -> list[dict]:
     root = Path(root)
     entries: list[dict] = list(load_dir(root / "data" / "gulf"))
     entries.extend(load_eu_dir(root / "data" / "eu"))
+    hu_dir = root / "data" / "hu"
+    if hu_dir.exists():
+        entries.extend(load_dir(hu_dir))
 
     seen: set[str] = set()
     unique: list[dict] = []
