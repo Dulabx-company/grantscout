@@ -1,9 +1,11 @@
 """Slovakia batch: sourced programmes with a real region bucket.
 
 Every entry must validate against the grant schema, carry an official
-Slovak funder https link (APVV at apvv.sk, SBA/NPC at npc.sk, or SIEA
-at siea.sk), and have a distinct id; a Slovakia region must exist so
-the region calendars/feeds pick the entries up.
+Slovak funder https link (APVV at apvv.sk, SBA/NPC at npc.sk, SIEA
+at siea.sk, the Ministry of Economy at mhsr.sk, or the Programme
+Slovakia portal at eurofondy.gov.sk), and have a distinct id; a
+Slovakia region must exist so the region calendars/feeds pick the
+entries up.
 """
 
 import json
@@ -21,6 +23,8 @@ OFFICIAL_PREFIXES = (
     "https://www.apvv.sk/",
     "https://www.npc.sk/",
     "https://www.siea.sk/",
+    "https://www.mhsr.sk/",
+    "https://eurofondy.gov.sk/",
 )
 
 
