@@ -245,6 +245,26 @@ export function rankSectorFeeds(sectorFeeds = {}, grants = []) {
   });
 }
 
+/**
+ * Rank the [region, filename] pairs from feeds.json by how many grants
+ * currently live in each region: most grants first, ties A–Z. Every
+ * feed stays reachable — only the order changes, so the busiest regions
+ * (EU, Saudi Arabia, UAE, …) lead the toolbar instead of the alphabet.
+ * Mirrors rankSectorFeeds, which counts grants per sector.
+ */
+export function rankRegionFeeds(regionFeeds = {}, grants = []) {
+  const counts = new Map();
+  for (const g of grants) {
+    counts.set(g.region, (counts.get(g.region) || 0) + 1);
+  }
+  return Object.entries(regionFeeds).sort((a, b) => {
+    const ca = counts.get(a[0]) || 0;
+    const cb = counts.get(b[0]) || 0;
+    if (ca !== cb) return cb - ca;
+    return a[0].localeCompare(b[0]);
+  });
+}
+
 export function debounce(fn, wait) {
   let timeout;
   return function (...args) {
