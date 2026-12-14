@@ -72,9 +72,8 @@ def collect(root: Path) -> list[dict]:
     lv_dir = root / "data" / "lv"
     if lv_dir.exists():
         entries.extend(load_dir(lv_dir))
-    ie_dir = root / "data" / "ie"
-    if ie_dir.exists():
-        entries.extend(load_dir(ie_dir))
+    # Ireland entries live in data/eu/* (region=Ireland) since the
+    # PR172 dedup removed the duplicate data/ie/* batch.
 
     seen: set[str] = set()
     unique: list[dict] = []
