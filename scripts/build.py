@@ -60,6 +60,9 @@ def collect(root: Path) -> list[dict]:
     ee_dir = root / "data" / "ee"
     if ee_dir.exists():
         entries.extend(load_dir(ee_dir))
+    bg_dir = root / "data" / "bg"
+    if bg_dir.exists():
+        entries.extend(load_dir(bg_dir))
 
     seen: set[str] = set()
     unique: list[dict] = []
