@@ -88,6 +88,8 @@ def collect(root: Path) -> list[dict]:
     # PR172 dedup removed the duplicate data/ie/* batch.
     # Italy (it-*) and Germany (de-*) entries likewise live in
     # data/eu/* with region=Italy/Germany (re-bucketed from EU).
+    # Austria FWF (fwf-*) entries likewise live in data/eu/* with
+    # region=Austria (re-bucketed from EU; at-* FFG/aws already there).
 
     seen: set[str] = set()
     unique: list[dict] = []
