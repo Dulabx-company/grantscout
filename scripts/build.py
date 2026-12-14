@@ -86,6 +86,8 @@ def collect(root: Path) -> list[dict]:
         entries.extend(load_dir(fr_dir))
     # Ireland entries live in data/eu/* (region=Ireland) since the
     # PR172 dedup removed the duplicate data/ie/* batch.
+    # Italy (it-*) and Germany (de-*) entries likewise live in
+    # data/eu/* with region=Italy/Germany (re-bucketed from EU).
 
     seen: set[str] = set()
     unique: list[dict] = []
