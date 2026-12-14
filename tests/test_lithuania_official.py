@@ -22,6 +22,7 @@ OFFICIAL_PREFIXES = (
     "https://www.inovacijuagentura.lt/",
     "https://esinvesticijos.lt/",
     "https://apvis.apva.lt/",
+    "https://mcks.lrv.lt/",
 )
 
 
