@@ -35,7 +35,6 @@ EXPECTED_IDS = {
     "fr-anr-dut-2027",
     "fr-anr-ppr-sport-thp-2026",
     "fr-bpifrance-bourse-french-tech-emergence",
-    "fr-bpifrance-pret-innovation-relance-invest-eu",
     "fr-bpifrance-pret-nouvelle-industrie",
     "fr-france2030-defi-flagships-2027",
 }
