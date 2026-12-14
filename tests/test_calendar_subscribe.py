@@ -57,6 +57,21 @@ def test_subscribe_section_links_every_region_calendar() -> None:
         )
 
 
+def test_every_calendar_count_span_carries_note_class() -> None:
+    section = _section()
+    rows = re.findall(
+        r'<li><a[^>]*data-region-calendar="(?P<region>[^"]+)"[^>]*>.*?</a>\s*<span(?P<attrs>[^>]*)>',
+        section,
+    )
+    assert rows, "subscribe section must list calendar rows with count spans"
+    missing = [region for region, attrs in rows if 'class="note"' not in attrs]
+    assert not missing, (
+        f"count spans missing class=note (render full-size instead of muted .subscribe .note): {missing}"
+    )
+    with_count = re.findall(r'data-calendar-count="([^"]+)"', section)
+    assert {r for r, _ in rows} == set(with_count), "every calendar row needs a data-calendar-count span"
+
+
 def test_subscribe_section_is_csp_safe_plain_anchors() -> None:
     section = _section()
     assert not re.search(r"<script\b", section), "subscribe section must not add scripts"
