@@ -23,6 +23,8 @@ OFFICIAL_PREFIXES = (
     "https://czechinvest.gov.cz/",
     "https://czechinvest.org/",
     "https://technologickainkubace.org/",
+    "https://mpo.gov.cz/",
+    "https://optak.gov.cz/",
 )
 
 
@@ -41,7 +43,7 @@ def test_czechia_region_bucket_exists():
 
 def test_czechia_entries_validate():
     entries = czechia_entries()
-    assert len(entries) >= 5
+    assert len(entries) >= 9
     for rec in entries:
         msgs = validate.validate(rec)
         msgs = [m for m in msgs if "region" not in m and "deadline" not in m]
