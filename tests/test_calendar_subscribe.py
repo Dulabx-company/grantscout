@@ -42,6 +42,19 @@ def test_subscribe_section_links_every_region_calendar() -> None:
         )
     for slug in ("eu", "gcc", "kuwait", "bahrain", "oman", "qatar", "saudi-arabia", "uae", "norway", "denmark", "finland"):
         assert f"calendar-{slug}.ics" in hrefs, f"missing live feed calendar-{slug}.ics"
+    # Every region present in the data must be linked: build.py generates a
+    # calendar-<slug>.ics per live region, so a new country batch (e.g.
+    # Austria, Estonia) is undiscoverable until its anchor lands here.
+    # Note: hrefs maps href -> region (see the findall above).
+    live_regions = {entry["region"] for entry in build.collect(ROOT)}
+    linked_regions = set(hrefs.values())
+    assert live_regions <= linked_regions, (
+        f"regions with built calendars but no subscribe link: {sorted(live_regions - linked_regions)}"
+    )
+    for region in live_regions:
+        assert build.ics_region_filename(region) in hrefs, (
+            f"{region} must link {build.ics_region_filename(region)}"
+        )
 
 
 def test_subscribe_section_is_csp_safe_plain_anchors() -> None:
