@@ -1,0 +1,11 @@
+{
+  "id": "es-enisa-startups-pymes",
+  "title": "Enisa participating loans for startups and SMEs",
+  "funder": "Enisa (Empresa Nacional de Innovación), Spain",
+  "region": "Spain",
+  "sectors": ["startups", "smes", "participating-loans", "financing"],
+  "deadline": "rolling",
+  "url": "https://www.enisa.es/servicios/financiacion/startups-y-pymes/",
+  "summary": "Participating loans of EUR 25,000-1,500,000 with no guarantees for innovative startups and SMEs legally established in Spain (except real-estate and financial sectors): up to 7 years' repayment with up to 2 years' grace, interest linked to company results. Applicants need own funds at least equal to the loan and an innovative business model.",
+  "source": "curated"
+}
