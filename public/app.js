@@ -1,4 +1,4 @@
-import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, countClosingSoon, countClosingSoon90, resolveRegionParam, SORT_OPTIONS, createSectorIndex, rankSectorFeeds, debounce } from "./filter.js";
+import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, countClosingSoon, countClosingSoon90, resolveRegionParam, SORT_OPTIONS, createSectorIndex, rankSectorFeeds, rankRegionFeeds, debounce } from "./filter.js";
 import { daysLeft } from "./daysleft.js";
 import { openInNewTab, safeGrantUrl } from "./links.js";
 import { loadFilters, saveFilters, clearSavedFilters } from "./prefs.js";
@@ -603,6 +603,10 @@ fetch("last-updated.txt")
   });
 
 // Fetch and display per-region Atom feed links.
+// Links are ranked by how many grants live in each region
+// (rankRegionFeeds), busiest first — same rule as the sector feeds.
+// feeds.json may resolve before grants.json, in which case allGrants is
+// still empty and the ranking falls back to alphabetical order.
 fetch("feeds.json")
   .then((res) => {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -611,10 +615,11 @@ fetch("feeds.json")
   .then((map) => {
     const container = document.getElementById("region-feeds");
     if (!container || Object.keys(map).length === 0) return;
+    const ranked = rankRegionFeeds(map, allGrants);
     const span = document.createElement("span");
     span.className = "region-feeds";
     span.textContent = "Region feeds:";
-    for (const [region, filename] of Object.entries(map).sort()) {
+    for (const [region, filename] of ranked) {
       const a = document.createElement("a");
       a.href = filename;
       a.title = `Atom feed for ${region} grants`;

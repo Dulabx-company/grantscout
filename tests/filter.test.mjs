@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, SORT_OPTIONS, createSectorIndex, filterBySectorIndex, rankSectorFeeds, debounce } from "../public/filter.js";
+import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, SORT_OPTIONS, createSectorIndex, filterBySectorIndex, rankSectorFeeds, rankRegionFeeds, debounce } from "../public/filter.js";
 import "./links.test.mjs";
 import "./hideclosed.test.mjs";
 import "./closingsoon.test.mjs";
@@ -412,6 +412,50 @@ test("rankSectorFeeds is defensive about missing arguments", () => {
   // grants without a sectors field never break the ranking
   assert.deepEqual(
     rankSectorFeeds({ x: "f.xml" }, [{ id: "z", title: "Z", funder: "F", region: "EU", deadline: "rolling", url: "https://example.com/z" }]),
+    [["x", "f.xml"]],
+  );
+});
+
+test("rankRegionFeeds orders by grant count, ties A–Z, zero-count last", () => {
+  // From the shared `grants` fixture: EU=1, UAE=1, Qatar=1;
+  // Saudi Arabia appears in no grant of the fixture.
+  const map = {
+    "Saudi Arabia": "feed-saudi-arabia.xml",
+    UAE: "feed-uae.xml",
+    EU: "feed-eu.xml",
+    Qatar: "feed-qatar.xml",
+  };
+  assert.deepEqual(rankRegionFeeds(map, grants), [
+    ["EU", "feed-eu.xml"],
+    ["Qatar", "feed-qatar.xml"],
+    ["UAE", "feed-uae.xml"],
+    ["Saudi Arabia", "feed-saudi-arabia.xml"],
+  ]);
+  // A heavier count always beats a lighter one regardless of name.
+  const heavy = [
+    { id: "h1", title: "H1", funder: "F", region: "Oman", deadline: "rolling", url: "https://example.com/h1", sectors: [] },
+    { id: "h2", title: "H2", funder: "F", region: "Oman", deadline: "rolling", url: "https://example.com/h2", sectors: [] },
+  ];
+  assert.deepEqual(rankRegionFeeds({ z: "z.xml", Oman: "feed-oman.xml" }, heavy), [
+    ["Oman", "feed-oman.xml"],
+    ["z", "z.xml"],
+  ]);
+});
+
+test("rankRegionFeeds falls back to alphabetical order with no grants", () => {
+  const map = { zeta: "f1.xml", alpha: "f2.xml" };
+  assert.deepEqual(rankRegionFeeds(map, []), [
+    ["alpha", "f2.xml"],
+    ["zeta", "f1.xml"],
+  ]);
+});
+
+test("rankRegionFeeds is defensive about missing arguments", () => {
+  assert.deepEqual(rankRegionFeeds(), []);
+  assert.deepEqual(rankRegionFeeds({}, grants), []);
+  // grants missing the region field never break the ranking
+  assert.deepEqual(
+    rankRegionFeeds({ x: "f.xml" }, [{ id: "z", title: "Z", funder: "F", deadline: "rolling", url: "https://example.com/z" }]),
     [["x", "f.xml"]],
   );
 });
