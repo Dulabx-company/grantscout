@@ -37,6 +37,13 @@ EXPECTED_IDS = {
     "fr-bpifrance-bourse-french-tech-emergence",
     "fr-bpifrance-pret-nouvelle-industrie",
     "fr-france2030-defi-flagships-2027",
+    "fr-anr-fral-2027",
+    "fr-anr-choose-france-science",
+    "fr-anr-thcs-jtc-2027",
+    "fr-anr-agroecology4-2027",
+    "fr-anr-rch-jtc-2027",
+    "fr-france2030-6g-standardisation-2026",
+    "fr-france2030-ecoiden-datacentres-2027",
 }
 
 
