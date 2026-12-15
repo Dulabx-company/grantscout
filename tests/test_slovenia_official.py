@@ -68,5 +68,20 @@ def test_slovenia_deadlines_not_stale():
     today = date.today().isoformat()
     for rec in slovenia_entries():
         dl = rec["deadline"]
-        if dl != "rolling":
+        if dl != "rolling" and rec["id"] not in SUSPENDED_IDS:
             assert dl >= today, (rec["id"], dl)
+
+
+# Suspended calls keep their true past deadline; build.py drops them from live.
+SUSPENDED_IDS = {"si-sps-v10-certificates-voucher"}
+
+
+def test_slovenia_suspended_records_truthful():
+    by_id = {r["id"]: r for r in slovenia_entries()}
+    v10 = by_id["si-sps-v10-certificates-voucher"]
+    assert v10["deadline"] == "2026-11-12"
+    assert "suspended since 18 September 2026" in v10["summary"]
+    assert "open to 31 March 2028" not in v10["summary"]
+    v4 = by_id["si-sps-v4-ownership-transfer-voucher"]
+    assert "1.4M EUR budget 2024-2028" in v4["summary"]
+    assert "0.7M" not in v4["summary"]
