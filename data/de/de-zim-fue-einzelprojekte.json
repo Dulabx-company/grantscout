@@ -1,0 +1,15 @@
+{
+  "id": "de-zim-fue-einzelprojekte",
+  "title": "ZIM funding for R&D single projects (Zentrales Innovationsprogramm Mittelstand)",
+  "funder": "German Federal Ministry for Economic Affairs and Energy (BMWE) — ZIM",
+  "region": "Germany",
+  "sectors": [
+    "research",
+    "innovation",
+    "sme"
+  ],
+  "deadline": "rolling",
+  "url": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Bund/BMWi/fue-einzelprojekte-zim.html",
+  "summary": "Non-repayable grant for SMEs, craft businesses and freelance offices in Germany with under 500 employees for R&D single projects aiming at innovative products, processes or technical services. Grant up to 45% of eligible costs, eligible costs capped at EUR 690,000, at most 2 projects per year; applications may be submitted continuously. Rolling.",
+  "source": "curated"
+}
