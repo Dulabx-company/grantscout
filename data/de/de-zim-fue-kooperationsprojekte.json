@@ -1,0 +1,16 @@
+{
+  "id": "de-zim-fue-kooperationsprojekte",
+  "title": "ZIM funding for businesses in R&D cooperation projects (Zentrales Innovationsprogramm Mittelstand)",
+  "funder": "German Federal Ministry for Economic Affairs and Energy (BMWE) — ZIM",
+  "region": "Germany",
+  "sectors": [
+    "research",
+    "innovation",
+    "sme",
+    "collaboration"
+  ],
+  "deadline": "rolling",
+  "url": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Bund/BMWi/fue-kooperationsprojekte-zim.html",
+  "summary": "Grant for companies in R&D cooperation projects with other companies or research institutions, towards new products, technical services or better production processes. National grant up to 55% of eligible costs capped at EUR 560,000 per sub-project; with international partners up to 60%, total capped at EUR 3 million. Applications may be submitted continuously. Rolling.",
+  "source": "curated"
+}

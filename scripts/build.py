@@ -84,10 +84,15 @@ def collect(root: Path) -> list[dict]:
     fr_dir = root / "data" / "fr"
     if fr_dir.exists():
         entries.extend(load_dir(fr_dir))
+    de_dir = root / "data" / "de"
+    if de_dir.exists():
+        entries.extend(load_dir(de_dir))
     # Ireland entries live in data/eu/* (region=Ireland) since the
     # PR172 dedup removed the duplicate data/ie/* batch.
-    # Italy (it-*) and Germany (de-*) entries likewise live in
+    # Italy (it-*) entries likewise live in
     # data/eu/* with region=Italy/Germany (re-bucketed from EU).
+    # Germany (de-*) entries live in data/eu/* (exist/KfW, region=
+    # Germany) and the newer batch in data/de.
     # Austria FWF (fwf-*) entries likewise live in data/eu/* with
     # region=Austria (re-bucketed from EU; at-* FFG/aws already there).
     # Greece (gr-*), Portugal (pt-*) and Spain (es-*) entries likewise
