@@ -1,0 +1,12 @@
+
+{
+  "id": "ee-eis-rte-software-grant",
+  "title": "RTE grant for software implementation and integration (EIS)",
+  "funder": "Estonian Business and Innovation Agency (EIS / Enterprise Estonia)",
+  "region": "Estonia",
+  "sectors": ["digital", "software", "smes"],
+  "deadline": "rolling",
+  "url": "https://eis.ee/en/services/rte-software/",
+  "summary": "Open grant of EUR 2,000-5,000 (50% self-financing) for implementing new business software or linking existing systems, including a mandatory digital consultant. Applications can be lodged on an ongoing basis while the status is Open.",
+  "source": "curated"
+}
