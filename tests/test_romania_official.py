@@ -1,9 +1,10 @@
 """Romania batch: sourced programmes with a real region bucket.
 
 Every entry must validate against the grant schema, carry an official
-Romanian https link (UEFISCDI at uefiscdi.gov.ro, or ADR Nord-Vest at
-regionordvest.ro), and have a distinct id; a Romania region must exist
-so the region calendars/feeds pick the entries up.
+Romanian https link (UEFISCDI at uefiscdi.gov.ro, ADR Nord-Vest at
+regionordvest.ro, ADR Vest at adrvest.ro, or ADR Sud-Est at adrse.ro),
+and have a distinct id; a Romania region must exist so the region
+calendars/feeds pick the entries up.
 """
 
 import json
@@ -20,6 +21,8 @@ RO = Path(__file__).parent.parent / "data" / "ro"
 OFFICIAL_PREFIXES = (
     "https://uefiscdi.gov.ro/",
     "https://regionordvest.ro/",
+    "https://adrvest.ro/",
+    "https://www.adrse.ro/",
 )
 
 
