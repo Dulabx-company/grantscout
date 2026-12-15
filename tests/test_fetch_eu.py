@@ -46,3 +46,33 @@ def test_id_slug():
     result["metadata"]["identifier"] = ["HORIZON-CL5-2026-D3-01"]
     entry = fetch_eu.normalize(result, date(2026, 1, 1))
     assert entry["id"] == "eu-horizon-cl5-2026-d3-01"
+
+
+def test_rewrite_legacy_topic_url():
+    legacy = (
+        "https://ec.europa.eu/info/funding-tenders/opportunities/data/"
+        "topicDetails/172802EN"
+    )
+    assert fetch_eu.rewrite_url(legacy) == (
+        "https://ec.europa.eu/info/funding-tenders/opportunities/portal/"
+        "screen/opportunities/topic-details/172802EN"
+    )
+    # Portal URLs and other shapes pass through unchanged.
+    assert fetch_eu.rewrite_url(
+        "https://ec.europa.eu/info/funding-tenders/opportunities/portal/"
+        "screen/opportunities/competitive-calls-cs/46786367"
+    ).endswith("competitive-calls-cs/46786367")
+    assert fetch_eu.rewrite_url("https://example.com/x") == "https://example.com/x"
+
+
+def test_normalize_rewrites_legacy_topic_url():
+    result = copy.deepcopy(payload()["results"][0])
+    legacy = (
+        "https://ec.europa.eu/info/funding-tenders/opportunities/data/"
+        "topicDetails/167264EN"
+    )
+    result["metadata"]["url"] = [legacy]
+    result["url"] = legacy
+    entry = fetch_eu.normalize(result, date(2026, 1, 1))
+    assert entry["url"].endswith("topic-details/167264EN")
+    assert "/data/topicDetails/" not in entry["url"]

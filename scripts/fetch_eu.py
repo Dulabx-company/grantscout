@@ -25,6 +25,24 @@ QUERY = {
     }
 }
 NON_SLUG = re.compile(r"[^a-z0-9-]+")
+# The API sometimes returns the legacy data endpoint
+# (…/opportunities/data/topicDetails/<id>EN), which now returns HTTP 404
+# (verified 2026-12-15 for 167264/170893/172802/173638/173682). The same
+# topics resolve on the portal topic-details page, so rewrite them.
+LEGACY_TOPIC_URL = re.compile(
+    r"^https://ec\.europa\.eu/info/funding-tenders/opportunities/data/topicDetails/(\d+)EN$"
+)
+PORTAL_TOPIC_URL = (
+    "https://ec.europa.eu/info/funding-tenders/opportunities/portal/"
+    "screen/opportunities/topic-details/{n}EN"
+)
+
+
+def rewrite_url(url: str) -> str:
+    match = LEGACY_TOPIC_URL.match(url)
+    if match:
+        return PORTAL_TOPIC_URL.format(n=match.group(1))
+    return url
 
 
 def _slug(identifier: str) -> str:
@@ -41,7 +59,7 @@ def normalize(result: dict, today: date) -> dict | None:
         return None
 
     urls = metadata.get("url") or []
-    url = urls[0] if urls else result.get("url", "")
+    url = rewrite_url(urls[0] if urls else result.get("url", ""))
     if not isinstance(url, str) or not url.startswith("https://"):
         return None
 
