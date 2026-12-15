@@ -28,6 +28,7 @@ OFFICIAL_PREFIXES = (
     "https://www.researchireland.ie/",
     "https://enterprise.gov.ie/",
     "https://www.enterprise-ireland.com/",
+    "https://intertradeireland.com/",
 )
 
 # The 8 preserved eu entries retagged from EU to Ireland (PR172 dedup).
@@ -60,7 +61,7 @@ def test_ireland_region_bucket_exists():
 
 def test_ireland_entries_validate():
     entries = ireland_entries()
-    assert len(entries) >= 8
+    assert len(entries) >= 9
     for rec in entries:
         msgs = validate.validate(rec)
         msgs = [m for m in msgs if "region" not in m and "deadline" not in m]
