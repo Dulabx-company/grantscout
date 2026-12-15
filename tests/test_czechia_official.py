@@ -1,9 +1,9 @@
 """Czechia batch: sourced programmes with a real region bucket.
 
 Every entry must validate against the grant schema, carry an official
-Czech funder https link (TA CR or CzechInvest), and have a distinct id;
-a Czechia region must exist so the region calendars/feeds pick the
-entries up.
+Czech funder https link (TA CR, CzechInvest, GA CR, MPO or OP TAK),
+and have a distinct id; a Czechia region must exist so the region
+calendars/feeds pick the entries up.
 """
 
 import json
@@ -25,6 +25,8 @@ OFFICIAL_PREFIXES = (
     "https://technologickainkubace.org/",
     "https://mpo.gov.cz/",
     "https://optak.gov.cz/",
+    "https://www.optak.gov.cz/",
+    "https://gacr.cz/",
 )
 
 
@@ -43,7 +45,7 @@ def test_czechia_region_bucket_exists():
 
 def test_czechia_entries_validate():
     entries = czechia_entries()
-    assert len(entries) >= 9
+    assert len(entries) >= 12
     for rec in entries:
         msgs = validate.validate(rec)
         msgs = [m for m in msgs if "region" not in m and "deadline" not in m]
