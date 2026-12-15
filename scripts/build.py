@@ -90,6 +90,10 @@ def collect(root: Path) -> list[dict]:
     # data/eu/* with region=Italy/Germany (re-bucketed from EU).
     # Austria FWF (fwf-*) entries likewise live in data/eu/* with
     # region=Austria (re-bucketed from EU; at-* FFG/aws already there).
+    # Greece (gr-*), Portugal (pt-*) and Spain (es-*) entries likewise
+    # live in data/eu/* with their country region (re-bucketed from EU;
+    # the newer per-country batches live in data/gr|pt|es). The two
+    # RESTORE entries (pt-restore-*) share one Portugal 2030 page URL.
 
     seen: set[str] = set()
     unique: list[dict] = []
