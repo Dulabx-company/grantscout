@@ -38,7 +38,7 @@ def test_romania_region_bucket_exists():
 
 def test_romania_entries_validate():
     entries = romania_entries()
-    assert len(entries) >= 8
+    assert len(entries) >= 9
     for rec in entries:
         msgs = validate.validate(rec)
         msgs = [m for m in msgs if "region" not in m and "deadline" not in m]
