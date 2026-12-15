@@ -2,7 +2,8 @@
 
 Every entry must validate against the grant schema, carry an official
 Croatian https link (HAMAG-BICRO at hamagbicro.hr, the Croatian Science
-Foundation at hrzz.hr, or the Croatian Employment Agency at hzz.hr),
+Foundation at hrzz.hr, the Croatian Employment Agency at hzz.hr, or the
+Ministry of Economy at mingo.gov.hr),
 and have a distinct id; a Croatia region must exist so the region
 calendars/feeds pick the entries up.
 """
@@ -23,6 +24,8 @@ OFFICIAL_PREFIXES = (
     "https://hrzz.hr/",
     "https://www.hzz.hr/",
     "https://hzz.hr/",
+    "https://mingo.gov.hr/",
+    "https://eufondovi.gov.hr/",
 )
 
 
