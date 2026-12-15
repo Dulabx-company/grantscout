@@ -1,0 +1,11 @@
+{
+  "id": "ee-eis-innovation-grant",
+  "title": "Innovation grant (EIS)",
+  "funder": "Estonian Business and Innovation Agency (EIS / Enterprise Estonia)",
+  "region": "Estonia",
+  "sectors": ["innovation", "smes", "prototyping", "research-collaboration"],
+  "deadline": "rolling",
+  "url": "https://eis.ee/en/services/innovatsion-grant/",
+  "summary": "Open voucher for SMEs in the Estonian Business Register to buy development services from research institutions, test labs or IP experts. Covers up to 80% of eligible costs, max EUR 7,500, 20% self-financing; can be applied for up to twice.",
+  "source": "curated"
+}
