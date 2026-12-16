@@ -273,3 +273,19 @@ export function debounce(fn, wait) {
   };
 }
 
+// The thinnest regions in the live dataset, smallest count first (ties
+// A-Z). Feeds the home-page count strip so regions with the fewest
+// programmes stay visible instead of sinking below busier ones.
+export function thinRegions(grants = [], limit = 4) {
+  if (!Array.isArray(grants)) return [];
+  const counts = new Map();
+  for (const g of grants) {
+    if (!g || !g.region) continue;
+    counts.set(g.region, (counts.get(g.region) || 0) + 1);
+  }
+  return [...counts.entries()]
+    .sort((a, b) => a[1] - b[1] || a[0].localeCompare(b[0]))
+    .slice(0, Math.max(0, limit))
+    .map(([region, count]) => ({ region, count }));
+}
+
