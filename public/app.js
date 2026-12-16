@@ -1,4 +1,4 @@
-import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, countClosingSoon, countClosingSoon90, resolveRegionParam, SORT_OPTIONS, createSectorIndex, rankSectorFeeds, rankRegionFeeds, debounce } from "./filter.js";
+import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, countClosingSoon, countClosingSoon90, resolveRegionParam, SORT_OPTIONS, createSectorIndex, rankSectorFeeds, rankRegionFeeds, thinRegions, debounce } from "./filter.js";
 import { daysLeft } from "./daysleft.js";
 import { openInNewTab, safeGrantUrl } from "./links.js";
 import { loadFilters, saveFilters, clearSavedFilters } from "./prefs.js";
@@ -574,6 +574,25 @@ fetch("grants.json")
       els.source.append(opt);
     }
     els.source.value = uniqueSources.includes(wantedSource) ? wantedSource : "";
+    // Thin-region strip: the fewest-programme regions, labelled with
+    // live counts, so they stay visible. Each links the home filter
+    // (?region=) via the region <select> value.
+    const thinEl = document.getElementById("thin-regions");
+    if (thinEl) {
+      const thin = thinRegions(data, 4);
+      thinEl.textContent = "";
+      thinEl.className = "thin-regions";
+      if (thin.length) {
+        thinEl.append(document.createTextNode("Thinnest regions: "));
+        thin.forEach((t, i) => {
+          if (i) thinEl.append(document.createTextNode(" · "));
+          const a = document.createElement("a");
+          a.href = `?region=${encodeURIComponent(t.region)}`;
+          a.textContent = `${t.region} (${t.count})`;
+          thinEl.append(a);
+        });
+      }
+    }
     // shared-link / remembered sector picks can finally be applied.
     applySectors(stickySectors);
     render();
