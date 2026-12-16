@@ -32,9 +32,12 @@ OFFICIAL_PREFIXES = (
 EXPECTED_IDS = {
     "gr-ai-skills-smes",
     "gr-attica-research-innovation-partnerships",
+    "gr-chips-eurohpc-2024-national-cofunding",
     "gr-crete-innovate-startup-support",
     "gr-dut-driving-urban-transitions-2026",
     "gr-horizon-europe-cosfunded-partnerships",
+    "gr-step-defence-inhouse-training-50-99",
+    "gr-step-defence-medium-large-investment",
 }
 
 
@@ -58,7 +61,7 @@ def test_greece_entries_present():
 
 def test_greece_entries_validate():
     entries = greece_entries()
-    assert len(entries) >= 5
+    assert len(entries) >= 8
     for rec in entries:
         msgs = validate.validate(rec)
         msgs = [m for m in msgs if "region" not in m and "deadline" not in m]

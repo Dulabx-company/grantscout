@@ -36,13 +36,36 @@ def hungary_entries():
     return out
 
 
+EXPECTED_IDS = {
+    "hu-2025-111-iparjog-ip-protection",
+    "hu-2025-122-eureka-participation",
+    "hu-2026-122-tet-bilateral-st-cooperation",
+    "hu-dimop-plusz-123a-24-sme-digitalisation-combined-loan",
+    "hu-dimop-plusz-123b-24-sme-digitalisation-loan",
+    "hu-ginop-plusz-143-24-sme-technology-plusz-loan",
+    "hu-ginop-plusz-144-24-sme-technology-budapest-loan",
+    "hu-ginop-plusz-145-25-national-champions-combined-loan",
+    "hu-ginop-plusz-213-24-sme-innovation-capacity",
+    "hu-ginop-plusz-215-26-life-sciences-catalyst",
+    "hu-ginop-plusz-251-25-early-stage-rd-vc",
+    "hu-ginop-plusz-252-26-tech-vc",
+    "hu-kehop-plusz-416-25-sme-energy-efficiency-loan",
+    "hu-widera-travel-grants",
+}
+
+
+def test_hungary_entries_present():
+    ids = {r["id"] for r in hungary_entries()}
+    assert EXPECTED_IDS <= ids, EXPECTED_IDS - ids
+
+
 def test_hungary_region_bucket_exists():
     assert "Hungary" in validate.REGIONS
 
 
 def test_hungary_entries_validate():
     entries = hungary_entries()
-    assert len(entries) >= 6
+    assert len(entries) >= 14
     for rec in entries:
         msgs = validate.validate(rec)
         msgs = [m for m in msgs if "region" not in m and "deadline" not in m]
