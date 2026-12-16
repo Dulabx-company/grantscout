@@ -41,8 +41,8 @@ def belgium_entries() -> list[dict]:
     return [e for e in entries if e.get("region") == "Belgium"]
 
 
-def test_belgium_batch_has_fifteen_entries():
-    assert len(belgium_entries()) == 15
+def test_belgium_batch_has_nineteen_entries():
+    assert len(belgium_entries()) == 19
 
 
 def test_belgium_entries_are_valid_grants():
