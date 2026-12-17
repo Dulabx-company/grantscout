@@ -2,41 +2,90 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — industry grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-10T14:11:32Z</updated>
+  <updated>2026-12-17T01:04:10Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-industry.xml" rel="self" />
   <entry>
     <title>5G and automation for operational industrial benefit</title>
     <id>https://dulabx-company.github.io/grantscout/grants/se-vinnova-5g-automation-industry-2027</id>
     <link href="https://www.vinnova.se/en/calls-for-proposals/advanced-digitalization-industrial-2024-04161/5g-and-automation-for-operational-2026-02219" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Vinnova (Swedish Innovation Agency) · Sweden · deadline 2027-01-19. Vinnova Advanced Digitalisation call for consortia (at least two parties including one Swedish industrial company) developing, testing and verifying solutions where 5G standalone creates operational benefit in industry. Grants of SEK 3-15 million covering up to 50% of eligible costs; projects run 12-36 months.</summary>
   </entry>
   <entry>
     <title>Efficient product development of cyber-physical systems through advanced digitalisation</title>
     <id>https://dulabx-company.github.io/grantscout/grants/se-vinnova-cyber-physical-product-development-2027</id>
     <link href="https://www.vinnova.se/en/calls-for-proposals/advanced-digitalization-industrial-2024-04161/efficient-product-development-of-2026-01892" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Vinnova (Swedish Innovation Agency) · Sweden · deadline 2027-01-19. Vinnova call for industry-driven projects using advanced digitalisation and AI for efficient product development of cyber-physical systems, from requirements to verification and regulatory compliance. Consortia with at least two industrial companies; up to SEK 8 million per project covering max 50% of eligible costs, 12-24 months.</summary>
+  </entry>
+  <entry>
+    <title>Industrial flexible energy control with advanced digitalization</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/se-vinnova-flexible-energy-management-2027</id>
+    <link href="https://www.vinnova.se/en/calls-for-proposals/advanced-digitalization-industrial-2024-04161/industrial-flexible-energy-control-with-2026-02019/" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Vinnova (Swedish Innovation Agency) · Sweden · deadline 2027-01-19. Vinnova Advanced Digitalisation call funding research and innovation projects that use advanced digital technology to make electricity use in Swedish industry more flexible and efficient. At least two participants including a Swedish industry need owner; SEK 2-8 million for 12-24 month projects, up to 50% of eligible costs.</summary>
+  </entry>
+  <entry>
+    <title>STUDI: Studies for Sustainable Industry</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/nl-rvo-studi-sustainable-industry-studies-2026</id>
+    <link href="https://www.rvo.nl/subsidies-financiering/studi/studies-duurzame-industrie" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>RVO.nl (Netherlands Enterprise Agency) · Netherlands · deadline 2027-03-31. STUDI subsidises feasibility or environmental studies that test or demonstrate an innovation helping reduce CO2 emissions in Dutch industry within 10 years of the study. Open 18 May 2026 to 31 March 2027; total budget EUR 28,300,000; up to 50%, 60% or 70% by enterprise size, maximum EUR 4 million per study.</summary>
+  </entry>
+  <entry>
+    <title>Bpifrance Pret Nouvelle Industrie loan for industrial demonstrators and pilot plants</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/fr-bpifrance-pret-nouvelle-industrie</id>
+    <link href="https://www.bpifrance.fr/catalogue-offres/pret-nouvelle-industrie" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Bpifrance, supported by France 2030 · France · deadline rolling. Loan without guarantee or surety from EUR 3,000,000 to EUR 15,000,000 over 10-15 years (max 3-year deferral) for SMEs and mid-caps registered in France funding an industrial demonstrator, pilot plant or new factory for an innovative technology in metropolitan France, DOM or COM.</summary>
+  </entry>
+  <entry>
+    <title>Circular Economy - support for productive reconversion</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/it-invitalia-circular-economy</id>
+    <link href="https://www.invitalia.it/en/incentives-and-tools/circular-economy" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Invitalia (Ministry of Enterprises and Made in Italy) · Italy · deadline rolling. Subsidised loans (up to 50% of eligible expenses) and direct contributions (20% micro/small, 15% medium, 10% large companies) for productive reconversion towards a circular economy, including R&amp;D projects. Resources: EUR 100 million loans plus EUR 40 million contributions. Companies of any size and research organisations; MIMIT Decree of 11 June 2020. Active since 2020-12-10.</summary>
   </entry>
   <entry>
     <title>Industry Fellowship Programme</title>
     <id>https://dulabx-company.github.io/grantscout/grants/research-ireland-industry-fellowship-programme</id>
     <link href="https://www.researchireland.ie/funding/industry-fellowship/" />
-    <updated>2026-12-10T14:11:32Z</updated>
-    <summary>Research Ireland · EU · deadline rolling. Researchers (faculty staff, postdoctoral researchers, late-stage PhD candidates) undertake a fellowship inside a company on a co-developed research project, backed by an Irish research body and an eligible for-profit industry partner. Fellowships last 1-12 months full time or up to 24 months part time; assessments are rolling from 31 March 2027.</summary>
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Research Ireland · Ireland · deadline rolling. Researchers (faculty staff, postdoctoral researchers, late-stage PhD candidates) undertake a fellowship inside a company on a co-developed research project, backed by an Irish research body and an eligible for-profit industry partner. Fellowships last 1-12 months full time or up to 24 months part time; assessments are rolling from 31 March 2027.</summary>
+  </entry>
+  <entry>
+    <title>ON - Zero Interest New Enterprises</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/it-invitalia-on-zero-interest</id>
+    <link href="https://www.invitalia.it/en/incentives-and-tools/zero-interest-new-enterprises" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Invitalia (Ministry of Enterprises and Made in Italy) · Italy · deadline rolling. Mix of interest-free finance (repayable over 10 years) and non-repayable grant covering up to 90% of expenses, for new or developing businesses with predominantly youth or women's participation. Companies under 36 months: projects up to EUR 1.5 million; 36-60 months: up to EUR 3 million. Grant up to 20% of eligible expenditure (under 36 months) or 15% (36-60 months); active throughout Italy.</summary>
+  </entry>
+  <entry>
+    <title>Oman Development Bank Corporate Finance</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-development-bank-corporate-finance</id>
+    <link href="https://db.om/service/corporate-finance" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Oman Development Bank · Oman · deadline rolling. Corporate finance: long-term development loans at 3% for fixed assets and initial working capital, up to OMR 5 million (up to OMR 7.5 million for in-country-value projects), financing 80% of total project cost, terms up to 15 years including grace. Sectors include industry, tourism, logistics, mining, agriculture, health, education and IT.</summary>
+  </entry>
+  <entry>
+    <title>Oman Development Bank SME Finance</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/oman-development-bank-sme-finance</id>
+    <link href="https://db.om/service/SME-Finance" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Oman Development Bank · Oman · deadline rolling. Development Bank SME finance: short- and long-term development loans at 3% interest for fixed assets and working capital, up to OMR 500,000, financing 80% of total project cost, terms up to 15 years including grace. Sectors include education, health, industry, IT, agriculture and livestock, tourism, logistics, mining and fisheries.</summary>
   </entry>
   <entry>
     <title>Oman Future Fund</title>
     <id>https://dulabx-company.github.io/grantscout/grants/oman-future-fund</id>
     <link href="https://www.futurefund.om/FutureFund/Home" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Oman Investment Authority · Oman · deadline rolling. OIA's Future Fund Oman (Jan 2024): 2B OMR over 5 years. Targets 8 sectors: tourism, industry, green energy, ICT, ports/logistics, mining, fisheries, agriculture. 90% to projects, 10% to SMEs (7%) and startups (3%). Up to OMR 100M/project, max 40% equity. Managed by Tanmia, ITHCA, Omantel, Cyfr Capital. Apply via futurefund.om; review up to 3 months.</summary>
   </entry>
   <entry>
     <title>SMEDA Second Financing Program - Industrial and Service Projects</title>
     <id>https://dulabx-company.github.io/grantscout/grants/smeda-industrial-service-financing</id>
     <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=1" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Financing for industrial projects, manufacturing, service, franchising, mining, logistics, tourism and agricultural/fisheries projects. Up to OMR 250,000 with a 2% administrative fee; the committee may require up to 10% of investment cost from the applicant. Omani nationals aged 18-55 who complete the Authority training may apply via the Oman Development Bank.</summary>
   </entry>
 </feed>

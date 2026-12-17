@@ -2,188 +2,272 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — manufacturing grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-10T14:11:32Z</updated>
+  <updated>2026-12-17T01:04:10Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-manufacturing.xml" rel="self" />
+  <entry>
+    <title>Integrator: supply-chain integration support worth 13.87 million EUR (apply by 31 December 2026)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/hr-mingo-integrator-2026</id>
+    <link href="https://mingo.gov.hr/otvoreni-pozivi-9725/9725" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Ministry of Economy (MINGO), EU Competitiveness and Cohesion Programme 2021-2027 · Croatia · deadline 2026-12-31. The Ministry of Economy page states that the Integrator call (PK.1.3.08) is open until 31 December 2026, with 13,868,360 EUR available. Grants run 300,000-820,000 EUR at up to 50% for main activities. Applicants are micro, small and medium-sized enterprises in partnership with at least two partners. Suspended 3 July 2026, reopened 17 November 2026.</summary>
+  </entry>
+  <entry>
+    <title>S3 process innovation support for manufacturing SMEs worth 17.19 million EUR (apply by 31 December 2026)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/hr-mingo-s3-process-innovation-2026</id>
+    <link href="https://mingo.gov.hr/otvoreni-pozivi-9725/9725" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Ministry of Economy (MINGO), EU Competitiveness and Cohesion Programme 2021-2027 · Croatia · deadline 2026-12-31. The Ministry of Economy page states that the S3 process innovation call (PK.1.3.11) is open until 31 December 2026, with 17,188,524 EUR available. Grants run from 150,000 EUR to 450,000 EUR. Applicants are micro, small and medium-sized enterprises in manufacturing (NKD sector C) whose innovation falls in an S3 thematic priority area.</summary>
+  </entry>
+  <entry>
+    <title>STEP - Inovacao Produtiva - Energia</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/pt-compete2030-step-inovprod-energia-2026</id>
+    <link href="https://compete2030.gov.pt/avisos/step-inovacao-produtiva_energia_compete2030-2026-12/" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>COMPETE 2030 (Portugal 2030) · Portugal · deadline 2027-01-04. Productive investment under STEP manufacturing critical technologies and/or strengthening their value chains in clean and resource-efficient technologies, for companies of any size in Norte, Centro and Alentejo. Budget 100M EUR FEDER, max 70% co-financing; applications 30/09/2026 to 04/01/2027 (17:00).</summary>
+  </entry>
+  <entry>
+    <title>8th CHINEKA Spain-China call for bilateral industrial R&amp;D projects</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/es-cdti-chineka-8th</id>
+    <link href="https://www.cdti.es/8a-llamada-espana-china-para-proyectos-bilaterales-de-id" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>CDTI, Spain &amp; MOST (DIC), China · Spain · deadline 2027-01-15. Market-oriented industrial R&amp;D (2-3 years) in 10 priority sectors, by consortia with at least one Spanish company and one independent Chinese entity; Spanish-side budget from EUR 175K; up to 25 projects, China up to CNY 3M per project, Spain via CDTI IDI/INNOGLOBAL FEDER. Opened 30 Oct 2026; CDTI deadline 15 Jan 2027; national funding requests by 26 Feb 2027.</summary>
+  </entry>
   <entry>
     <title>Eureka SMART Call 2026</title>
     <id>https://dulabx-company.github.io/grantscout/grants/fi-business-finland-eureka-smart-2026</id>
     <link href="https://www.businessfinland.fi/en/services/funding/calls/2026/eureka-smart-call-2026/" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Business Finland · Finland · deadline 2027-01-26. Business Finland Eureka SMART Call 2026, an industry-driven Eureka Cluster promoting advanced manufacturing technologies through international consortia. Companies and research organisations may participate; Business Finland may fund joint Co-Innovation applications. Project Outline deadline 26 January 2027 on the SMART timetable.</summary>
+  </entry>
+  <entry>
+    <title>EU support for Cyber Resilience Act investments (SECURE)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/be-vlaio-cra-secure-2027</id>
+    <link href="https://www.vlaio.be/nl/nieuws/europese-steun-voor-investeringen-cyberveiligheid" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>VLAIO (Flemish government), via the EU Digital Europe programme SECURE project · Belgium · deadline 2027-01-29. Micro-enterprises and SMEs investing in cyber security in line with the Cyber Resilience Act (for example securing products with digital elements) can obtain EU support: a 50% subsidy of eligible project costs, max EUR 30,000 per project, from the Digital Europe SECURE budget of EUR 11.5 million. Projects last up to 180 days; call open until 29 January 2027.</summary>
+  </entry>
+  <entry>
+    <title>Support for medium and large enterprises in STEP strategic technologies and Defence (Competitiveness Programme)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/gr-step-defence-medium-large-investment</id>
+    <link href="https://21-27.antagonistikotita.gr/enischysi-mesaion-kai-megalon-epicheiriseon-se-tomeis-stratigikon-technologion-gia-tin-evropi-step-kai-amynas-asfaleias-defence/" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Special Management Service, Competitiveness Programme ESPA 2021-2027 · Greece · deadline 2027-01-29. Competitiveness Programme action (EUR 100m ERDF, EUR 50m each for STEP and Defence): investment plans of EUR 2-6m by existing medium/large enterprises outside Attica for new critical-technology or defence capacity; 30-50% intensity, max grant EUR 3m. Via OPSKE 30/11/2026 to 29/01/2027 15:00.</summary>
+  </entry>
+  <entry>
+    <title>Circular-economy and digital business models for wood-processing companies</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/si-govsi-wood-circular-digital-models</id>
+    <link href="https://www.gov.si/zbirke/javne-objave/dodaj-javna-objava-261203091936/" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Ministry of Economic Development and Labour (gov.si); European Regional Development Fund (ERDF), Cohesion Policy 2021-2027 · Slovenia · deadline 2027-02-01. Call for wood-processing and furniture companies (SKD divisions 16 and 31) introducing sustainable, circular and digital transformation. Up to 15.72M EUR total (ERDF): strategy preparation up to 75% co-financing, implementation investments 200K-3M EUR at up to 50%. First deadlines 1 February 2027 (strategy) and 1 March 2027 (implementation).</summary>
+  </entry>
+  <entry>
+    <title>Regional Programme Vest: SME innovation pre-selection call (ADR Vest)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/ro-adrvest-sme-innovation-preselectie-2026</id>
+    <link href="https://adrvest.ro/25-de-milioane-de-euro-pentru-inovare-in-regiunea-vest-finantari-de-pana-la-25-milioane-de-euro-pentru-imm-urile-care-dezvolta-proiecte-in-parteneriat-cu-organizatii-de-cercetare/" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>West Regional Development Agency (ADR Vest), Regional Programme Vest 2021-2027 · Romania · deadline 2027-02-26. Pre-selection call for project concept notes under 'Support for innovation in SMEs', EUR 25,000,000 total. Grants EUR 200,000-2,500,000 (max EUR 1,500,000 R&amp;D; max EUR 1,000,000 production capacity). Micro/small/medium enterprises in West Region as leader with research organisations. Concept notes by 26/02/2027.</summary>
+  </entry>
+  <entry>
+    <title>STEP West: incentives for developing and producing strategic technologies for Europe</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/si-aris-step-zahod-strategic-tech-2027</id>
+    <link href="https://www.gov.si/zbirke/javne-objave/javni-razpis-step-zahod-spodbude-za-razvoj-in-proizvodnjo-strateskih-tehnologij-za-evropo/" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Ministry of Economic Development and Labour (gov.si), implemented by the Slovenian Research and Innovation Agency (ARIS); EU STEP platform · Slovenia · deadline 2027-04-01. Open call for companies and public research organisations in the Western Slovenia cohesion region on critical and emerging strategic technologies (digital and deep tech, clean and resource-efficient tech, biotech). 30M EUR total. Modules for R&amp;D, test and experimental infrastructure, and setting up or expanding production. Applications close 1 April 2027 at 14:00 via ARIS Digital Forms.</summary>
+  </entry>
+  <entry>
+    <title>PR Nord-Vest 132.A.2: Initial SME investments in smart-specialisation parks</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/ro-adrnv-132a2-sme-smart-parks</id>
+    <link href="https://regionordvest.ro/apel-prnv-2024-132-a-2-1-sprijinirea-dezvoltarii-unor-investitii-initiale-ale-unor-imm-uri-in-cadrul-parcurilor-de-specializare-inteligenta/" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>North-West Regional Development Agency (ADR Nord-Vest), Regional Programme Nord-Vest 2021-2027 · Romania · deadline 2027-05-31. Call PRNV/2024/132.A.2/1 (budget RON 327,859,581.15) supporting initial investments by SMEs inside smart-specialisation parks in North-West Romania. Eligible applicants are SMEs that have signed a concession contract for a plot within a smart-specialisation park. Applications open via MySMIS until 31 May 2027, 10:00.</summary>
   </entry>
   <entry>
     <title>BDB Finance</title>
     <id>https://dulabx-company.github.io/grantscout/grants/bdb-finance</id>
     <link href="https://www.bdb-bh.com/financial-services/finance/" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Bahrain Development Bank · Bahrain · deadline rolling. Bahrain Development Bank financing (Islamic Sharia compliant and conventional) from BHD 3,000 for assets such as plant or machinery, or working capital, with repayment and grace periods for sectors including manufacturing, ICT, agribusiness, healthcare, tourism and education.</summary>
   </entry>
   <entry>
     <title>CDTI R&amp;D projects (Proyectos de I+D)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/es-cdti-proyectos-id</id>
     <link href="https://www.cdti.es/ayudas/proyectos-de-i-d" />
-    <updated>2026-12-10T14:11:32Z</updated>
-    <summary>CDTI (Centro para el Desarrollo Tecnológico y la Innovación), Spain · EU · deadline rolling. CDTI partially repayable loans for company R&amp;D that creates or significantly improves products, services or processes: single-company or national consortium (2-6 firms) modes, plus international and EU-cooperation lines. Open year-round; up to 85% of approved budget, minimum eligible 175,000 EUR, 12-36 month projects; 10-15 year repayment.</summary>
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>CDTI (Centro para el Desarrollo Tecnológico y la Innovación), Spain · Spain · deadline rolling. CDTI partially repayable loans for company R&amp;D that creates or significantly improves products, services or processes: single-company or national consortium (2-6 firms) modes, plus international and EU-cooperation lines. Open year-round; up to 85% of approved budget, minimum eligible 175,000 EUR, 12-36 month projects; 10-15 year repayment.</summary>
   </entry>
   <entry>
     <title>CDTI innovation projects (Proyectos de Innovación)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/es-cdti-proyectos-innovacion</id>
     <link href="https://www.cdti.es/proyectos-de-innovacion" />
-    <updated>2026-12-10T14:11:32Z</updated>
-    <summary>CDTI (Centro para el Desarrollo Tecnológico y la Innovación), Spain · EU · deadline rolling. CDTI partially repayable loans for applied, near-market innovation: Línea Directa de Innovación (emerging-technology adoption), Línea Directa de Expansión (technology investment in disadvantaged regions, including DANA-affected areas), LIEE lines for test and experimentation infrastructure, and FEMPA-cofinanced aquaculture and fish-processing investment.</summary>
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>CDTI (Centro para el Desarrollo Tecnológico y la Innovación), Spain · Spain · deadline rolling. CDTI partially repayable loans for applied, near-market innovation: Línea Directa de Innovación (emerging-technology adoption), Línea Directa de Expansión (technology investment in disadvantaged regions, including DANA-affected areas), LIEE lines for test and experimentation infrastructure, and FEMPA-cofinanced aquaculture and fish-processing investment.</summary>
   </entry>
   <entry>
     <title>Entrepreneurs Resilience Fund (Sheraa)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/entrepreneurs-resilience-fund</id>
     <link href="https://www.sheraa.ae/erf" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Sharjah Entrepreneurship Center (Sheraa) · UAE · deadline rolling. AED 5 million equity-free fund delivering non-dilutive grants plus in-kind advisory and marketing support to UAE startups and SMEs operating in sectors critical to national resilience (manufacturing, food security, healthcare, logistics). Minimum one year of operations required. Priority to Sheraa portfolio companies and Sharjah-licensed businesses.</summary>
   </entry>
   <entry>
     <title>First Financing Program — In-Country Value (ICV)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/smea-first-financing-icv</id>
     <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=0" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. SMEDA First Financing Program (ICV) supports business opportunities through strategic partnerships with private sector institutions/companies, fostering SME growth. Facilitates industry localization by enabling SMEs to provide essential services and production-related goods while strengthening market presence. Apply via Oman Development Bank website. Part of SMEDA's 10 financing programmes.</summary>
   </entry>
   <entry>
     <title>Future Factories Program</title>
     <id>https://dulabx-company.github.io/grantscout/grants/mim-future-factories-program</id>
     <link href="https://future-factories.mim.gov.sa/en" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Ministry of Industry and Mineral Resources (MIM) · Saudi Arabia · deadline rolling. National programme to transform 4,000 factories with Industry 4.0 and Operational Excellence. Uses SIRI to assess maturity, target SIRI Level 2+. Open to all licensed factories. Provides consulting, assessment, roadmaps, training via digital capability centres, and incentive access (incl. digital grants) for achievers. Free SIRI assessment and roadmap.</summary>
   </entry>
   <entry>
     <title>Innovative Factories Grants</title>
     <id>https://dulabx-company.github.io/grantscout/grants/mim-innovative-factories-grants</id>
     <link href="https://www.mim.gov.sa/en/initiatives-programs/industrial-sector-initiatives/industrial-sector-support-initiative/Innovative-Factories-Promotion-Initiative" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Ministry of Industry and Mineral Resources (MIM) · Saudi Arabia · deadline rolling. Grants up to SAR 2M (max 70% of cost) for industrial R&amp;D and innovation projects at TRL 4–7. For national factories, inventors, entrepreneurs, and joint factory-R&amp;D projects. Requires Saudi nationality/license, implementation plan, financial capacity. 20% upfront; milestone-based payments (min 3). Budget caps: 40% workforce, 75% equipment, 15% travel/training, 15% misc. Apply to iip@mim.gov.sa.</summary>
   </entry>
   <entry>
     <title>Khalifa Fund SME Financing Programmes</title>
     <id>https://dulabx-company.github.io/grantscout/grants/khalifa-fund-sme-financing</id>
     <link href="https://www.khalifafund.ae/services/funding-scheme/" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Khalifa Fund for Enterprise Development · UAE · deadline rolling. Financing ecosystem of seven programmes for Emirati entrepreneurs and Abu Dhabi-based businesses: First-time Founders Loan, AI &amp; Robotics Loan, Revolving Loan, Small Loan, Working Capital Loan, Fixed Assets Loan and Expansion Loan, covering establishment through expansion and operational efficiency.</summary>
   </entry>
   <entry>
     <title>Logistics Support Program for Imports</title>
     <id>https://dulabx-company.github.io/grantscout/grants/qdb-situation-room-logistics-support-imports</id>
     <link href="https://www.qdb.qa/about/news/initiatives/situationroom2026" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Qatar Development Bank (QDB) · Qatar · deadline rolling. Financial assistance to offset rising shipping and transportation costs for factories in priority sectors (food, healthcare, ancillary industries) importing relevant materials. Dedicated programme under QDB Situation Room activated for regional developments. Eligibility: Qatar-based factories in priority sectors. Contact: situationroom@qdb.qa or +974 4430 0000.</summary>
   </entry>
   <entry>
     <title>MIM Standard Incentive Grants</title>
     <id>https://dulabx-company.github.io/grantscout/grants/mim-standard-incentive-grants</id>
     <link href="https://industry.sa/en/services/standard_incentive" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Ministry of Industry and Mineral Resources (MIM) · Saudi Arabia · deadline rolling. Non-repayable grants up to SAR 50M/project (max 35% of costs) for manufacturing products with no local production. Split 50% construction, 50% production. Min 25% equity. Via Senaei platform. SAR 10B allocated. Phase 1: chemicals, automotive, machinery. 12-week service. Localizes value chains, boosts non-oil exports.</summary>
   </entry>
   <entry>
     <title>QDB Agricultural Projects Financing Program</title>
     <id>https://dulabx-company.github.io/grantscout/grants/qdb-agricultural-projects-financing</id>
     <link href="https://www.qdb.qa/financing-and-funding/direct-financing/agriculture-projects" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Qatar Development Bank · Qatar · deadline rolling. QDB financing for Qatar-based licensed natural or industrial agriculture companies. Up to 80% of approved project cost, profit rate 1% natural or 3-5% industrial, tenor up to 15 years with up to 3 years grace. Covers equipment, infrastructure, utilities, raw materials and processing.</summary>
   </entry>
   <entry>
     <title>QDB Direct Financing and Advisory</title>
     <id>https://dulabx-company.github.io/grantscout/grants/qdb-direct-financing</id>
     <link href="https://www.qdb.qa/Financing-And-Funding/Direct-Financing" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Qatar Development Bank · Qatar · deadline rolling. QDB provides direct financing (up to 60% of project cost), advisory bundles, and programme-specific grants including the Go Digital transformation grant, M&amp;A sell-side advisory grant, trademark registration grant (Oqood), and certification export grant. Also runs the Reyada portal integrating enterprise development and training services.</summary>
   </entry>
   <entry>
     <title>QDB National Funding Gate (TAMKEEN)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/qdb-tamkeen-national-funding-gate</id>
     <link href="https://www.qdb.qa/en/about/news/news/qatar-development-bank-launches-two-new-programs" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Qatar Development Bank (QDB) · Qatar · deadline rolling. Unified digital platform for business financing in Qatar launched by QDB in 2026. Covers grants, guarantees and loans including Situation Room programmes: Working Capital Stabilization Guarantee for services, Working Capital Stabilization Program for factories, Supply Chain Financing, Raw Material Inventory Financing, and Logistics Support Fund Grant.</summary>
   </entry>
   <entry>
     <title>Raw Material Inventory Financing</title>
     <id>https://dulabx-company.github.io/grantscout/grants/qdb-situation-room-raw-material-inventory-financing</id>
     <link href="https://www.qdb.qa/about/news/initiatives/situationroom2026" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Qatar Development Bank (QDB) · Qatar · deadline rolling. Direct QDB financing for factories in priority sectors (food, healthcare, ancillary industries) to strengthen raw material inventory and prepare for potential supply chain disruptions. Part of QDB Situation Room suite for regional developments. Eligibility: Qatar-based factories in priority sectors. Contact: situationroom@qdb.qa or +974 4430 0000.</summary>
   </entry>
   <entry>
     <title>SIDF Mutajadeda Renewable Program</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sidf-renewable-program</id>
     <link href="https://www.sidf.gov.sa/en/FinancialSolutions/Incentive-Programs/Mutajadeda" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Saudi Industrial Development Fund (SIDF) · Saudi Arabia · deadline rolling. Financing for renewable energy: component manufacturing, independent production, distributed generation. Dedicated manufacturing track: repayment up to 12 years, grace up to 36 months, up to 75% of project cost. Targets manufacturing at all stages. Source: Monshaat catalyst listing &amp; SIDF Renewable Program page.</summary>
+  </entry>
+  <entry>
+    <title>SIDF Project Financing</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sidf-project-financing</id>
+    <link href="https://www.sidf.gov.sa/FinancialSolutions/financialSolutionsServices/ProjectFinancing" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Saudi Industrial Development Fund (SIDF) · Saudi Arabia · deadline rolling. Long-term financing to support the establishment and expansion of projects in the Kingdom. Open to institutions and companies from within the Kingdom or abroad wishing to establish factories in Saudi Arabia, existing or new clients. Medium to long-term, up to 20 years.</summary>
   </entry>
   <entry>
     <title>SIDF Tanafusiya Programme — Factory Digitalisation &amp; Energy Efficiency</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sidf-tanafusiya</id>
     <link href="https://www.sidf.gov.sa/en/FinancialSolutions/Incentive-Programs/Tanafusiya" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Saudi Industrial Development Fund (SIDF) · Saudi Arabia · deadline rolling. Financing for existing factories adopting digital transformation or energy efficiency projects. Two tracks: energy efficiency (auditing and management systems) and Industry 4.0 digitization. Repayment ≥7 years, grace up to 24 months, fast-track within 8 weeks. Requires audited financials for past 3 years.</summary>
   </entry>
   <entry>
     <title>SIDF Tawteen Programme — Supply Chain Localization Financing</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sidf-tawteen</id>
     <link href="https://www.sidf.gov.sa/en/FinancialSolutions/Incentive-Programs/Tawteen" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Saudi Industrial Development Fund (SIDF) · Saudi Arabia · deadline rolling. Preferential financing for SMEs that supply major Saudi partner companies (Aramco/IKTVA, SABIC/Nusaned, Ma'aden, STC/Rawafed, SEC/Bena). Replaces imported products with locally manufactured alternatives. Repayment period of no less than 7 years; grace period up to 24 months. Fast-track assessment for projects with a purchase agreement from a partner entity. Source: SIDF Tawteen programme page.</summary>
   </entry>
   <entry>
     <title>SMEDA Third Financing Program - Working Capital and Fixed Assets</title>
     <id>https://dulabx-company.github.io/grantscout/grants/smeda-working-capital-financing</id>
     <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=2" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Financing for existing SME projects covering raw materials, inventory, salaries, transport, maintenance and fixed asset investment. Target sectors include manufacturing, technology and natural resources. Up to OMR 100,000 with a 2% administrative fee; repayment up to 10 years after a grace period of up to two years.</summary>
   </entry>
   <entry>
     <title>Saudi EXIM Bank Jusoor Initiative (Bridges Initiative)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/saudi-exim-jusoor-initiative</id>
     <link href="https://saudiexim.gov.sa/en/FinServices/Pages/Jusoor.aspx" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Saudi Export-Import Bank (Saudi EXIM Bank) · Saudi Arabia · deadline rolling. Strategic initiative for manufacturers to access global supply chain financing via trade credit insurance. Reinsurance with 70+ countries' ECAs/insurers. Manufacturer submits form to Saudi EXIM; supplier's ECA insures; Saudi EXIM reinsures. Covers raw materials, equipment, capital goods for strategic industries (mining, automotive, aviation, renewables). All sectors except crude oil.</summary>
   </entry>
   <entry>
     <title>Saudi EXIM Bank Pre-Export Financing</title>
     <id>https://dulabx-company.github.io/grantscout/grants/saudi-exim-pre-export-financing</id>
     <link href="https://saudiexim.gov.sa/en/FinServices/Pages/Pre-Export-Financing.aspx" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Saudi Export-Import Bank (Saudi EXIM Bank) · Saudi Arabia · deadline rolling. Short-term financing for local exporters to purchase production inputs pre-export. Up to 90% of supplier invoices. After purchase order with international buyer, Saudi EXIM disburses to suppliers. Exporter assigns export proceeds to Saudi EXIM; buyer pays Saudi EXIM which remits to exporter net of financing. All sectors eligible. Fully digital via Saudi EXIM portal.</summary>
   </entry>
   <entry>
     <title>Second Financing Program - Industrial and Service Projects</title>
     <id>https://dulabx-company.github.io/grantscout/grants/oman-sme-second-financing-industrial-service</id>
     <link href="https://www.sme.gov.om/en/funding-programs-related-to-the-authority-desc/?ID=1" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. Riyada Second Financing Program backs industrial, manufacturing, service, franchising, mining, logistics, tourism and agricultural and fisheries projects for new and existing SMEs. Financing limit up to OMR 250,000. Applications are submitted via the Oman Development Bank website.</summary>
   </entry>
   <entry>
     <title>Shareek Partnership Programme (MISA)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/shareek-misa</id>
     <link href="https://misa.gov.sa/en/" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Ministry of Investment Saudi Arabia (MISA) · Saudi Arabia · deadline rolling. Government partnership programme facilitating investment collaborations between MISA and major investors. Minimum cumulative Saudi investment of USD 5.2 billion by 2030; qualifying projects eligible for additional USD 106 million in government funding alongside loans, grants and co-investment. Special regulatory support included.</summary>
   </entry>
   <entry>
     <title>Sheraa Entrepreneurs Resilience Fund</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sheraa-entrepreneurs-resilience-fund</id>
     <link href="https://sheraa.ae/erf" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Sharjah Entrepreneurship Center (Sheraa) · UAE · deadline rolling. AED 5 million equity-free grant fund launched April 2026 by Sheraa to support Sharjah-based startups and SMEs in national resilience sectors including manufacturing, food security, and healthcare. Fast-tracked evaluation; combines non-repayable grants with operational support and marketing exposure. Priority given to portfolio companies and Sharjah-licensed businesses.</summary>
+  </entry>
+  <entry>
+    <title>Support for investments (EIS)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/ee-eis-support-for-investments</id>
+    <link href="https://eis.ee/en/services/support-for-investments/" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Estonian Business and Innovation Agency (EIS / Enterprise Estonia) · Estonia · deadline rolling. Open grant for entrepreneurs planning new fixed-asset investments of at least EUR 6.7-10 million to create higher added value. Maximum grant EUR 3,000,000 with at least 85% self-financing; preliminary consultation required.</summary>
   </entry>
   <entry>
     <title>Tanafusiya Accelerator Track — Industry 4.0 &amp; Energy Efficiency Financing</title>
     <id>https://dulabx-company.github.io/grantscout/grants/mim-tanafusiya-accelerator</id>
     <link href="https://www.mim.gov.sa/en/initiatives-programs/industrial-sector-initiatives/industrial-sector-support-initiative/Promising-Factories-Initiative" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Ministry of Industry and Mineral Resources (MIM) / Saudi Industrial Development Fund (SIDF) · Saudi Arabia · deadline rolling. Financing for brownfield factories adopting automation, digitization, energy efficiency (Industry 4.0). Up to 75% of cost, grace period to 24 months, tenor min 7 years. Requires: active licensed factory, proven tech, feasibility, SIDF Tanafusiya loan, apply via ministry platform. Targets competitiveness via smart machine systems. Must implement within initiative period.</summary>
   </entry>
   <entry>
     <title>Working Capital Stabilization Program</title>
     <id>https://dulabx-company.github.io/grantscout/grants/qdb-situation-room-working-capital-stabilization</id>
     <link href="https://www.qdb.qa/about/news/initiatives/situationroom2026" />
-    <updated>2026-12-10T14:11:32Z</updated>
+    <updated>2026-12-17T01:04:10Z</updated>
     <summary>Qatar Development Bank (QDB) · Qatar · deadline rolling. Direct financing for factories in priority sectors (food, healthcare, ancillary industries) tailored to operational working capital needs. Part of QDB Situation Room suite for regional developments. Supports Qatar-based factories facing liquidity challenges from supply chain disruptions or rising costs. Contact: situationroom@qdb.qa or +974 4430 0000.</summary>
   </entry>
 </feed>

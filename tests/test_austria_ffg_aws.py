@@ -30,8 +30,8 @@ def austria_entries() -> list[dict]:
     return [e for e in entries if e.get("region") == "Austria"]
 
 
-def test_austria_batch_has_eight_entries():
-    assert len(austria_entries()) == 8
+def test_austria_entries_total():
+    assert len(austria_entries()) == 12
 
 
 def test_austria_entries_are_valid_grants():

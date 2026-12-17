@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — green-technology grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-17T01:04:10Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-green-technology.xml" rel="self" />
+  <entry>
+    <title>Small-scale green test, demonstration and development facilities</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/dk-innofond-small-green-tdu-facilities-2027</id>
+    <link href="https://danmarksinnovationsfond.dk/en/calls/small-scale-green-test-demonstration-and-development-facilities/" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Innovation Fund Denmark · Denmark · deadline 2027-01-12. Innovation Fund Denmark programme supporting establishment, upgrading or expansion of small-scale green test, demonstration and development (TDU) facilities so new green technologies reach impact faster. Open to companies, research and knowledge institutions, GTS institutes and other organisations; up to 50% co-financing, DKK 3-25 million per project from a DKK 79.2 million pool.</summary>
+  </entry>
+  <entry>
+    <title>Grand Solutions 2027 (Phase 1): Green research, technology and innovation</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/dk-innofond-grand-solutions-green-2027</id>
+    <link href="https://danmarksinnovationsfond.dk/en/calls/grand-solutions-2027-phase-1-green-research-technology-and-innovation/" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Innovation Fund Denmark · Denmark · deadline 2027-03-02. Grand Solutions 2027 phase 1 on green research, technology and innovation: a two-phase Innovation Fund Denmark call where phase 1 is a Letter of Interest in e-grant. E-grant opens for Letters of Interest on 18 December 2026 and the phase 1 deadline is 2 March 2027; phase 2 deadline is 9 September 2027 for invited applicants.</summary>
+  </entry>
+</feed>

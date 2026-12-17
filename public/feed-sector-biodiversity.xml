@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — biodiversity grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-17T01:04:10Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-biodiversity.xml" rel="self" />
+  <entry>
+    <title>BiodivFuture 2026-2027: Novel ecosystems joint call (UEFISCDI)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/ro-uefiscdi-biodivfuture-2026-2027</id>
+    <link href="https://uefiscdi.gov.ro/biodiversa-plus" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Executive Agency for Higher Education, Research, Development and Innovation Funding (UEFISCDI), Biodiversa+ European Partnership for Biodiversity · Romania · deadline 2027-04-16. Biodiversa+ 2026-2027 joint call BiodivFuture on novel ecosystems: biodiversity, socio-ecological consequences and future trajectories. Consortia from at least three funding countries (at least two EU/associated). EUR 500,000 allocated for Romania via UEFISCDI. Pre-proposals by 10/11/2026; full proposals by 16/04/2027, 12:00 CEST.</summary>
+  </entry>
+  <entry>
+    <title>TA CR Biodiversity Partnership joint call 2026 (BiodivFuture)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/cz-tacr-biodiversity-call-2026</id>
+    <link href="https://tacr.gov.cz/en/biodiversity-partnership/" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Technology Agency of the Czech Republic (TA CR) · Czechia · deadline 2027-04-16. Biodiversa+ Call 2026 BiodivFuture funds transnational research on novel ecosystems and nature restoration. TA CR indicative budget EUR 1,000,000, up to EUR 170,000 per project at 80% intensity for research organisations, enterprises and state organisational units; full proposals by 16 April 2027.</summary>
+  </entry>
+  <entry>
+    <title>BG14MFPR001-1.012: Specific equipment for fishing vessels, environment and biodiversity</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/bg-pmdra-fishing-vessel-equipment-1012</id>
+    <link href="https://eumis2020.government.bg/en/327e3888/Procedure/Info/1007fb47-81e2-485d-af52-b7525f4817cf" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Maritime, Fisheries and Aquaculture Programme for Bulgaria (PMDRA) · Bulgaria · deadline 2027-04-30. Support for fishing-vessel operators to raise resource and energy efficiency, apply sustainable fishing methods and protect biodiversity in the Black Sea and Danube under PMDRA. Final application window ends 30 April 2027.</summary>
+  </entry>
+</feed>

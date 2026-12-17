@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — green-investment grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-17T01:04:10Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-green-investment.xml" rel="self" />
+  <entry>
+    <title>VLAIO ecologiepremie+ investment aid for listed ecological technologies</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/be-vlaio-ecologiepremie</id>
+    <link href="https://www.vlaio.be/nl/subsidies-financiering/ecologiepremie" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Agentschap Innoveren &amp; Ondernemen (VLAIO) · Belgium · deadline rolling. Financial aid for companies investing in a technology from VLAIO's limitative technology list, covering the themes cooling, transport, heat/heating, water and various. The ecologiepremie+ aims to stimulate companies to organise their processes in a sustainable, climate-friendly, circular and energy-efficient way.</summary>
+  </entry>
+  <entry>
+    <title>VLAIO strategic ecological support for large ecological investments</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/be-vlaio-strategische-ecologiesteun</id>
+    <link href="https://www.vlaio.be/nl/subsidies-financiering/strategische-ecologiesteun" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Agentschap Innoveren &amp; Ondernemen (VLAIO) · Belgium · deadline rolling. Flemish support for SMEs and large companies investing in non-standardisable ecological technologies that are not on the limitative technology list of the classic ecologiepremie+ aid. It targets large ecological investments with a minimum of EUR 1.5 million in eligible investments. The aid rate is 20 to 55%, depending on company size and technology.</summary>
+  </entry>
+</feed>
