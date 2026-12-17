@@ -1,0 +1,11 @@
+{
+  "id": "de-kfw-unternehmen-finanzierung",
+  "title": "KfW unternehmerische Förderung",
+  "funder": "KfW Bankengruppe — ERP-Fonds für reconstruction",
+  "region": "Germany",
+  "sectors": ["sme", "finanzierung", "wachstum", "digitalisierung"],
+  "deadline": "rolling",
+  "url": "https://www.kfw.de/inlandsfoerderung/Unternehmen/",
+  "summary": "ERP-Förderkredite und -Garantien für Unternehmen aller Größenordnungen: Existenzgründung, Wachstum, Digitalisierung, Innovation und Internationalisierung; bis zu 25 Millionen € in den höheren Stufen, variable Konditionen nach Projektart und Unternehmensgröße.",
+  "source": "curated"
+}

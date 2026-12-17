@@ -1,0 +1,11 @@
+{
+  "id": "de-exist-forschungstransfer",
+  "title": "EXIST Forschungstransfer",
+  "funder": "Bundesministerium für Wirtschaft und Energie (BMWE) — via Projektträger Jülich (PtJ)",
+  "region": "Germany",
+  "sectors": ["deeptech", "innovation", "research", "startup"],
+  "deadline": "rolling",
+  "url": "https://exist.de/programm/forschungstransfer/",
+  "summary": "Two-phase funding for research-intensive startup projects from universities and research institutions with high technical risk and extensive R&D work; Phase 1 up to 250,000 €, Phase 2 up to 180,000 € for tech transfer to market-ready prototypes.",
+  "source": "curated"
+}
