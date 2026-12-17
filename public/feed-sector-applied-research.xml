@@ -1,28 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>GrantScout — applied research grants</title>
+  <title>GrantScout — applied-research grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-10T14:11:32Z</updated>
+  <updated>2026-12-17T01:04:10Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-applied-research.xml" rel="self" />
   <entry>
-    <title>NWO Open Technology Programme 2027</title>
-    <id>https://dulabx-company.github.io/grantscout/grants/nwo-open-technology-programme-2027</id>
-    <link href="https://www.nwo.nl/en/calls/open-technology-programme-2027" />
-    <updated>2026-12-10T14:11:32Z</updated>
-    <summary>Dutch Research Council (NWO) · EU · deadline 2027-12-10. Applied and technical-scientific research without disciplinary boundaries, run by NWO's Applied and Engineering Sciences domain. Rolling submissions 12 January to 10 December 2027 (14:00 CET) from Dutch universities and KNAW/NWO institutes. Up to EUR 950,000 per project (EUR 1,050,000 with investments over EUR 150,000), 3-6 years, co-funding of at least 10 per cent. Call budget EUR 25.9M.</summary>
+    <title>TA CR SIGMA DC2 19th call: early-career researchers in applied research</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/cz-tacr-sigma-dc2-19</id>
+    <link href="https://tacr.gov.cz/program-sigma-vyhlaseni-19-verejne-souteze-dilci-cil-2-zacinajici-vyzkumnici-vyzkumnice/" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Technology Agency of the Czech Republic (TA CR) · Czechia · deadline 2027-01-20. TA CR's 19th SIGMA Sub-objective 2 call supports collaboration between early-career researchers and the applied research sector, including equal opportunities in applied research projects. Proposals via SISTA from 3 December 2026 until 20 January 2027 (16:29:59); project duration 12-36 months starting July-September 2027.</summary>
   </entry>
   <entry>
-    <title>Innovative solutions of the future in advanced life science</title>
-    <id>https://dulabx-company.github.io/grantscout/grants/sv-vinnova-2026-01816</id>
-    <link href="https://www.vinnova.se/en/calls-for-proposals/call-for-proposals-for-initiating-2026-01816/innovative-solutions-of-the-future-in-2026-01895/" />
-    <updated>2026-12-10T14:11:32Z</updated>
-    <summary>Vinnova · EU · deadline rolling. Apply for funding for collaborative projects where companies, academia and other relevant actors together develop innovative and sustainable technologies, products and processes in life science that meet the needs of the future. Up to SEK 3 million over 12 months.</summary>
+    <title>TA CR SIGMA DC1 20th call: Research to Business (Z vyzkumu do byznysu)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/cz-tacr-sigma-dc1-20</id>
+    <link href="https://tacr.gov.cz/program-sigma-vyhlaseni-20-verejne-souteze-dilci-cil-1-z-vyzkumu-do-byznysu/" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Technology Agency of the Czech Republic (TA CR) · Czechia · deadline 2027-01-27. TA CR's 20th SIGMA Sub-objective 1 call (Research to Business) supports small and medium-sized enterprises building on research results from research organisations, pointing projects toward EIC Accelerator readiness. Proposals via SISTA from 3 December 2026 until 27 January 2027 (16:29:59); results by 30 June 2027.</summary>
   </entry>
   <entry>
-    <title>RDIA Saudi Innovation Grants Program (SIGP)</title>
-    <id>https://dulabx-company.github.io/grantscout/grants/rdia-sigp</id>
-    <link href="https://rdia.gov.sa" />
-    <updated>2026-12-10T14:11:32Z</updated>
-    <summary>Research, Development and Innovation Authority · Saudi Arabia · deadline rolling. Innovation grants of up to SAR 4 million per project under the RDIA Saudi Innovation Grants Program. Designed to support technology-driven innovation and applied research with commercial potential in Saudi Arabia. Applications submitted via the SaudiMinds portal.</summary>
+    <title>TA CR Clean Energy Transition Partnership joint call 2026</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/cz-tacr-cet-call-2026</id>
+    <link href="https://tacr.gov.cz/en/clean-energy-transition-cet/" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Technology Agency of the Czech Republic (TA CR) · Czechia · deadline 2027-03-11. CETPartnership joint call 2026 for clean energy transition research by consortia from at least three participating countries. TA CR indicative budget EUR 1,200,000, up to EUR 250,000 per project at up to 80% intensity for research organisations and enterprises; full proposals by 11 March 2027.</summary>
+  </entry>
+  <entry>
+    <title>TA CR Water4All joint call 2026 on sustainable water management</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/cz-tacr-water4all-call-2026</id>
+    <link href="https://tacr.gov.cz/en/water4all/" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Technology Agency of the Czech Republic (TA CR) · Czechia · deadline 2027-04-06. Water4All Call 2026 Sustainable Water Management funds transnational projects on circular feedstocks and value chains, water resource efficiency and optimised water use. TA CR budget EUR 500,000, up to EUR 160,000 per project at up to 80% intensity; full proposals by 6 April 2027.</summary>
+  </entry>
+  <entry>
+    <title>TA CR Biodiversity Partnership joint call 2026 (BiodivFuture)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/cz-tacr-biodiversity-call-2026</id>
+    <link href="https://tacr.gov.cz/en/biodiversity-partnership/" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Technology Agency of the Czech Republic (TA CR) · Czechia · deadline 2027-04-16. Biodiversa+ Call 2026 BiodivFuture funds transnational research on novel ecosystems and nature restoration. TA CR indicative budget EUR 1,000,000, up to EUR 170,000 per project at 80% intensity for research organisations, enterprises and state organisational units; full proposals by 16 April 2027.</summary>
   </entry>
 </feed>

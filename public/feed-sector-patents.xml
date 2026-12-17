@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — patents grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-17T01:04:10Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-patents.xml" rel="self" />
+  <entry>
+    <title>Support for domestic and international intellectual-property protection (2025-1.1.1-IPARJOG)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/hu-2025-111-iparjog-ip-protection</id>
+    <link href="https://nkfih.gov.hu/english/nrdi-fund/fostering-domestic-international-protection-of-intellectual-property-2025-111-iparjog/call-for-proposals" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>[critical] National Research, Development and Innovation Office (NKFIH), NRDI Fund · Hungary · deadline 2026-12-18. Rolling 100% funding (HUF 500 million budget in 2026) for Hungarian patent, utility-model, PCT, European-patent validation, trademark and design filings: HUF 100,000 to HUF 7,500,000 per activity. Open to businesses, budgetary and non-profit entities and private individuals resident in Hungary; final deadline 18 Dec 2026.</summary>
+  </entry>
+  <entry>
+    <title>Brevetti+ 2025 - non-repayable grants for the economic valorisation of patents</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/it-invitalia-brevetti-plus-2025</id>
+    <link href="https://www.invitalia.it/en/incentives-and-tools/brevetti" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Invitalia (Ministry of Enterprises and Made in Italy) · Italy · deadline rolling. Non-repayable contribution up to EUR 140,000 (max 80% of eligible costs, 85% with gender-equality certification, 100% when jointly owned with a public research body) for micro, small and medium enterprises with Italian registered offices buying services for patent valorisation (industrialisation, organisation, technology transfer). EUR 20 million budget; de minimis. Opening since 2025-11-20.</summary>
+  </entry>
+</feed>

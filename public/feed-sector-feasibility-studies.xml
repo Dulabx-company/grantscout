@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — feasibility-studies grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-17T01:04:10Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-feasibility-studies.xml" rel="self" />
+  <entry>
+    <title>DHI Subsidy Scheme (demonstration projects, feasibility studies and investment preparation abroad)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/nl-rvo-dhi-subsidy-2026</id>
+    <link href="https://www.rvo.nl/onderwerpen/dhi-subsidieregeling" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>RVO.nl (Netherlands Enterprise Agency) · Netherlands · deadline 2026-12-31. DHI supports Dutch SMEs with international ambitions for a demonstration project, feasibility study, investment preparation project or market validation abroad: 50% or 70% of costs up to EUR 200,000 or EUR 100,000. Total 2026 budget EUR 8.5 million; apply from 2 March while budget lasts.</summary>
+  </entry>
+  <entry>
+    <title>STUDI: Studies for Sustainable Industry</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/nl-rvo-studi-sustainable-industry-studies-2026</id>
+    <link href="https://www.rvo.nl/subsidies-financiering/studi/studies-duurzame-industrie" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>RVO.nl (Netherlands Enterprise Agency) · Netherlands · deadline 2027-03-31. STUDI subsidises feasibility or environmental studies that test or demonstrate an innovation helping reduce CO2 emissions in Dutch industry within 10 years of the study. Open 18 May 2026 to 31 March 2027; total budget EUR 28,300,000; up to 50%, 60% or 70% by enterprise size, maximum EUR 4 million per study.</summary>
+  </entry>
+</feed>

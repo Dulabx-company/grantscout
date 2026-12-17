@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — cleantech grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-17T01:04:10Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-cleantech.xml" rel="self" />
+  <entry>
+    <title>Dubai Future Accelerators</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/dfa</id>
+    <link href="https://www.dubaifuture.ae/initiatives/future-design-and-acceleration/dubai-future-accelerators/how-it-works/" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Dubai Future Foundation · UAE · deadline rolling. 0%-equity programme connecting startups with Dubai government entities to co-create solutions for prespecified public-sector challenges. Selected teams fly to Dubai with fully paid travel and accommodation for a multi-week cohort ending in a pilot deployment. Run by Dubai Future Foundation; challenges open continuously.</summary>
+  </entry>
+  <entry>
+    <title>The Catalyst Programme (Masdar City)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/catalyst-masdar-city</id>
+    <link href="https://catalyst.ae/Apply-Now" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Masdar City and bp · UAE · deadline rolling. The Catalyst, supported by Masdar City and bp, empowers pre-seed and seed-stage ClimateTech startups in energy storage, renewable energy, carbon intelligence, waste-to-energy, circular economy, and green mobility. Participants receive venture support, funding, mentorship, and pilot opportunities. The FAQ states applications roll throughout the year via the Apply Now form.</summary>
+  </entry>
+</feed>

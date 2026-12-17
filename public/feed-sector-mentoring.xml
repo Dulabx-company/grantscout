@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — mentoring grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-17T01:04:10Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-mentoring.xml" rel="self" />
+  <entry>
+    <title>CzechInvest CzechStarter - seven-month mentoring for early startups</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/cz-czechinvest-czechstarter</id>
+    <link href="https://czechinvest.gov.cz/en/Startups/Develop-your-business/CzechStarter" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>CzechInvest (Business and Investment Development Agency) · Czechia · deadline rolling. CzechStarter is a seven-month programme helping startups break through on the Czech market and prepare for foreign expansion, with up to 350 hours of mentoring (first 100 hours covered, VAT payable) and tailored support worth a maximum of CZK 800,000 over the programme.</summary>
+  </entry>
+  <entry>
+    <title>New Frontiers</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/enterprise-ireland-new-frontiers</id>
+    <link href="https://www.enterprise-ireland.com/en/supports/new-frontiers" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Enterprise Ireland · Ireland · deadline rolling. Enterprise Ireland's nationwide programme for ambitious startup founders with an innovative idea that can scale and provide employment, delivered across 18 Technological University and Institute of Technology locations. Support package valued at over EUR 40,000 without giving away equity; Phase 2 includes a tax-free stipend of EUR 17,500. No deadline is listed on the official page.</summary>
+  </entry>
+  <entry>
+    <title>Pre-Seed Start Fund</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/enterprise-ireland-pre-seed-start-fund</id>
+    <link href="https://www.enterprise-ireland.com/en/supports/pre-seed-start-fund" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Enterprise Ireland · EU · deadline rolling. Enterprise Ireland support for early-stage companies: a €50,000 or €100,000 investment with 10 mentoring sessions. Once a startup has developed an MVP and a clear value proposition, it can apply for investment of up to €100,000. No application deadline is listed.</summary>
+  </entry>
+</feed>

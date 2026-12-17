@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — co-investment grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-17T01:04:10Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-co-investment.xml" rel="self" />
+  <entry>
+    <title>Coinvestment Fund — EUR 100 million public participation for Greek SME co-investment</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/gr-hdbi-coinvestment-fund</id>
+    <link href="https://hdbi.gr/en/expression-of-interest/call-for-proposals-coinvestment-fund-en" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Hellenic Development Bank of Investments (HDBI) · Greece · deadline rolling. HDBI Coinvestment Fund with EUR 100 million public participation invites VC/PE investment schemes from Greece and abroad to submit proposals for co-investment, in equity or quasi-equity, in SMEs or mid-caps active in the Greek territory.</summary>
+  </entry>
+  <entry>
+    <title>QDB Co-Investment Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qdb-co-investment-program</id>
+    <link href="https://www.qdb.qa/financing-and-funding/equity-and-investment/co-investment-program" />
+    <updated>2026-12-17T01:04:10Z</updated>
+    <summary>Qatar Development Bank · Qatar · deadline rolling. QDB co-invests alongside certified private investors in early-stage Qatar-based startups and SMEs, with a focus on high-tech and innovative technologies and a ready minimum viable product. QDB co-invests up to QAR 11 million per deal. Investors lead due diligence and apply on behalf of the investee company.</summary>
+  </entry>
+</feed>
