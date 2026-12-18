@@ -1,6 +1,6 @@
 import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, countClosingSoon, countClosingSoon90, resolveRegionParam, SORT_OPTIONS, createSectorIndex, rankSectorFeeds, rankRegionFeeds, thinRegions, debounce } from "./filter.js";
 import { daysLeft } from "./daysleft.js";
-import { openInNewTab, safeGrantUrl } from "./links.js";
+import { openInNewTab, safeGrantUrl, grantShareQuery } from "./links.js";
 import { loadFilters, saveFilters, clearSavedFilters } from "./prefs.js";
 import { loadWatched, saveWatched } from "./watched.js";
 import { watchBadge } from "./watchbadge.js";
@@ -64,6 +64,9 @@ const params = new URLSearchParams(location.search);
 // els.region.value here would silently drop a shared ?region= link. Hold
 // the wanted value and apply it once the options exist, like funder.
 const wantedRegion = params.get("region") || savedFilters.region || "";
+// A shared ?grant=<id> link: remembered once at load, applied after the
+// initial render (see focusPermalink).
+const wantedGrant = (params.get("grant") || "").trim();
 els.sort.value = params.get("sort") || savedFilters.sort || "deadline-asc";
 els.q.value = params.get("q") || savedFilters.text || "";
 els.before.value = params.get("before") || savedFilters.before || "";
@@ -247,9 +250,26 @@ function render() {
       render();
     });
 
+    // "Share grant" copies a link to exactly this card (?grant=<id>). The
+    // receiver lands on the grant visible: focusPermalink clears the filters
+    // they had remembered if those would have hidden it.
+    const share = document.createElement("button");
+    share.type = "button";
+    share.className = "share";
+    share.title = "Copy a link to this grant";
+    share.textContent = "Share grant";
+    share.addEventListener("click", () => {
+      copyGrantLink(share, `${location.origin}${location.pathname}${grantShareQuery(g.id)}`);
+    });
+
+    const actions = document.createElement("div");
+    actions.className = "grant-actions";
+    actions.append(watch, share);
+
+    article.id = `grant-${g.id}`;
     article.append(a, meta);
     if (tagContainer) article.append(tagContainer);
-    article.append(summary, watch);
+    article.append(summary, actions);
     els.results.append(article);
   }
   syncURL();
@@ -458,6 +478,45 @@ els.copyLink.addEventListener("click", async () => {
   }
 });
 
+// Same clipboard path as Copy link, but for the per-card "Share grant"
+// button: write the ?grant=<id> deep link, flash "Copied!" on the button
+// that asked, and fall back to prompt() where the Clipboard API is
+// unavailable.
+async function copyGrantLink(button, text) {
+  try {
+    await navigator.clipboard.writeText(text);
+    const original = button.textContent;
+    button.textContent = "Copied!";
+    setTimeout(() => { button.textContent = original; }, 1500);
+  } catch {
+    prompt("Copy this grant link:", text);
+  }
+}
+
+// ?grant=<id> deep link: after the initial render, scroll the receiver to
+// that card and flash a highlight. The link wins over the filters the
+// receiver's device had remembered — if they would hide the grant, clear
+// them so the grant actually shows. Unknown ids (a grant that left the
+// feed, a mistyped link) show a hint instead; never invent a grant.
+function focusPermalink(id) {
+  if (!id) return;
+  const hint = document.getElementById("grant-hint");
+  const card = () => els.results.querySelector(`#grant-${CSS.escape(id)}`);
+  if (!allGrants.some((g) => g.id === id)) {
+    if (hint) {
+      hint.hidden = false;
+      hint.textContent = "The grant in this link is not in the GrantScout feed.";
+    }
+    return;
+  }
+  if (!card()) clearAllFilters();
+  const el = card();
+  if (!el) return;
+  el.scrollIntoView({ block: "center" });
+  el.classList.add("grant-flash");
+  setTimeout(() => el.classList.remove("grant-flash"), 2400);
+}
+
 function clearAllFilters() {
   els.region.value = "";
   for (const o of els.sector.options) o.selected = false;
@@ -596,6 +655,8 @@ fetch("grants.json")
     // shared-link / remembered sector picks can finally be applied.
     applySectors(stickySectors);
     render();
+    // A ?grant=<id> deep link wins last, so the linked card is on screen.
+    focusPermalink(wantedGrant);
   })
   .catch(() => {
     els.count.textContent = "";

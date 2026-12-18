@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — exhibitions grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-17T01:04:10Z</updated>
+  <updated>2026-12-18T02:03:22Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-exhibitions.xml" rel="self" />
   <entry>
     <title>Latvia's national stand at XPONENTIAL 2027 (Miami Beach)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lv-liaa-xponential-miami-stand-2027</id>
     <link href="https://liaa.business.gov.lv/en/event/latvias-national-stand-xponential-2027-exhibition" />
-    <updated>2026-12-17T01:04:10Z</updated>
+    <updated>2026-12-18T02:03:22Z</updated>
     <summary>Latvian Investment and Development Agency (LIAA) · Latvia · deadline 2027-01-08. LIAA invites Latvian companies in unmanned systems, robotics and autonomous technologies to the national pavilion at XPONENTIAL 2027, 17-20 May 2027, Miami Beach. The 56 m2 pavilion is limited to 8 participants; eligible companies can receive de minimis support, otherwise participation is paid. Applications until 23:59 on 08.01.2027.</summary>
   </entry>
   <entry>
     <title>Latvia's national stand at Money20/20 Europe 2027 (Amsterdam)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lv-liaa-money2020-europe-stand-2027</id>
     <link href="https://liaa.business.gov.lv/en/event/latvias-national-stand-money2020-europe-exhibition" />
-    <updated>2026-12-17T01:04:10Z</updated>
+    <updated>2026-12-18T02:03:22Z</updated>
     <summary>Latvian Investment and Development Agency (LIAA) · Latvia · deadline 2027-01-14. LIAA invites Latvian ICT and fintech companies to the national stand at Money20/20 Europe, 8-10 June 2027, Amsterdam. The 54 m2 booth hosts up to 8 companies; eligible firms can have booth space covered via de minimis aid, others participate for a fee. Applications on the LIAA platform until 23:59 on 14.01.2027.</summary>
   </entry>
 </feed>

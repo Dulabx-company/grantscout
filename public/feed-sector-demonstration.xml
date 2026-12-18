@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — demonstration grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-17T01:04:10Z</updated>
+  <updated>2026-12-18T02:03:22Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-demonstration.xml" rel="self" />
   <entry>
     <title>DHI Subsidy Scheme (demonstration projects, feasibility studies and investment preparation abroad)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/nl-rvo-dhi-subsidy-2026</id>
     <link href="https://www.rvo.nl/onderwerpen/dhi-subsidieregeling" />
-    <updated>2026-12-17T01:04:10Z</updated>
+    <updated>2026-12-18T02:03:22Z</updated>
     <summary>RVO.nl (Netherlands Enterprise Agency) · Netherlands · deadline 2026-12-31. DHI supports Dutch SMEs with international ambitions for a demonstration project, feasibility study, investment preparation project or market validation abroad: 50% or 70% of costs up to EUR 200,000 or EUR 100,000. Total 2026 budget EUR 8.5 million; apply from 2 March while budget lasts.</summary>
   </entry>
   <entry>
     <title>Full ADOPT Grant: Round 11</title>
     <id>https://dulabx-company.github.io/grantscout/grants/innovate-uk-full-adopt-grant-round-11</id>
     <link href="https://www.ukri.org/opportunity/full-adopt-grant-round-11/" />
-    <updated>2026-12-17T01:04:10Z</updated>
+    <updated>2026-12-18T02:03:22Z</updated>
     <summary>Innovate UK · EU · deadline 2027-02-03. Farming, growing or forestry businesses based in England can apply for a share of up to £5 million for on-farm trial and demonstration projects to improve adoption of new ideas in agriculture. Collaborations only; the lead must be an established business based in England collaborating with at least one other UK farming business. Deadline 3 February 2027.</summary>
   </entry>
 </feed>
