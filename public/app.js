@@ -578,6 +578,24 @@ document.addEventListener("keydown", (e) => {
       els.copyLink.click();
       break;
     }
+    case "s":
+    case "S": {
+      e.preventDefault();
+      if (!els.shortlist.disabled) els.shortlist.click();
+      break;
+    }
+    case "i":
+    case "I": {
+      e.preventDefault();
+      if (!els.watchIcs.disabled) els.watchIcs.click();
+      break;
+    }
+    case "w":
+    case "W": {
+      e.preventDefault();
+      els.watchedOnly.click();
+      break;
+    }
   }
 });
 
