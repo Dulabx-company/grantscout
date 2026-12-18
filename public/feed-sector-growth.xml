@@ -2,34 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — growth grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T02:03:22Z</updated>
+  <updated>2026-12-18T20:15:53Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-growth.xml" rel="self" />
   <entry>
     <title>Enterprise Development Programme (EIS)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-eis-enterprise-development-programme</id>
     <link href="https://eis.ee/en/services/enterprise-development-programme/" />
-    <updated>2026-12-18T02:03:22Z</updated>
+    <updated>2026-12-18T20:15:53Z</updated>
     <summary>Estonian Business and Innovation Agency (EIS / Enterprise Estonia) · Estonia · deadline rolling. Development programme supporting a company's strategic plan and international competitiveness, with a personal client manager from the mandatory preliminary consultation through implementation. Max grant EUR 500,000 per project, at least 55% self-financing. For Estonian-registered companies operating at least two years with at least eight full-time employees.</summary>
   </entry>
   <entry>
     <title>Grant for implementing a development plan for creative entrepreneurs (EIS)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-eis-creative-entrepreneurs-development-plan-grant</id>
     <link href="https://eis.ee/en/services/grant-for-the-implementation-of-a-development-plan-for-creative-entrepreneurs/" />
-    <updated>2026-12-18T02:03:22Z</updated>
+    <updated>2026-12-18T20:15:53Z</updated>
     <summary>Estonian Business and Innovation Agency (EIS / Enterprise Estonia) · Estonia · deadline rolling. Ongoing support for SMEs in creative entrepreneurship or related sectors in Estonia (architecture, audiovisual, design, publishing, music, advertising and others). Maximum grant EUR 100,000 with at least 30% self-financing; covers personnel, product/service/technology development and sales and marketing activities.</summary>
   </entry>
   <entry>
     <title>KfW-Konsortialkredit Innovation und Digitalisierung (290)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/de-kfw-konsortialkredit-innovation-digitalisierung-290</id>
     <link href="https://www.kfw.de/inlandsfoerderung/Unternehmen/Innovation/F%C3%B6rderprodukte/KfW-Kredit-f%C3%BCr-Wachstum-(290)/" />
-    <updated>2026-12-18T02:03:22Z</updated>
+    <updated>2026-12-18T20:15:53Z</updated>
     <summary>KfW Bankengruppe (KfW) · Germany · deadline rolling. Consortium loan financing investments and working capital for innovation and digitalisation projects by commercial companies and project companies, in Germany and abroad. KfW share typically EUR 7.5-100 million, up to 50% of project financing, with KfW sharing risk. Applied for via the financing partner bank. Rolling.</summary>
   </entry>
   <entry>
     <title>Tomoh - Fast-growing SMEs Services</title>
     <id>https://dulabx-company.github.io/grantscout/grants/monshaat-tomoh-fast-growing-smes</id>
     <link href="https://www.monshaat.gov.sa/en/node/12842" />
-    <updated>2026-12-18T02:03:22Z</updated>
+    <updated>2026-12-18T20:15:53Z</updated>
     <summary>Small and Medium Enterprises General Authority (Monsha'at) · Saudi Arabia · deadline rolling. Scale-up for Saudi SMEs with 20%+ growth for 3 years. 4 stages: Register, Diagnose via test, Design growth plan with Monsha'at providers, Use services. Access to financing, knowledge, markets. Requires: Saudi SME, Absher account, financial data (confidential). Platform: tomoh.monshaat.gov.sa</summary>
   </entry>
 </feed>

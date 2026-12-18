@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — government grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T02:03:22Z</updated>
+  <updated>2026-12-18T20:15:53Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-government.xml" rel="self" />
   <entry>
     <title>Dubai Future Accelerators</title>
     <id>https://dulabx-company.github.io/grantscout/grants/dfa</id>
     <link href="https://www.dubaifuture.ae/initiatives/future-design-and-acceleration/dubai-future-accelerators/how-it-works/" />
-    <updated>2026-12-18T02:03:22Z</updated>
+    <updated>2026-12-18T20:15:53Z</updated>
     <summary>Dubai Future Foundation · UAE · deadline rolling. 0%-equity programme connecting startups with Dubai government entities to co-create solutions for prespecified public-sector challenges. Selected teams fly to Dubai with fully paid travel and accommodation for a multi-week cohort ending in a pilot deployment. Run by Dubai Future Foundation; challenges open continuously.</summary>
   </entry>
   <entry>
     <title>RIA Strategic Research Projects Programme (Oman)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ria-strategic-research-projects</id>
     <link href="https://www.ria.gov.om/section/research?id=strategic_research_projects" />
-    <updated>2026-12-18T02:03:22Z</updated>
+    <updated>2026-12-18T20:15:53Z</updated>
     <summary>Research and Innovation Authority (Oman) · Oman · deadline rolling. National programme directed to the government sector: funds research-based scientific and applied solutions to institutional challenges and national priorities across scientific, social, economic and cultural fields, aligned with Oman Vision 2040 and the Sustainable Development Goals. Apply via the Research and Innovation Authority programme page.</summary>
   </entry>
 </feed>
