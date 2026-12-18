@@ -17,6 +17,21 @@ export function openInNewTab(anchor) {
 }
 
 /**
+ * Build the ?grant= query string that deep-links one grant card in the
+ * GrantScout results view. The grant id is percent-encoded (ids may carry
+ * dots and dashes); empty or non-string ids produce "" so callers can skip
+ * the param instead of building a link to nothing.
+ * @param {unknown} grantId
+ * @returns {string} "?grant=<id>" or "" when no valid id was given
+ */
+export function grantShareQuery(grantId) {
+  if (typeof grantId !== "string") return "";
+  const id = grantId.trim();
+  if (!id) return "";
+  return `?grant=${encodeURIComponent(id)}`;
+}
+
+/**
  * Return a grant URL only when it is a safe absolute https link.
  *
  * Grant data is validated to start with https:// at build time

@@ -31,6 +31,11 @@ button:hover{border-color:var(--accent)}
 .grant a:hover{text-decoration:underline}
 .grant .watch{font-size:.75rem;padding:.5rem .8rem;min-height:2.25rem;color:var(--muted)}
 .grant .watch[aria-pressed="true"]{color:var(--accent);border-color:var(--accent)}
+.grant .grant-actions{display:flex;gap:.5rem}
+.grant .share{font-size:.75rem;padding:.5rem .8rem;min-height:2.25rem;color:var(--muted)}
+.grant .share:hover{border-color:var(--accent)}
+.grant.grant-flash{animation:grant-flash 2.4s ease-out}
+@keyframes grant-flash{0%,55%{box-shadow:0 0 0 3px var(--accent)}100%{box-shadow:none}}
 .sector-tags {
   display: flex;
   flex-wrap: wrap;
@@ -137,6 +142,7 @@ footer{color:var(--muted);font-size:.85rem;padding-top:2rem}
     </label>
   </div>
   <p class="hint" id="thin-regions" aria-live="polite"></p>
+  <p class="hint" id="grant-hint" aria-live="polite" hidden></p>
   <p class="hint">Watching a grant saves it on this device only — nothing is uploaded.</p>
   <div class="bar">
     <span id="count" aria-live="polite"></span>

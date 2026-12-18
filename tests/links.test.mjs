@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { openInNewTab, safeGrantUrl } from "../public/links.js";
+import { openInNewTab, safeGrantUrl, grantShareQuery } from "../public/links.js";
 
 // links.js is the only place allowed to pair target with "_blank"; the python
 // test tests/test_links.py greps public/ and fails the build on any other one.
@@ -95,4 +95,28 @@ test("safeGrantUrl rejects userinfo URLs that hide the real host", () => {
     safeGrantUrl("https://example.org/grant?contact=a@b.example"),
     "https://example.org/grant?contact=a@b.example",
   );
+});
+
+// grantShareQuery: the ?grant=<id> deep-link builder for per-card
+// "Share grant" buttons and ?grant= links. Ids may carry dots and dashes;
+// anything unsafe must be percent-encoded, and a missing id must not build
+// a link to nothing.
+
+test("grantShareQuery builds a ?grant= param for a plain id", () => {
+  assert.equal(grantShareQuery("eu-horizon-raise-2027-01-01"), "?grant=eu-horizon-raise-2027-01-01");
+});
+
+test("grantShareQuery keeps dots and dashes, percent-encodes reserved characters", () => {
+  assert.equal(grantShareQuery("sk-sba-grant-2026"), "?grant=sk-sba-grant-2026");
+  assert.equal(grantShareQuery("a b+c=d"), "?grant=a%20b%2Bc%3Dd");
+});
+
+test("grantShareQuery trims surrounding whitespace", () => {
+  assert.equal(grantShareQuery("  x.y  "), "?grant=x.y");
+});
+
+test("grantShareQuery fails closed on empty or non-string ids", () => {
+  for (const bad of ["", "   ", null, undefined, 42, {}, []]) {
+    assert.equal(grantShareQuery(bad), "", String(bad));
+  }
 });

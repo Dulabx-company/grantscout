@@ -2,27 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — finance grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-17T01:04:10Z</updated>
+  <updated>2026-12-18T02:03:22Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-finance.xml" rel="self" />
   <entry>
     <title>TechEU — Accelerating Innovation Across Europe</title>
     <id>https://dulabx-company.github.io/grantscout/grants/eib-techeu-platform</id>
     <link href="https://www.eib.org/en/projects/topics/innovation-digital-and-human-capital/techeu/index" />
-    <updated>2026-12-17T01:04:10Z</updated>
+    <updated>2026-12-18T02:03:22Z</updated>
     <summary>European Investment Bank Group (EIB) · EU · deadline rolling. EIB Group platform providing blended finance (grant + loan + equity) for deep-tech scale-ups across Europe. Rolling applications; supports ventures from prototype to market.</summary>
   </entry>
   <entry>
     <title>aws Garantie</title>
     <id>https://dulabx-company.github.io/grantscout/grants/at-aws-garantie</id>
     <link href="https://www.aws.at/aws-garantie/" />
-    <updated>2026-12-17T01:04:10Z</updated>
+    <updated>2026-12-18T02:03:22Z</updated>
     <summary>Austria Wirtschaftsservice (aws) · Austria · deadline rolling. Guarantee for investment and working-capital bank loans for companies of all sizes located in Austria: up to 80% of a loan, max EUR 30M aws obligo per project (EUR 50M per company/group). Application at any time (Einreichtermin: jederzeit), first come first serve via the house bank.</summary>
   </entry>
   <entry>
     <title>aws erp-Kredit</title>
     <id>https://dulabx-company.github.io/grantscout/grants/at-aws-erp-kredit</id>
     <link href="https://www.aws.at/aws-erp-kredit/" />
-    <updated>2026-12-17T01:04:10Z</updated>
+    <updated>2026-12-18T02:03:22Z</updated>
     <summary>Austria Wirtschaftsservice (aws) · Austria · deadline rolling. Low-interest ERP loan for setting up, modernising, growing and innovating: EUR 10,000 to EUR 37.5M, fixed rate, flexible term 5.5-16 years with up to 5 years grace. Ongoing submission possible (laufende Einreichung moeglich), projects up to 2 years.</summary>
   </entry>
 </feed>
