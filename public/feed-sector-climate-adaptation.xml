@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — climate-adaptation grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-18T11:55:52Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-climate-adaptation.xml" rel="self" />
+  <entry>
+    <title>FOREST European Partnership 2026 call (Hungary participation)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/hu-forest-partnership-2026</id>
+    <link href="https://horizonteuropa.nkfih.gov.hu/fokuszteruletek/gazdasag-zold-atmenete/forest" />
+    <updated>2026-12-18T11:55:52Z</updated>
+    <summary>National Research, Development and Innovation Office (NKFIH) / FOREST Partnership · Hungary · deadline 2027-06-02. FOREST Partnership launched 1 Jun 2026, 38 authorities in 24 countries incl. Hungary, ~EUR 40M. Two-stage call: Phase 1 opened 15 Sep 2026, closed 2 Dec 2026; Phase 2 Apr–Jun 2027 (invite-only). Topics: climate-resilient forests; adaptive multi-functional forestry; sawn wood/innovative wood products; forestry value chains. Submissions via ESES. NCP: Dr. Józon Mónika, NKFIH, ncp@nkfih.gov.hu.</summary>
+  </entry>
+  <entry>
+    <title>EU Missions 2027 calls (ETAG)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/ee-etag-eu-missions-2027</id>
+    <link href="https://etag.ee/en/cooperation/horizon-europe/eu-missions/" />
+    <updated>2026-12-18T11:55:52Z</updated>
+    <summary>Estonian Research Council (ETAG) · Estonia · deadline 2027-10-07. ETAG supports Estonian participation in Horizon Europe Missions 2027 calls (Climate Adaptation, Cancer, Oceans, Cities, Soil). Calls open 9 Feb 2027, deadline 7 Oct 2027. ETAG provides preparation assistance and support for brokerage event travel. Estonian organisations have secured €286M in HEU since 2022 across ~600 projects.</summary>
+  </entry>
+</feed>

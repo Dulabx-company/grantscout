@@ -1,0 +1,11 @@
+{
+  "id": "bg-state-aid-rdi",
+  "title": "State aid for research, development and innovation activities",
+  "funder": "Ministry of Economy, Investments and Industry",
+  "region": "Bulgaria",
+  "sectors": ["research-and-development", "innovation", "state-aid", "feasibility-studies", "industrial-research", "experimental-development"],
+  "deadline": "rolling",
+  "url": "https://www.mi.government.bg/en/general/pomoshti-za-nauchnoizsledovatelska-i-razvoina-deinost/",
+  "summary": "State aid under EU Regulation 651/2014 for R&D and innovation: fundamental up to 100%, industrial research up to 50%, experimental development up to 25%, feasibility up to 50%. Covers personnel, equipment, building depreciation, contracted research and materials, plus research-infrastructure investment up to 50%, innovation-cluster investment and SME innovation up to 50%.",
+  "source": "curated"
+}

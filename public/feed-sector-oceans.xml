@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — oceans grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-18T20:15:53Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-oceans.xml" rel="self" />
+  <entry>
+    <title>JPI Oceans 2026: Ocean Oxygen Loss joint call (UEFISCDI)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/ro-uefiscdi-jpi-oceans-2026</id>
+    <link href="https://uefiscdi.gov.ro/jpi-oceans" />
+    <updated>2026-12-18T20:15:53Z</updated>
+    <summary>Executive Agency for Higher Education, Research, Development and Innovation Funding (UEFISCDI), JPI Oceans · Romania · deadline 2027-03-01. Joint call on ocean oxygen loss: drivers of deoxygenation under climate stress and eutrophication, impacts on marine ecosystems, fisheries and aquaculture, and data for mitigation/adaptation. Consortia need partners funded from at least three funding countries (Norway, Romania, Italy, Ireland, Canada). 12-36 month projects starting by 1 Dec 2027. Deadline 1 March 2027, 17:00 CET.</summary>
+  </entry>
+  <entry>
+    <title>EU Missions 2027 calls (ETAG)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/ee-etag-eu-missions-2027</id>
+    <link href="https://etag.ee/en/cooperation/horizon-europe/eu-missions/" />
+    <updated>2026-12-18T20:15:53Z</updated>
+    <summary>Estonian Research Council (ETAG) · Estonia · deadline 2027-10-07. ETAG supports Estonian participation in Horizon Europe Missions 2027 calls (Climate Adaptation, Cancer, Oceans, Cities, Soil). Calls open 9 Feb 2027, deadline 7 Oct 2027. ETAG provides preparation assistance and support for brokerage event travel. Estonian organisations have secured €286M in HEU since 2022 across ~600 projects.</summary>
+  </entry>
+</feed>

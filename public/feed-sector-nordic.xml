@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — nordic grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T02:03:22Z</updated>
+  <updated>2026-12-18T20:15:53Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-nordic.xml" rel="self" />
   <entry>
     <title>NordForsk call: Towards Health Equality: Transdisciplinary Research on Women's Health</title>
     <id>https://dulabx-company.github.io/grantscout/grants/fi-nordforsk-womens-health-equality-2027</id>
     <link href="https://www.aka.fi/en/research-funding/apply-for-funding/calls-for-applications/international-calls/nordforsk-call-towards-health-equality-transdisciplinary-research-on-womens-health/" />
-    <updated>2026-12-18T02:03:22Z</updated>
+    <updated>2026-12-18T20:15:53Z</updated>
     <summary>NordForsk · Finland · deadline 2027-03-02. NordForsk Nordic-Baltic call Towards Health Equality: Transdisciplinary Research on Women's Health, listed by the Research Council of Finland as open 16 November 2026 to 2 March 2027 at 13 CET; funding for 6-7 consortia, Nordic consortia may apply for up to NOK 15 million, applications submitted to NordForsk.</summary>
   </entry>
   <entry>
     <title>NordForsk Preparatory Projects for Raw Materials Partnership (RAMP)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/fi-business-finland-nordforsk-ramp-2026</id>
     <link href="https://www.businessfinland.fi/en/services/funding/calls/2026/nordforsk-call-ramp-2026/" />
-    <updated>2026-12-18T02:03:22Z</updated>
+    <updated>2026-12-18T20:15:53Z</updated>
     <summary>Business Finland · Finland · deadline 2028-06-14. Business Finland NordForsk RAMP call for preparatory projects and partnership building in the raw materials value chain beyond Finland: EUR 1.5 million total budget for the call, NOK 2-4 million per project, Finnish share up to EUR 150,000, applications assessed as received until funding is exhausted or 14 June 2028.</summary>
   </entry>
 </feed>

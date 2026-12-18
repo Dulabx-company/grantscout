@@ -1,0 +1,11 @@
+{
+  "id": "bg-state-aid-smes",
+  "title": "State aid for SMEs: investment, consulting, fairs, and cooperation",
+  "funder": "Ministry of Economy, Investments and Industry",
+  "region": "Bulgaria",
+  "sectors": ["smes", "investment", "consulting", "international-cooperation", "fairs-exhibitions"],
+  "deadline": "rolling",
+  "url": "https://www.mi.government.bg/en/general/pomoshti-za-msp/",
+  "summary": "State aid for SMEs under EU Regulation 651/2014: investment aid covering tangible and intangible assets plus two-year payroll for new jobs the investment creates; consulting services from external consultants up to 50%; fair participation (rental, design, attendance) up to 50%; and cooperation costs under European Territorial Cooperation up to 50%.",
+  "source": "curated"
+}
