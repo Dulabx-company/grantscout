@@ -1,0 +1,11 @@
+{
+  "id": "lu-meco-sme-innovation-aid",
+  "title": "Financial aid for SME innovation - Ministry of the Economy",
+  "funder": "Ministry of the Economy",
+  "region": "Luxembourg",
+  "sectors": ["smes", "innovation", "intellectual-property"],
+  "deadline": "rolling",
+  "url": "https://luxinnovation.lu/fund/rdi-law/innovation-aid",
+  "summary": "Ministry of the Economy support for SMEs acquiring, validating or defending intellectual property (patents, licences, know-how), hosting highly qualified staff from research organisations or large companies, and non-recurrent external innovation consultancy. Up to 50% co-funding, higher in exceptional cases.",
+  "source": "curated"
+}
