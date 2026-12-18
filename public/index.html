@@ -132,6 +132,9 @@ footer{color:var(--muted);font-size:.85rem;padding-top:2rem}
       <input id="hide-closed" type="checkbox"> Hide closed grants
     </label>
     <label class="check">
+      <input id="closing-soon-7" type="checkbox"> Closing within 7 days <span id="closing-soon-7-count" class="hint" aria-live="polite"></span>
+    </label>
+    <label class="check">
       <input id="closing-soon" type="checkbox"> Closing within 30 days <span id="closing-soon-count" class="hint" aria-live="polite"></span>
     </label>
     <label class="check">
@@ -162,7 +165,7 @@ footer{color:var(--muted);font-size:.85rem;padding-top:2rem}
     <h2 id="subscribe-calendars-title">Subscribe to deadline calendars</h2>
     <p>Add a calendar feed to your calendar app and GrantScout deadlines for that region appear as events. Each feed uses the dated deadlines listed below; regions whose grants are all rolling have no dated deadlines yet.</p>
     <p>Want a calendar for a different window (7–365 days) instead of a standing feed? Each region row below also links the <a href="https://dulabx-company.github.io/labs/grant-alerts/">grant-alerts calendar builder</a>, preselected to that region — pick your window there and download the <span class="note">.ics</span> file. Teams wanting sector alerts and deadline reminders can <a href="#early-access">see early access below</a>.</p>
-    <p><a href="?closing-30=1">Show only grants closing within 30 days</a> <span id="closing-soon-count-subscribe" class="note" aria-live="polite"></span> · <a href="?closing-90=1">Closing soon: next 90 days</a> — narrow by region with <span class="note">?closing-90=1&amp;region=UAE</span> (any region in the filter above).</p>
+    <p><a href="?closing-7=1">Closing within 7 days</a> <span id="closing-soon-7-count-subscribe" class="note" aria-live="polite"></span> · <a href="?closing-30=1">Show only grants closing within 30 days</a> <span id="closing-soon-count-subscribe" class="note" aria-live="polite"></span> · <a href="?closing-90=1">Closing soon: next 90 days</a> — narrow by region with <span class="note">?closing-90=1&amp;region=UAE</span> (any region in the filter above).</p>
     <ul>
       <li><a href="calendar-eu.ics" data-region-calendar="EU">EU deadlines calendar</a> <span class="note" data-calendar-count="EU"></span> <a href="https://dulabx-company.github.io/labs/grant-alerts/?region=EU#ics-builder" data-alerts-region="EU">Build a calendar for EU deadlines</a></li>
       <li><a href="calendar-gcc.ics" data-region-calendar="GCC">GCC deadlines calendar</a> <span class="note" data-calendar-count="GCC"></span> <a href="https://dulabx-company.github.io/labs/grant-alerts/?region=GCC#ics-builder" data-alerts-region="GCC">Build a calendar for GCC deadlines</a></li>
