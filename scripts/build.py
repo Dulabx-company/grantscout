@@ -87,6 +87,9 @@ def collect(root: Path) -> list[dict]:
     de_dir = root / "data" / "de"
     if de_dir.exists():
         entries.extend(load_dir(de_dir))
+    se_dir = root / "data" / "se"
+    if se_dir.exists():
+        entries.extend(load_dir(se_dir))
     # Ireland entries live in data/eu/* (region=Ireland) since the
     # PR172 dedup removed the duplicate data/ie/* batch.
     # Italy (it-*) entries likewise live in
