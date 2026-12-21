@@ -1,0 +1,11 @@
+{
+  "id": "ie-vantage-programme",
+  "title": "Vantage Programme",
+  "funder": "Research Ireland",
+  "region": "Ireland",
+  "sectors": ["collaborative-research", "academia-enterprise", "innovation"],
+  "deadline": "rolling",
+  "url": "https://www.researchireland.ie/funding/vantage-programme/",
+  "summary": "Supports large-scale collaborative research programmes partnering academia with enterprise, exchequer-funded bodies, charities and philanthropic organisations. Aims to deliver economic and societal value while strengthening Ireland's research and innovation ecosystem.",
+  "source": "curated"
+}
