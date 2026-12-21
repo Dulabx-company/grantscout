@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — research-infrastructure grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T20:15:53Z</updated>
+  <updated>2026-12-21T00:50:11Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-research-infrastructure.xml" rel="self" />
   <entry>
     <title>Mokslo debesis (Science Cloud / EOSC-LT)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lt-mokslo-debesis-eosc-2026</id>
     <link href="https://esinvesticijos.lt/kvietimai/mokslo-debesis-1" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>Research Council of Lithuania (Lietuvos mokslo taryba) via the Central Project Management Agency · Lithuania · deadline 2026-12-31. Call 10-065-P under the 2021-2027 EU Investment Programme financing Lithuania's joining of the European Open Science Cloud: national EOSC-LT node, data-steward centre and preparing research data resources for integration, up to EUR 9,719,807 for the second stage. Eligible applicants are the Research Council of Lithuania and research and study institutions. Applications until 31 Dec 2026, 17:00.</summary>
   </entry>
   <entry>
     <title>PR Nord-Vest 114: Support for the innovation and technology-transfer ecosystem</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ro-adrnv-114-innovation-transfer</id>
     <link href="https://regionordvest.ro/apel-prnv-2026-114-1-sprijin-pentru-ecosistemul-de-inovare-si-transfer-tehnologic/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>North-West Regional Development Agency (ADR Nord-Vest), Regional Programme Nord-Vest 2021-2027 · Romania · deadline 2027-01-18. Call PRNV/2026/114/1 with EUR 100,000,000 (ERDF + national contribution) for R&amp;D and technology-transfer infrastructure (demo-lab, living lab, fab lab, makerspace, HPC-AI) in North-West Romania. Eligible: public/private research organisations alone or in partnership with SMEs and/or local administrative units. Applications in MySMIS from 23/11/2026 to 18/01/2027, 10:00.</summary>
   </entry>
 </feed>

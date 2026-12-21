@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — hpc grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T20:15:53Z</updated>
+  <updated>2026-12-21T00:50:11Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-hpc.xml" rel="self" />
   <entry>
     <title>FCT Advanced Computing Projects 7th ed. — A2/A3 access, lot B fast track</title>
     <id>https://dulabx-company.github.io/grantscout/grants/pt-fct-computacao-avancada-7a1-2027</id>
     <link href="https://www.fct.pt/concursos/concurso-de-projetos-de-computacao-avancada-7-ed-a2-a3-lote-b-via-rapida" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>Fundação para a Ciência e a Tecnologia (FCT), Portugal · Portugal · deadline 2027-01-19. 7th edition of FCT's Advanced Computing Projects call reallocates National Advanced Computing Network (RNCA) resources. A2 (regular) and A3 (larger) access types, fast track with technical validation only, for teams with consolidated experience using Deucalion, Cirrus+, Stratus or MareNostrum5 for 12 months. Lot B applications 17/11/2026 to 19/01/2027 17:00; later lots run to Sep 2027.</summary>
   </entry>
   <entry>
     <title>FCT Advanced Computing Projects (Rede Nacional de Computação Avançada)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/pt-fct-computacao-avancada</id>
     <link href="https://www.fct.pt/financiamento/programas-de-financiamento/computacao/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>Fundação para a Ciência e a Tecnologia (FCT), Portugal · Portugal · deadline rolling. FCT's advanced-computing services (FCCN with the National Centre for Advanced Computing, CNCA) run an annual open call for advanced-computing projects in all scientific fields, EuroHPC JU calls for European supercomputers, virtual labs for HPC/AI/quantum, and InovIA vouchers giving startups and SMEs facilitated access to supercomputers. Governed by Regulation 10/2022.</summary>
   </entry>
 </feed>

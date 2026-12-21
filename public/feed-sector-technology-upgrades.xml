@@ -2,27 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — technology-upgrades grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T20:15:53Z</updated>
+  <updated>2026-12-21T00:50:11Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-technology-upgrades.xml" rel="self" />
   <entry>
     <title>National Champions combined loan (GINOP Plusz-1.4.5-25)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/hu-ginop-plusz-145-25-national-champions-combined-loan</id>
     <link href="https://www.mfb.hu/backend/documents/MFB_Nemzeti_Bajnokok_termeklap_A4_20260409_2.pdf" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>Hungarian Development Bank (MFB), Széchenyi Plan Plus · Hungary · deadline 2026-12-31. Combined interest-free loan plus up to 45% non-repayable grant for SMEs outside Budapest (HUF 150m-1bn per firm; at least 5 staff, 3 closed years, HUF 100m+ revenue, supplier, exporter or growth potential). MFB product sheet: applications by 31/12/2026 via MFB Pont Plusz.</summary>
   </entry>
   <entry>
     <title>SME Technology Budapest Plusz loan (GINOP Plusz-1.4.4-24)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/hu-ginop-plusz-144-24-sme-technology-budapest-loan</id>
     <link href="https://www.palyazat.gov.hu/programok/szechenyi-terv-plusz/ginop-plusz/ginop-plusz-144-24/alapadatok" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>Hungarian Development Bank (MFB), Széchenyi Plan Plus · Hungary · deadline 2027-06-30. Interest-free (0% fixed) financial-instrument loan for Budapest-based micro, small and medium enterprises: HUF 5-250 million, 90% support intensity, budget HUF 73,185,414,649. Purpose: strengthen SME product/service development capacity, energy-efficiency investments and S3-aligned projects. Applications to 30 Jun 2027.</summary>
   </entry>
   <entry>
     <title>SME Technology Plusz loan (GINOP Plusz-1.4.3-24)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/hu-ginop-plusz-143-24-sme-technology-plusz-loan</id>
     <link href="https://www.palyazat.gov.hu/programok/szechenyi-terv-plusz/ginop-plusz/ginop-plusz-143-24/alapadatok" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>Hungarian Development Bank (MFB), Széchenyi Plan Plus · Hungary · deadline 2027-06-30. Interest-free (0% fixed) financial-instrument loan for Hungarian micro, small and medium enterprises outside Budapest: HUF 5-250 million per enterprise, 90% support intensity, budget HUF 155,540,000,000. Purpose: raise SME productivity and added value through technological and organisational renewal. Applications to 30 Jun 2027.</summary>
   </entry>
 </feed>

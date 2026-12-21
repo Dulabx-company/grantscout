@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — ai-and-data grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T20:15:53Z</updated>
+  <updated>2026-12-21T00:50:11Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-ai-and-data.xml" rel="self" />
   <entry>
     <title>Dirbtinio intelekto sprendimų vystymas (AI solution development, No. 02-131-K)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lt-invest-ai-development-02-131-k</id>
     <link href="https://esinvesticijos.lt/kvietimai/dirbtinio-intelekto-sprendimu-vystymas-1" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>Innovation Agency under the Ministry of the Economy and Innovation (Inovacijų agentūra) · Lithuania · deadline 2027-03-31. AI development grants (call 02-131-K, EUR 5,000,000) for micro, small and medium companies in the Central and Western Lithuania region to create and develop an AI product or solution and bring it to market: up to EUR 138,000 per project, co-financing up to 80%, own contribution at least 20%. Applications 31 Dec 2026 to 31 Mar 2027, 17:00.</summary>
   </entry>
   <entry>
     <title>Cybersecurity Startup Accelerator (LIAACyber)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lt-liaa-cybersecurity-accelerator</id>
-    <link href="https://www.inovacijuagentura.lt/finansavimo-kvietimas/kibersaugumo-startupu-akseleratorius/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <link href="https://www.inovacijuagentura.lt/naujiena/naujas-kibernetinio-saugumo-startuoliu-akceleratorius-kviecia-ankstyvos-stadijos-kurejus/" />
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>Innovation Agency under the Ministry of the Economy and Innovation (Inovacijų agentūra) · Lithuania · deadline rolling. Accelerator programme for early-stage cybersecurity startups: mentoring, pilot opportunities with enterprise partners, investor access, and up to EUR 50,000 grant per startup. Rolling applications; cohorts start quarterly.</summary>
   </entry>
 </feed>

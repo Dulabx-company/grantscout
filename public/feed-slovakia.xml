@@ -2,83 +2,90 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — Slovakia grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T20:15:53Z</updated>
+  <updated>2026-12-21T00:50:11Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-slovakia.xml" rel="self" />
   <entry>
     <title>Company audit voucher for SMEs (NPC/SBA)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sk-sba-company-audit-voucher-2026</id>
     <link href="https://www.npc.sk/aktuality/rozvinte-svoj-biznis-s-podnikatelskym-voucherom-na-firemny-audit-0" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>Slovak Business Agency (SBA) via National Business Centre (NPC) · Slovakia · deadline 2026-12-31. Business voucher for a company audit for SMEs under the Horizontal SME Support national project (Programme Slovakia): covers up to 80% of eligible costs, maximum EUR 9600, with the remaining 20% co-financed from the applicant own resources. Open until 31 Dec 2026, 23:59, or until funds are exhausted.</summary>
   </entry>
   <entry>
     <title>Circular economy individual consultancy and diagnostics voucher (NPC/SBA)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sk-sba-circular-diagnostics-voucher-2027</id>
     <link href="https://www.npc.sk/media/Vyzva_Voucher_IPDOH.pdf" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>Slovak Business Agency (NPC) · Slovakia · deadline 2027-01-06. Business voucher for individual consultancy and diagnostics in the circular economy under Programme Slovakia 2021-2027 (HOP-A1-IPDOH-2026-01). Call published 9 Dec 2026; applications close 6 Jan 2027 at 23:59.</summary>
   </entry>
   <entry>
     <title>Circular economy voucher for SMEs (NPC/SBA)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sk-sba-circular-economy-voucher-2026</id>
     <link href="https://www.npc.sk/aktuality/vyzva-prejdite-na-obehove-hospodarstvo-vo-svojom-podniku-1" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>Slovak Business Agency (SBA) via National Business Centre (NPC) · Slovakia · deadline 2027-01-06. Business voucher for individual circular-economy advice and diagnostics for SMEs under the Horizontal SME Support national project (Programme Slovakia): up to EUR 5000, covering 100% of eligible costs for SMEs younger than 3 years and 85% for older SMEs. Open until 6 Jan 2027, 23:59.</summary>
+  </entry>
+  <entry>
+    <title>STEP industrial research and experimental development (PSK-MH-013-2026-DV-EFRR)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sk-mh-step-industrial-research-2026</id>
+    <link href="https://www.mhsr.sk/eu-a-fondy/eurofondy/programove-obdobie-2021-2027/vyzvy/vyhlasene-vyzvy/vyzva-step-psk-13-vyskum-vyvoj" />
+    <updated>2026-12-21T00:50:11Z</updated>
+    <summary>Ministry of Economy of the Slovak Republic (MH SR), Programme Slovakia · Slovakia · deadline 2027-01-15. Programme Slovakia call PSK-MH-013-2026-DV-EFRR for industrial research and experimental development under the STEP platform, excluding the Bratislava self-governing region. Allocation EUR 15 million; grant per project above EUR 100,000 and at most EUR 800,000. Announced 21 Oct 2026, closes 15 Jan 2027.</summary>
   </entry>
   <entry>
     <title>Slovakia–China 2026 (SK-CN 2026) bilateral R&amp;D cooperation</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sk-apvv-slovensko-cina-2026</id>
     <link href="https://www.apvv.sk/grantove-schemy/bilateralne-vyzvy/slovensko-cina-2026.html" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>Slovak Research and Development Agency (APVV) · Slovakia · deadline 2027-01-18. Public call SK-CN 2026 for joint projects supporting cooperation between organisations in Slovakia and China under the Slovak-Chinese S&amp;T agreement. Artificial intelligence, semiconductors, quantum technologies and biotechnology are excluded. Call opened 16 Nov 2026; applications close 18 Jan 2027.</summary>
   </entry>
   <entry>
     <title>Slovakia–Hungary 2026 (SK-HU 2026) bilateral R&amp;D cooperation</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sk-apvv-slovensko-madarsko-2026</id>
     <link href="https://www.apvv.sk/grantove-schemy/bilateralne-vyzvy/slovensko-madarsko-2026.html" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>Slovak Research and Development Agency (APVV) · Slovakia · deadline 2027-01-18. Public call SK-HU 2026 for joint projects supporting cooperation between organisations in Slovakia and Hungary under the Slovak-Hungarian S&amp;T cooperation agreement. Call opened 16 Nov 2026; applications close 18 Jan 2027 via the APVV electronic system.</summary>
   </entry>
   <entry>
     <title>Startup event participation (NPC/SBA startup support scheme, component 1)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sk-sba-startup-event-participation-2026</id>
     <link href="https://www.npc.sk/aktuality/schema-minimalnej-pomoci-na-podporu-startupov-komponent-1-ucast-na-podujatiach" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>Slovak Business Agency (SBA) via National Business Centre (NPC) · Slovakia · deadline 2027-02-20. Startup support scheme component 1 run by SBA/NPC: free participation, without co-financing, in a chosen domestic or international innovation, technology or startup event, on site or online. Applications accepted 21 Oct 2026 to 20 Feb 2027, 23:59; events run to 22 Mar 2027.</summary>
   </entry>
   <entry>
     <title>Grant consultancy voucher for EU community programmes (NPC/SBA)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sk-sba-gop-voucher-2027</id>
     <link href="https://www.npc.sk/aktuality/vyzva-ziskajte-podnikatelsky-voucher-na-pripravu-projektu-do-vyziev-programu-horizont-europa-0" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>Slovak Business Agency (NPC) · Slovakia · deadline 2027-04-30. Business voucher up to EUR 9,600 with 85% intensity (15% SME co-financing) for grant consultancy to prepare a project application for an EU community programme. Call closes 30 April 2027 or when funds are exhausted.</summary>
   </entry>
   <entry>
     <title>Horizon Europe project preparation voucher for SMEs (NPC/SBA)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sk-sba-horizon-europe-preparation-voucher-2026</id>
     <link href="https://www.npc.sk/aktuality/vyzva-ziskajte-podnikatelsky-voucher-na-pripravu-projektu-do-vyziev-programu-horizont-europa-0" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>Slovak Business Agency (SBA) via National Business Centre (NPC) · Slovakia · deadline 2027-04-30. Business voucher for grant expert advice preparing an SME project (including annexes) for selected EU community programme calls under the Horizontal SME Support national project (Programme Slovakia): up to EUR 9600 with 15% SME co-financing. Deadline 30 Apr 2027 or until funds are exhausted.</summary>
   </entry>
   <entry>
     <title>Digitalisation innovation and regional potential (PSK-MIRRI-641-2026-DV-EFRR)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sk-mirri-digitalisation-innovation-2026</id>
     <link href="https://eurofondy.gov.sk/vyhlasena-vyzva-z-programu-slovensko-podpori-inovacie-a-digitalizaciu-v-regionoch/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>Ministry of Investments, Regional Development and Informatisation (MIRRI SR), Programme Slovakia · Slovakia · deadline rolling. Programme Slovakia call PSK-MIRRI-641-2026-DV-EFRR supporting innovation and regional potential in digitalisation: funding projects that introduce modern technologies and strengthen competitiveness and cooperation between business, academia and the public sector. MIRRI SR announced the open call on 17 Nov 2026.</summary>
   </entry>
   <entry>
     <title>Energy efficiency and renewables in enterprises (PSK-SIEA-008-2025-DV-EFRR)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sk-siea-enterprises-energy-efficiency-resh-2025</id>
     <link href="https://www.siea.sk/siea-vyhlasila-vyzvu-z-programu-slovensko-zameranu-na-podporu-energetickej-efektivnosti-a-vyuzivania-oze-v-podnikoch/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>Slovak Innovation and Energy Agency (SIEA), Programme Slovakia · Slovakia · deadline rolling. Programme Slovakia call PSK-SIEA-008-2025-DV-EFRR supporting energy efficiency and renewable energy use in enterprises, open to micro, small, medium and large enterprises. SIEA reported on 10 Nov 2026 that the call remains open for the Bratislava region; allocation EUR 42.69 million (measure 2.1.1) and EUR 24.13 million (measure 2.2.1).</summary>
   </entry>
   <entry>
     <title>Energy efficiency and renewables in public buildings (PSK-SIEA-007-2024-ITI-EFRR)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sk-siea-public-buildings-energy-2024</id>
     <link href="https://www.siea.sk/strukturalne-fondy-eu/program-slovensko/vyzvy-implementovane-siea/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>Slovak Innovation and Energy Agency (SIEA), Programme Slovakia · Slovakia · deadline rolling. Programme Slovakia call PSK-SIEA-007-2024-ITI-EFRR for improving the energy performance of public buildings and using renewables in their energy supply systems. SIEA announced the call on 13 Jan 2025; its schedule lists the call as open across Slovakia with indicative allocation EUR 148,036,180.</summary>
   </entry>
 </feed>

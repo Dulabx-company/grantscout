@@ -2,34 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — diagnostics grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T20:15:53Z</updated>
+  <updated>2026-12-21T00:50:11Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-diagnostics.xml" rel="self" />
   <entry>
     <title>ERA4Health NanoDiagNCD JTC10 2027 - nanotechnology diagnostics for non-communicable diseases</title>
     <id>https://dulabx-company.github.io/grantscout/grants/pl-ncbr-era4health-nanodiagncd-2027</id>
     <link href="https://www.gov.pl/web/ncbr/era4health---konkurs-nanodiagncd-jtc10-2027" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>National Centre for Research and Development (NCBR) · Poland · deadline 2027-01-19. ERA4Health international call for diagnostic/theranostic tools for non-communicable diseases using nanotechnologies with robust validation. NCBR budget EUR 1.25 million for Polish entities (max EUR 400,000 per Polish part); pre-proposals to 19 Jan 2027.</summary>
   </entry>
   <entry>
     <title>MRC Proof of Concept — Stage One</title>
     <id>https://dulabx-company.github.io/grantscout/grants/mrc-proof-concept-stage-one</id>
     <link href="https://ukri.org/opportunity/mrc-proof-of-concept-stage-one" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>Medical Research Council (MRC) · EU · deadline 2027-03-17. Develop and test novel therapeutics, medical devices, diagnostics up to phase 2a. Open from 19 Nov 2026; deadline 17 Mar 2027. No funding limit; costs should match project scope.</summary>
   </entry>
   <entry>
     <title>ERA4Health NanoDiagNCD 2027: Nano and advanced technologies for diagnostic tools for non-communicable diseases</title>
     <id>https://dulabx-company.github.io/grantscout/grants/anr-era4health-nanodiagncd-2027</id>
     <link href="https://anr.fr/en/call-for-proposals-details/call/era4health-2027-nano-and-advanced-technologies-for-developing-diagnostic-tools-to-improve-the-detection-and-the-clinical-management-of-non-communicable-diseases-nanodiagncd/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>Agence nationale de la recherche (ANR), ERA4Health Partnership · EU · deadline 2027-06-09. ERA4Health joint call NanoDiagNCD: translational research developing diagnostic and theranostic tools for non-communicable diseases using nanotechnologies, alone or combined with key enabling technologies. ANR with 16 countries, total budget about EUR 15 million. Pre-proposals by 19/01/2027; full proposals by 09/06/2027.</summary>
   </entry>
   <entry>
     <title>ERA4Health NanoDiagNCD2027: Nanotech diagnostics for non-communicable diseases (UEFISCDI)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ro-uefiscdi-era4health-nanodiagncd</id>
     <link href="https://uefiscdi.gov.ro/fostering-a-european-research-area-for-health-era4health" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>Executive Agency for Higher Education, Research, Development and Innovation Funding (UEFISCDI), Fostering a European Research Area for Health (ERA4Health) · Romania · deadline 2027-06-09. Translational research developing and validating diagnostic and theranostic tools for non-communicable diseases using nanotechnologies, alone or combined with key enabling technologies, with a diagnostic-first approach and attention to scalability, standardisation and regulatory readiness. Pre-proposals by 19/01/2027; full proposals by 09/06/2027.</summary>
   </entry>
 </feed>

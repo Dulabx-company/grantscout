@@ -2,27 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — digitalization grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T20:15:53Z</updated>
+  <updated>2026-12-21T00:50:11Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-digitalization.xml" rel="self" />
   <entry>
     <title>Programme Competitiveness and Innovation of Enterprises (PCIE) 2021-2027</title>
     <id>https://dulabx-company.github.io/grantscout/grants/bg-pcie-2021-2027</id>
     <link href="https://www.mi.government.bg/en/general/programme-competitiveness-and-innovation-of-enterprises-2021-2027/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>Ministry of Innovation and Growth, European Regional Development Fund (ERDF) · Bulgaria · deadline 2027-12-31. ERDF programme for SMEs continuing the Operational Programme Innovations and Competitiveness, 2021-2027 budget above 1.2B BGN. Priorities: innovation and growth (R&amp;D, modern tech, IP, high-tech), circular economy (resource efficiency, green tech, recycling), and technical assistance inc. digitalisation and cyber security. Apply via UMIS per procedure deadline until 2027; two-stage evaluation.</summary>
   </entry>
   <entry>
     <title>Programme Scientific Research Innovation and Digitalization for Smart Transformation (PSRIDST) 2021-2027</title>
     <id>https://dulabx-company.github.io/grantscout/grants/bg-priidst-2021-2027</id>
     <link href="https://www.mi.government.bg/en/general/programme-scientific-research-innovation-and-digitalization-for-smart-transformation-2021-2027/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>Ministry of Innovation and Growth, European Regional Development Fund (ERDF) · Bulgaria · deadline 2027-12-31. ERDF programme for scientific organisations and higher education institutions with two priorities: sustainable development of Bulgaria's RDI ecosystem (research capacity, industry cooperation, technology transfer, internationalisation, regional balance) and digital transformation of the public sector. Apply via UMIS per procedure deadline, until 2027; two-stage evaluation.</summary>
   </entry>
   <entry>
     <title>Innovation Hub Wolooj - R&amp;D Programme</title>
     <id>https://dulabx-company.github.io/grantscout/grants/cbk-wolooj-innovation-hub</id>
     <link href="https://www.cbk.gov.kw/en/legislation-and-regulation/innovation-hub/overview" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-21T00:50:11Z</updated>
     <summary>Central Bank of Kuwait · Kuwait · deadline rolling. The CBK's Innovation Hub Wolooj drives innovation in AI, digitalization, information security, FinTech, and SupTech/RegTech, and accepts two types of requests: forward-looking R&amp;D research and testing of products/services ready for the banking sector. It provides resources and a testing environment for the innovation ecosystem. No application deadline is listed.</summary>
   </entry>
 </feed>
