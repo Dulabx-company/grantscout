@@ -612,6 +612,12 @@ document.addEventListener("keydown", (e) => {
       els.watchedOnly.click();
       break;
     }
+    case "r":
+    case "R": {
+      e.preventDefault();
+      els.region.focus();
+      break;
+    }
   }
 });
 
