@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — career-development grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T20:15:53Z</updated>
+  <updated>2026-12-22T08:42:30Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-career-development.xml" rel="self" />
   <entry>
     <title>BNSF-1.028: Petar Beron and SIE 2026 fellowships (Science and Innovation with Europe)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/bg-bnsf-petar-beron-2026</id>
     <link href="https://eumis2020.government.bg/en/4b47590d/ProcedureNims/Info/ec0ef43d-3857-4b37-9248-df44bbc89c37" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-22T08:42:30Z</updated>
     <summary>Bulgarian National Science Fund (BNSF), National Science Programme Petar Beron · Bulgaria · deadline 2027-03-31. Fellowships to attract and reintegrate promising researchers into Bulgarian universities and research organisations, across eight areas (chemistry, social/humanities, economics, information science and engineering, environment/geosciences, life sciences, mathematics, physics). Single beneficiary in Bulgaria; via UMIS by 17:30 on 31/03/2027.</summary>
   </entry>
   <entry>
     <title>KISR Post-Doctoral Research Program (PDRP)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/kisr-postdoctoral-research</id>
     <link href="https://www.kisr.edu.kw/en/careers-training/postgraduate-research/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-22T08:42:30Z</updated>
     <summary>Kuwait Institute for Scientific Research · Kuwait · deadline rolling. KISR's Post-Doctoral Research Program (PDRP) offers newly graduated PhDs in science and engineering a place in scientific research programs at KISR research centers, in fields such as petroleum, energy, water, food resources, and environment that suit their degree. No financial commitment from the participant. Applications go through KISR's Manpower Development Department (mdd@kisr.edu.kw).</summary>
   </entry>
 </feed>

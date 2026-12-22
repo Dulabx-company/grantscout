@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — proof-of-concept grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-22T08:41:18Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-proof-of-concept.xml" rel="self" />
+  <entry>
+    <title>Commercialisation Fund</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/enterprise-ireland-commercialisation-fund</id>
+    <link href="https://www.enterprise-ireland.com/en/supports/commercialisation-fund" />
+    <updated>2026-12-22T08:41:18Z</updated>
+    <summary>Enterprise Ireland · Ireland · deadline 2027-12-31. Three strands for third-level researchers: Feasibility Grant (€15k market assessment), Proof of Concept (up to €100k de-risk tech), and Commercialisation Fund Award (significant funding to viable entity). Open call; Irish HEIs/non-profit research orgs. Apply via Commercialisation Specialist Team and Smartsimple portal.</summary>
+  </entry>
+  <entry>
+    <title>Innovation Coupon (Qatar Foundation RDI)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/qf-innovation-coupon</id>
+    <link href="https://www.qf.org.qa/innovation-coupon" />
+    <updated>2026-12-22T08:41:18Z</updated>
+    <summary>Qatar Foundation — Research, Development and Innovation · Qatar · deadline rolling. Three time-limited tiers from idea to market: Tier 1 (up to QAR 50,000, individuals only, proof-of-concept); Tier 2 (up to QAR 100,000, individuals/startups/SMEs, 25% matching funds required); Tier 3 (up to QAR 200,000, demo-product stage, 50% matching funds). Qatar-based startups need 20%+ Qatari ownership; applications via innovation.coupon@qf.org.qa.</summary>
+  </entry>
+</feed>

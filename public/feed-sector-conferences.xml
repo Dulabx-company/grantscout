@@ -2,34 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — conferences grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T20:15:53Z</updated>
+  <updated>2026-12-22T08:42:30Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-conferences.xml" rel="self" />
   <entry>
     <title>BNSF-1.010: Support for international scientific forums in Bulgaria</title>
     <id>https://dulabx-company.github.io/grantscout/grants/bg-bnsf-scientific-forums-2026</id>
     <link href="https://eumis2020.government.bg/en/4b47590d/ProcedureNims/Info/b04ffcf8-5acb-4813-9cf5-5c0406dc8256" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-22T08:42:30Z</updated>
     <summary>Bulgarian National Science Fund (BNSF) · Bulgaria · deadline 2026-12-31. Shared-funding support for organising international scientific forums held in Bulgaria, to promote Bulgarian research results, exchange with scientists from abroad, involve young scientists, and raise the international visibility of Bulgarian science. Proposals go electronically to BNSF via UMIS by 17:30 on 31/12/2026.</summary>
   </entry>
   <entry>
     <title>International conference grant (EIS)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-eis-international-conference-grant</id>
     <link href="https://eis.ee/en/services/international_conference_grant/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-22T08:42:30Z</updated>
     <summary>Estonian Business and Innovation Agency (EIS / Enterprise Estonia) · Estonia · deadline 2027-02-08. Supports organising international conferences in Estonia with marketing in foreign markets. Maximum grant €30,000 with 30% self-financing. Total 2027 round budget €400,000. Application round 4 Jan – 8 Feb 2027. For conferences with ≥200 foreign participants (Tallinn) or ≥100 (elsewhere), lasting ≥2 days, marketed in ≥2 foreign markets. Applicant must be Estonia-registered legal entity.</summary>
   </entry>
   <entry>
     <title>KFAS Scientific Missions Grant</title>
     <id>https://dulabx-company.github.io/grantscout/grants/kfas-scientific-missions</id>
     <link href="https://apply.kfas.org.kw/FormDetails/Index?Id=245263e4-b3f6-f011-8406-6045bd6a4103" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-22T08:42:30Z</updated>
     <summary>Kuwait Foundation for the Advancement of Sciences · Kuwait · deadline rolling. Enables Kuwaiti researchers and academics to present research findings at prestigious international and regional scientific conferences, exchange experiences and acquire knowledge. Listed under KFAS Grants on the application portal.</summary>
   </entry>
   <entry>
     <title>Scientific Meetings and Consultations (ENW/Science) 2027</title>
     <id>https://dulabx-company.github.io/grantscout/grants/nwo-scientific-meetings-consultations-enw-2027</id>
     <link href="https://www.nwo.nl/en/calls/scientific-meetings-and-consultations-enw/science-2027" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-22T08:42:30Z</updated>
     <summary>NWO (Netherlands Organisation for Scientific Research) · Netherlands · deadline rolling. The ENW Science instrument funds scientific meetings and consultations that can be applied for continuously, with the submission deadline determined by the date on which the meeting takes place. NWO processes applications in the order received.</summary>
   </entry>
 </feed>

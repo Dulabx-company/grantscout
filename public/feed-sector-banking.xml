@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — banking grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-22T08:42:30Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-banking.xml" rel="self" />
+  <entry>
+    <title>SAMA Regulatory Sandbox</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sama-regulatory-sandbox</id>
+    <link href="https://www.sama.gov.sa/en/sandbox" />
+    <updated>2026-12-22T08:42:30Z</updated>
+    <summary>Saudi Central Bank (SAMA) · Saudi Arabia · deadline rolling. Regulatory sandbox for testing new financial products and services under SAMA supervision. Enables fintech firms to experiment with innovative banking, payments, lending, and insurance solutions in a controlled environment. Provides regulatory guidance and consumer protection framework during testing. Supports Saudi Arabia's fintech strategy and financial sector development.</summary>
+  </entry>
+  <entry>
+    <title>SME Bank Co-Financing Model</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sme-bank-co-financing-model</id>
+    <link href="https://www.smebank.gov.sa/en/services/programs/co-financing-model" />
+    <updated>2026-12-22T08:42:30Z</updated>
+    <summary>Small and Medium Enterprises Bank (SME Bank) · Saudi Arabia · deadline rolling. SME Bank and a partner bank deposit allocated funds into a dedicated portfolio at the partner bank, which manages it and finances micro, small and medium enterprises directly. Payment period up to 5 years, maximum financing limit 15,000,000.</summary>
+  </entry>
+</feed>

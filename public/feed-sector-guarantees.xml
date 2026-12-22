@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — guarantees grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-22T08:42:30Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-guarantees.xml" rel="self" />
+  <entry>
+    <title>SME Bank Loan Guarantee Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sme-bank-guarantee-program</id>
+    <link href="https://www.smebank.gov.sa/en/services/programs/loan-guarantee" />
+    <updated>2026-12-22T08:42:30Z</updated>
+    <summary>SME Bank · Saudi Arabia · deadline rolling. Loan guarantee programme enabling SMEs to access bank financing with SME Bank's credit enhancement. Reduces collateral requirements and improves loan terms for eligible Saudi SMEs. Works with partner banks across the Kingdom. Part of SME Bank's mandate to unlock private capital for the SME sector.</summary>
+  </entry>
+  <entry>
+    <title>aws Garantie</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/at-aws-garantie</id>
+    <link href="https://www.aws.at/aws-garantie/" />
+    <updated>2026-12-22T08:42:30Z</updated>
+    <summary>Austria Wirtschaftsservice (aws) · Austria · deadline rolling. Guarantee for investment and working-capital bank loans for companies of all sizes located in Austria: up to 80% of a loan, max EUR 30M aws obligo per project (EUR 50M per company/group). Application at any time (Einreichtermin: jederzeit), first come first serve via the house bank.</summary>
+  </entry>
+</feed>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — procurement grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-22T08:42:30Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-procurement.xml" rel="self" />
+  <entry>
+    <title>Monsha'at Jadeer Pre-qualification Certificate</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/monshaat-jadeer-prequalification</id>
+    <link href="https://www.monshaat.gov.sa/en/jadeer" />
+    <updated>2026-12-22T08:42:30Z</updated>
+    <summary>Monsha'at (SME General Authority) / SDAIA · Saudi Arabia · deadline rolling. Free pre-qualification that produces an SDAIA-signed certificate accepted by buyers and government entities. Helps Saudi SMEs demonstrate compliance and readiness for government contracts and corporate procurement. Digital process through the Monsha'at platform.</summary>
+  </entry>
+  <entry>
+    <title>Monsha'at Mazaya Discount Platform</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/monshaat-mazaya-discounts</id>
+    <link href="https://www.monshaat.gov.sa/en/mazaya" />
+    <updated>2026-12-22T08:42:30Z</updated>
+    <summary>Monsha'at (SME General Authority) · Saudi Arabia · deadline rolling. Platform of discounted or fully subsidized services for registered MSMEs with an active commercial register. Includes software, cloud, professional services, and business tools. Discount percentages vary by provider; companies log in to view current catalogue. No direct cash grant but reduces operational costs for Saudi SMEs.</summary>
+  </entry>
+</feed>

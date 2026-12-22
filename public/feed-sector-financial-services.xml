@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — financial-services grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-22T08:42:30Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-financial-services.xml" rel="self" />
+  <entry>
+    <title>Monsha'at FinTech Accelerator</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/monshaat-fintech-accelerator</id>
+    <link href="https://www.monshaat.gov.sa/en/fintech-accelerator" />
+    <updated>2026-12-22T08:42:30Z</updated>
+    <summary>Monsha'at (SME General Authority) · Saudi Arabia · deadline rolling. Free 3-month accelerator for fintech startups; financing grant for the first 10 companies reaching the accelerator phase (amount not stated). Applicants 18+ in teams of up to 3 with a national ID; non-Saudi companies need at least one Saudi founding partner. Currently paused per 2026-10 check.</summary>
+  </entry>
+  <entry>
+    <title>SAMA Regulatory Sandbox</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/sama-regulatory-sandbox</id>
+    <link href="https://www.sama.gov.sa/en/sandbox" />
+    <updated>2026-12-22T08:42:30Z</updated>
+    <summary>Saudi Central Bank (SAMA) · Saudi Arabia · deadline rolling. Regulatory sandbox for testing new financial products and services under SAMA supervision. Enables fintech firms to experiment with innovative banking, payments, lending, and insurance solutions in a controlled environment. Provides regulatory guidance and consumer protection framework during testing. Supports Saudi Arabia's fintech strategy and financial sector development.</summary>
+  </entry>
+</feed>

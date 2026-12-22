@@ -2,48 +2,48 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — horizon-europe grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T20:15:53Z</updated>
+  <updated>2026-12-22T08:42:30Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-horizon-europe.xml" rel="self" />
   <entry>
     <title>Supporting participation at Horizon Europe Pillar II brokerage events (WIDERA Travel Grants)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/hu-widera-travel-grants</id>
     <link href="https://nkfih.gov.hu/english/other-funding/supporting-participation-at-the-brokerage-events-under-pillar-2-widera-travel-grants/call-for-proposals" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-22T08:42:30Z</updated>
     <summary>National Research, Development and Innovation Office (NKFIH), NCP_WIDERA.NET · Hungary · deadline 2027-01-31. Ex-post travel and accommodation reimbursement (up to EUR 1,000 HUF-equivalent per person, post-financing; HUF 32,690,400 budget) for organisations registered in Hungary joining Horizon Europe Pillar II brokerage events abroad, intending to submit a Pillar II proposal and actively participating. Until budget exhaustion or 31 Jan 2027.</summary>
   </entry>
   <entry>
     <title>Horizon Bridge advisory programme for Horizon Europe preparation</title>
     <id>https://dulabx-company.github.io/grantscout/grants/pl-parp-horizon-bridge-2026</id>
     <link href="https://www.parp.gov.pl/component/grants/grants/program-horizon-bridge" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-22T08:42:30Z</updated>
     <summary>Polish Agency for Enterprise Development (PARP) · Poland · deadline 2027-03-16. Pilot advisory programme (FENG 02.14) for Polish micro, small and medium enterprises with innovative technology: fully funded expert support worth up to PLN 66,000 to prepare a Horizon Europe project/application. PARP extended the application deadline from 15 Dec 2026 to 16 March 2027.</summary>
   </entry>
   <entry>
     <title>Horizon Europe project preparation voucher for SMEs (NPC/SBA)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sk-sba-horizon-europe-preparation-voucher-2026</id>
     <link href="https://www.npc.sk/aktuality/vyzva-ziskajte-podnikatelsky-voucher-na-pripravu-projektu-do-vyziev-programu-horizont-europa-0" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-22T08:42:30Z</updated>
     <summary>Slovak Business Agency (SBA) via National Business Centre (NPC) · Slovakia · deadline 2027-04-30. Business voucher for grant expert advice preparing an SME project (including annexes) for selected EU community programme calls under the Horizontal SME Support national project (Programme Slovakia): up to EUR 9600 with 15% SME co-financing. Deadline 30 Apr 2027 or until funds are exhausted.</summary>
   </entry>
   <entry>
     <title>EU Missions 2027 calls (ETAG)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-etag-eu-missions-2027</id>
     <link href="https://etag.ee/en/cooperation/horizon-europe/eu-missions/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-22T08:42:30Z</updated>
     <summary>Estonian Research Council (ETAG) · Estonia · deadline 2027-10-07. ETAG supports Estonian participation in Horizon Europe Missions 2027 calls (Climate Adaptation, Cancer, Oceans, Cities, Soil). Calls open 9 Feb 2027, deadline 7 Oct 2027. ETAG provides preparation assistance and support for brokerage event travel. Estonian organisations have secured €286M in HEU since 2022 across ~600 projects.</summary>
   </entry>
   <entry>
     <title>V6 Voucher for preparing project proposals for Horizon Europe Pillar II calls</title>
     <id>https://dulabx-company.github.io/grantscout/grants/si-sps-v6-horizon-pillar2-voucher</id>
     <link href="https://www.podjetniskisklad.si/v6-vavcer-za-sofinanciranje-priprave-projektnih-predlogov-na-razpise-drugega-stebra-okvirnega-programa-eu-obzorje-evropa/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-22T08:42:30Z</updated>
     <summary>Slovene Enterprise Fund (SPS) · Slovenia · deadline 2028-03-31. V6 co-finances preparation of project proposals for calls under Pillar II of Horizon Europe, for Slovenian SMEs and research organisations preparing competitive EU proposals. Open until 31 March 2028 or funds run out; documentation on the SPS website.</summary>
   </entry>
   <entry>
     <title>Grants for Eurogrants (Granty na Eurogranty) 2026</title>
     <id>https://dulabx-company.github.io/grantscout/grants/pl-parp-granty-na-eurogranty-2026</id>
     <link href="https://www.parp.gov.pl/component/grants/grants/granty-na-eurogranty-1" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-22T08:42:30Z</updated>
     <summary>Polish Agency for Enterprise Development (PARP) · Poland · deadline rolling. FENG 02.12 support for Polish SMEs and research organisations preparing Eurogrants under EU programmes (including Horizon Europe, Digital Europe and LIFE): partner search and proposal preparation. Round I ends 7 Jan 2027; round II ends 31 Mar 2027.</summary>
   </entry>
 </feed>

@@ -2,34 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — personalised-medicine grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T20:15:53Z</updated>
+  <updated>2026-12-22T08:42:30Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-personalised-medicine.xml" rel="self" />
   <entry>
     <title>Cell and Gene Therapy for Personalised Medicine</title>
     <id>https://dulabx-company.github.io/grantscout/grants/no-rcn-cell-gene-therapy-2027</id>
     <link href="https://www.forskningsradet.no/en/call-for-proposals/International-joint-calls/cell-and-gene-therapy-personalised-medicine/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-22T08:42:30Z</updated>
     <summary>Research Council of Norway · Norway · deadline 2027-01-20. Research Council of Norway joint transnational call under the European Partnership for Personalised Medicine (EP PerMed) JTC2027. Encourages interdisciplinary, cross-sectoral collaboration on development and validation of innovative cell and gene therapies for personalised medicine. Pre-proposal deadline 20 January 2027, 14:00 CET; full proposal (by invitation) 25 May 2027, 14:00 CEST.</summary>
   </entry>
   <entry>
     <title>EP PerMed Partnership Call JTC2027: Cell and Gene Therapy for Personalised Medicine</title>
     <id>https://dulabx-company.github.io/grantscout/grants/fi-business-finland-ep-permed-jtc2027</id>
     <link href="https://www.businessfinland.fi/en/services/funding/calls/2026/ep-permed-partnership-call-jtc2027/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-22T08:42:30Z</updated>
     <summary>Business Finland · Finland · deadline 2027-01-20. Business Finland EP PerMed JTC2027 fixed-term call 4 November 2026 to 20 January 2027 for cell and gene therapy for personalised medicine: Co-Research by research organisations and R&amp;D projects by companies, EUR 3 million grant funding combined, research share 80%.</summary>
   </entry>
   <entry>
     <title>EP PerMed CGT4PM2027: Cell and Gene Therapy for Personalised Medicine</title>
     <id>https://dulabx-company.github.io/grantscout/grants/anr-ep-permed-cgt4pm2027</id>
     <link href="https://anr.fr/en/call-for-proposals-details/call/ep-permed-cgt4pm2027-cell-and-gene-therapy-for-personalised-medicine/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-22T08:42:30Z</updated>
     <summary>Agence nationale de la recherche (ANR), European Partnership for Personalised Medicine (EP PerMed) · EU · deadline 2027-05-25. Joint transnational call CGT4PM2027 by EP PerMed with 37 funding organisations, supported by Horizon Europe. Available budget over EUR 38 million. Pre-proposals by 20/01/2027; full proposals by 25/05/2027. Proposals must focus on development and validation of an innovative cell and gene therapy for personalised medicine.</summary>
   </entry>
   <entry>
     <title>EP PerMed JTC2027 CGT4PM2027: Cell and gene therapy for personalised medicine (UEFISCDI)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ro-uefiscdi-eppermed-cgt4pm2027</id>
     <link href="https://uefiscdi.gov.ro/european-partnership-for-personalised-medicine-ep-permed" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-22T08:42:30Z</updated>
     <summary>Executive Agency for Higher Education, Research, Development and Innovation Funding (UEFISCDI), European Partnership for Personalised Medicine (EP PerMed) · Romania · deadline 2027-05-25. Joint transnational call JTC2027 CGT4PM2027 funding multinational personalised-medicine projects developing and validating innovative cell and gene therapies (somatic-cell, gene or combined products, mRNA/nucleic-acid and extracellular-vesicle approaches). EUR 1,000,000 allocated for Romania. Pre-proposals by 20/01/2027; full proposals by 25/05/2027.</summary>
   </entry>
 </feed>

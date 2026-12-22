@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — research-collaboration grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T20:15:53Z</updated>
+  <updated>2026-12-22T08:42:30Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-research-collaboration.xml" rel="self" />
   <entry>
     <title>Development grant (EIS)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-eis-development-grant</id>
     <link href="https://eis.ee/en/services/development-grant/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-22T08:42:30Z</updated>
     <summary>Estonian Business and Innovation Agency (EIS / Enterprise Estonia) · Estonia · deadline rolling. Rolling support for SMEs in the Estonian Business Register to create innovative products, services or technologies with research institutions, testing labs or IP experts. Covers up to 70% of eligible costs, max EUR 35,000, 30% self-financing, applicable up to twice. Includes prototyping, testing, feasibility studies, patent protection and certification.</summary>
   </entry>
   <entry>
     <title>Innovation grant (EIS)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-eis-innovation-grant</id>
     <link href="https://eis.ee/en/services/innovatsion-grant/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-22T08:42:30Z</updated>
     <summary>Estonian Business and Innovation Agency (EIS / Enterprise Estonia) · Estonia · deadline rolling. Open voucher for SMEs in the Estonian Business Register to buy development services from research institutions, test labs or IP experts. Covers up to 80% of eligible costs, max EUR 7,500, 20% self-financing; can be applied for up to twice.</summary>
   </entry>
 </feed>
