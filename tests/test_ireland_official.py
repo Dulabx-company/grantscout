@@ -26,6 +26,7 @@ EU = Path(__file__).parent.parent / "data" / "eu"
 
 OFFICIAL_PREFIXES = (
     "https://www.researchireland.ie/",
+    "https://www.sfi.ie/",
     "https://enterprise.gov.ie/",
     "https://www.enterprise-ireland.com/",
     "https://intertradeireland.com/",

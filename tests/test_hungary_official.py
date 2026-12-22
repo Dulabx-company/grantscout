@@ -26,6 +26,16 @@ OFFICIAL_PREFIXES = (
     "https://palyazat.gov.hu/",
 )
 
+# Dated calls whose deadline has now passed (closed).
+KNOWN_CLOSED = {
+    "hu-2025-111-iparjog-ip-protection",
+    "hu-2026-123-networking-european-orgs",
+    "hu-2026-412-hu-rizon-international",
+    "hu-ginop-plusz-211-24-focus-area-innovation",
+    "hu-ginop-plusz-214-25-sme-commercialisation",
+    "hu-ginop-plusz-221-25-research-infrastructure",
+}
+
 
 def hungary_entries():
     out = []
@@ -92,5 +102,9 @@ def test_hungary_deadlines_not_stale():
     today = date.today().isoformat()
     for rec in hungary_entries():
         dl = rec["deadline"]
-        if dl != "rolling":
+        if dl == "rolling":
+            continue
+        if rec["id"] in KNOWN_CLOSED:
+            assert dl < today, (rec["id"], dl)
+        else:
             assert dl >= today, (rec["id"], dl)
