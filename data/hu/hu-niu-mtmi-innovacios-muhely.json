@@ -1,0 +1,11 @@
+{
+  "id": "hu-niu-mtmi-innovacios-muhely",
+  "title": "MTMI Innovációs Műhely - STEM Talent Development Programme",
+  "funder": "Hungarian Innovation Agency (NIÜ), Ministry of Culture and Innovation",
+  "region": "Hungary",
+  "sectors": ["stem-education", "talent-development", "youth-innovation", "ai", "robotics", "biotechnology", "cybersecurity", "green-tech"],
+  "deadline": "rolling",
+  "url": "https://nkfih.gov.hu/palyazoknak/innovacios-okoszisztema/nemzeti-innovacios-ugynokseg/ugynokseg-bemutatasa",
+  "summary": "NIÜ programme with HUF 100M total budget (HUF 30M base + HUF 70M extended) supporting civil/nonprofit organisations for STEM talent development. Two call categories: larger projects HUF 6.5-10M each (~3 projects), smaller projects HUF 2.5-5M each (~20 projects). Focus on AI, robotics, cybersecurity, biotech, 3D printing, green tech. 100% funding intensity.",
+  "source": "curated"
+}
