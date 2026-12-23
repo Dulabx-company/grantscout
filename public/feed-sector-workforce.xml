@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — workforce grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-22T08:42:30Z</updated>
+  <updated>2026-12-23T17:52:42Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-workforce.xml" rel="self" />
   <entry>
     <title>THCS: Transforming the Health and Care Workforce Call 2027</title>
     <id>https://dulabx-company.github.io/grantscout/grants/dk-innofond-thcs-health-care-workforce-2027</id>
     <link href="https://danmarksinnovationsfond.dk/en/calls/thcs-transforming-the-health-and-care-workforce-call-2027/" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Innovation Fund Denmark · Denmark · deadline 2027-01-21. THCS Transforming the Health and Care Workforce Call 2027, with Innovation Fund Denmark co-funding for Danish applicants. The call opened 16 November 2026; the deadline for pre-proposals is 21 January 2027.</summary>
   </entry>
   <entry>
     <title>HRDF Wage Subsidy Programme (Hadaf)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/hrdf-wage-subsidy</id>
     <link href="https://www.hrdf.org.sa/en/support-programs/wage-subsidy" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Human Resources Development Fund (HRDF / Hadaf) · Saudi Arabia · deadline rolling. Pays 30% of a new Saudi hire's salary for up to two years, capped at SAR 3,000 per month. Supports private firms including startups in hiring Saudi nationals. Part of the national Saudization strategy. Companies must meet eligibility criteria and register through the HRDF portal.</summary>
   </entry>
 </feed>

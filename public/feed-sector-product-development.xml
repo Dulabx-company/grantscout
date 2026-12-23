@@ -2,34 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — product-development grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-22T08:42:30Z</updated>
+  <updated>2026-12-23T17:52:42Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-product-development.xml" rel="self" />
   <entry>
     <title>Polish Product of the Future competition XXXVIII edition (Polski Produkt Przyszlosci)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/pl-parp-polski-produkt-przyszlosci-2026</id>
     <link href="https://www.parp.gov.pl/component/site/site/polski-produkt-przyszlosci" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Polish Agency for Enterprise Development (PARP) · Poland · deadline 2027-01-19. Competition promoting the most innovative products/technologies (TRL 6+ or first sale within 24 months) from Polish higher-education/science institutions, entrepreneurs, or both. Main prize PLN 200,000; applications 10 Nov 2026-19 Jan 2027.</summary>
   </entry>
   <entry>
     <title>Eurostars (EIS)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-eis-eurostars</id>
     <link href="https://eis.ee/en/services/eurostars/" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Estonian Business and Innovation Agency (EIS / Enterprise Estonia) · Estonia · deadline 2027-01-20. Funds Estonian partners in Eurostars/Eureka international product development projects. Maximum grant €500,000 with 40-60% self-financing. Globalstars Japan 2026 call deadline 20 Jan 2027; Eurostars 3 12th call opens Dec 2026. For SMEs and large enterprises with international partners.</summary>
   </entry>
   <entry>
     <title>Innovation Boost</title>
     <id>https://dulabx-company.github.io/grantscout/grants/intertradeireland-innovation-boost</id>
     <link href="https://intertradeireland.com/innovation/innovation-boost/funding-support" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>InterTradeIreland · Ireland · deadline rolling. Support for businesses across the island of Ireland: up to GBP 56,000/EUR 67,900 for 18-month new product/service projects or GBP 39,000/EUR 47,400 for 12-month process improvement. Funds an academic partner (100%) and 50% toward a project manager. Rolling - no fixed deadline on page.</summary>
   </entry>
   <entry>
     <title>QRDI Technology Development Grant (TDG)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/qrdi-technology-development-grant</id>
     <link href="https://innolight.qrdi.org.qa/opportunities/p/54" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Qatar Research, Development and Innovation Council · Qatar · deadline rolling. Co-funding for Qatari companies developing new products/processes/services. Up to QAR 10M per project over 3 years. Applicants must co-fund. Open to SMEs, MNCs, large local enterprises. Cycle closed; contact tdg@qrdi.org.qa for next cycle.</summary>
   </entry>
 </feed>

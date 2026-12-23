@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — generative-ai grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-22T08:42:30Z</updated>
+  <updated>2026-12-23T17:52:42Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-generative-ai.xml" rel="self" />
   <entry>
     <title>SDAIA GAIA Generative AI Accelerator</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sdaia-gaia-program</id>
     <link href="https://sdaia.gov.sa/en/Programs/GAIA" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Saudi Data and AI Authority (SDAIA) · Saudi Arabia · deadline rolling. 10-week generative-AI accelerator with SAR 150,000 in grants from NTDP. Supports early-stage startups building generative AI applications. Provides mentorship, technical resources, and access to SDAIA's AI ecosystem. Part of Saudi Arabia's Year of AI 2026 initiatives.</summary>
   </entry>
   <entry>
     <title>SDAIA Generative AI Accelerator</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sdaia-generative-ai-accelerator</id>
     <link href="https://sdaia.gov.sa/en/Investment/Pages/BusinessAccelerators.aspx" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Saudi Data &amp; AI Authority (SDAIA) · Saudi Arabia · deadline rolling. 10-week GenAI accelerator under SDAIA Business Accelerators, backed by NTDP. SDAIA/global mentors, advanced AI tech access, 150k SAR grants. 49 graduates. No equity.</summary>
   </entry>
 </feed>

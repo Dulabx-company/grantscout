@@ -2,62 +2,62 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — venture-capital grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-22T08:42:30Z</updated>
+  <updated>2026-12-23T17:52:42Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-venture-capital.xml" rel="self" />
   <entry>
     <title>INVEST – Zuschuss für Wagniskapital (venture capital grant for business angels)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/de-invest-wagniskapital</id>
     <link href="https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Bund/BAFA/invest-zuschuss-fuer-wagniskapital.html" />
-    <updated>2026-12-22T08:42:30Z</updated>
-    <summary>German Federal Ministry for Economic Affairs and Energy (BMWE) — INVEST via BAFA · Germany · deadline 2026-12-31. Acquisition grant for private business angels buying newly issued shares in young innovative companies (max 7 years old, small with a German branch): 15% of the issue price, max EUR 50,000 per investment and EUR 100,000 per investor overall; up to EUR 3 million per company per year subsidised, capped at EUR 450,000. Complete applications must reach BAFA by 31 December 2026.</summary>
+    <updated>2026-12-23T17:52:42Z</updated>
+    <summary>[urgent] German Federal Ministry for Economic Affairs and Energy (BMWE) — INVEST via BAFA · Germany · deadline 2026-12-31. Acquisition grant for private business angels buying newly issued shares in young innovative companies (max 7 years old, small with a German branch): 15% of the issue price, max EUR 50,000 per investment and EUR 100,000 per investor overall; up to EUR 3 million per company per year subsidised, capped at EUR 450,000. Complete applications must reach BAFA by 31 December 2026.</summary>
   </entry>
   <entry>
     <title>Early-stage research and development venture capital programme (GINOP Plusz 2.5.1-25)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/hu-ginop-plusz-251-25-early-stage-rd-vc</id>
     <link href="https://nkfih.gov.hu/english/szechenyi-plan-plus/early-stage-research-and-development-venture-capital-programme-ginop-plusz-251-25/call-for-applications" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>National Research, Development and Innovation Office (NKFIH), Széchenyi Plan Plus · Hungary · deadline rolling. Széchenyi Plan Plus venture-capital programme (HUF 18.12 billion) refinancing funds that invest in unlisted Hungarian SMEs at/above TRL 6 for innovation and market entry; selection of final beneficiaries begins after the state fund manager is appointed.</summary>
   </entry>
   <entry>
     <title>PNRR Digital Transition Fund - equity for digital start-ups via CDP Venture Capital</title>
     <id>https://dulabx-company.github.io/grantscout/grants/it-mimit-pnrr-digital-transition-fund</id>
     <link href="https://www.mimit.gov.it/index.php/it/pnrr/progetti-pnrr/pnrr-finanziamento-di-start-up" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Ministry of Enterprises and Made in Italy (MIMIT), managed by CDP Venture Capital SGR · Italy · deadline rolling. EUR 400M capital injection into Digital Transition Fund (DTF) managed by CDP Venture Capital SGR under PNRR M4C2 I3.2. Supports start-ups/SMEs in digital transition: AI, cloud, healthcare, Industry 4.0, cybersecurity, fintech, blockchain. DTF provides equity, quasi-equity, debt/quasi-debt directly or via fund-of-funds. Investment calls on MIMIT site (latest Jan 2025). DNSH compliance required.</summary>
   </entry>
   <entry>
     <title>QDB Partial Guarantee Investment Program</title>
     <id>https://dulabx-company.github.io/grantscout/grants/qdb-partial-guarantee-investment-program</id>
     <link href="https://www.qdb.qa/Financing-And-Funding/Equity-And-Investment/Partial-Guarantee-Program" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Qatar Development Bank · Qatar · deadline rolling. QDB partial guarantee for accredited investors and clubs in Qatar investing in Qatar-based tech SMEs. Max coverage QAR 1.825 million (USD 500,000) per round, up to 50% of the investment or 33% of the round, valid up to 3 years. Annual fee 1% of guaranteed amount.</summary>
   </entry>
   <entry>
     <title>Startup Qatar Investment Program</title>
     <id>https://dulabx-company.github.io/grantscout/grants/qdb-startup-qatar-investment-program</id>
     <link href="https://startupqatar.qa/en" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Qatar Development Bank (Invest Qatar) · Qatar · deadline rolling. Two-track investment programme for technology startups: START offers up to USD 1.1 million for companies launching in Qatar; GROW offers up to USD 5.5 million for established global startups expanding into Qatar. Released in tranches against milestones across 16 priority sectors. QDB reports QAR 138 million invested in 35+ companies as of 2025.</summary>
   </entry>
   <entry>
     <title>Startup Saudi</title>
     <id>https://dulabx-company.github.io/grantscout/grants/misa-startup-saudi</id>
     <link href="https://eservices.misa.gov.sa/en/startupSaudi" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Ministry of Investment (MISA) · Saudi Arabia · deadline rolling. National platform attracting global startups to establish/expand in KSA. Connects with VC, giga-projects, corporate innovation. Services: market studies, advisory, licensing, partnerships, matchmaking, financing access. Fast-track licensing. 3,900+ startups licensed in 7 years, 1,600+ in 2026. Contact: startup@misa.gov.sa.</summary>
   </entry>
   <entry>
     <title>Tax credit for certified incubators and accelerators investing in innovative start-ups</title>
     <id>https://dulabx-company.github.io/grantscout/grants/it-invitalia-credito-imposta-incubatori-acceleratori</id>
     <link href="https://www.invitalia.it/incentivi-e-strumenti/credito-dimposta-incubatori-e-acceleratori-certificati" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Invitalia (Ministry of Enterprises and Made in Italy) · Italy · deadline rolling. Tax credit of 8% on investments up to EUR 500,000 per tax period from 2025 for certified incubators and accelerators investing directly or indirectly in innovative start-ups, held at least three years. EUR 1.8 million per year. Applications by PEC from 30 Mar 2026, 10:00, until funds run out.</summary>
   </entry>
   <entry>
     <title>Technology-specific venture capital programme (GINOP Plusz 2.5.2-26)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/hu-ginop-plusz-252-26-tech-vc</id>
     <link href="https://nkfih.gov.hu/english/szechenyi-plan-plus/technology-specific-venture-capital-programme-ginop-plusz-252-26" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>National Research, Development and Innovation Office (NKFIH), Széchenyi Plan Plus · Hungary · deadline rolling. Széchenyi Plan Plus deep-tech venture-capital programme (HUF 55.12 billion; HUF 200 million-2,000 million equity per enterprise) for Hungarian SMEs aligned with S3/AI-strategy priorities at/above TRL 6; fund managers are selected under the call.</summary>
   </entry>
 </feed>

@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — micro-projects grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-22T08:42:30Z</updated>
+  <updated>2026-12-23T17:52:42Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-micro-projects.xml" rel="self" />
   <entry>
     <title>Oman Development Bank Masirah Freelance Project Finance</title>
     <id>https://dulabx-company.github.io/grantscout/grants/oman-development-bank-masirah-freelance</id>
     <link href="https://db.om/service/freelance-project-finance" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Oman Development Bank · Oman · deadline rolling. Masirah finance for holders of a freelance register from Oman's Ministry of Commerce, Industry and Investment Promotion: interest-free loans up to OMR 15,000 financing up to 90% of project cost for full-time freelancers, and with-interest loans up to OMR 15,000 at 3% financing 80% for part-time freelancers. Applicants aged 18+ with at least 3 months practising the activity.</summary>
   </entry>
   <entry>
     <title>Oman Development Bank Micro Projects Finance</title>
     <id>https://dulabx-company.github.io/grantscout/grants/oman-development-bank-micro-projects</id>
     <link href="https://db.om/service/financing-micro-projects" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Oman Development Bank · Oman · deadline rolling. Micro-project finance for home-based and small commercial projects: interest-free loans up to OMR 15,000 financing up to 90% of project cost for full-time self-employed owners, and with-interest loans up to OMR 15,000 at 3% financing 80% for part-time owners. Priority to craftspeople, professionals and productive families in development-priority sectors.</summary>
   </entry>
 </feed>

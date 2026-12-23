@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — digitisation grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-22T08:42:30Z</updated>
+  <updated>2026-12-23T17:52:42Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-digitisation.xml" rel="self" />
   <entry>
     <title>IDA Ireland Training Grant</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ida-ireland-training-grant</id>
     <link href="https://idaireland.com/doing-business-in-ireland/grants-supports/training-and-upskilling-grants" />
-    <updated>2026-12-22T08:42:30Z</updated>
-    <summary>IDA Ireland · Ireland · deadline 2026-12-31. Co-funds client company training plans up to 50% of eligible costs, maximum €3 million over 3 years. Focus areas: digitisation (AI, IoT, robotics, cloud, data), sustainability &amp; climate action, innovation management, organisational agility &amp; resilience. For existing employees of IDA Ireland client companies (minimum 250 staff or 10% of workforce trained). Apply via IDA Project Executive.</summary>
+    <updated>2026-12-23T17:52:42Z</updated>
+    <summary>[urgent] IDA Ireland · Ireland · deadline 2026-12-31. Co-funds client company training plans up to 50% of eligible costs, maximum €3 million over 3 years. Focus areas: digitisation (AI, IoT, robotics, cloud, data), sustainability &amp; climate action, innovation management, organisational agility &amp; resilience. For existing employees of IDA Ireland client companies (minimum 250 staff or 10% of workforce trained). Apply via IDA Project Executive.</summary>
   </entry>
   <entry>
     <title>Scale Up Platform</title>
     <id>https://dulabx-company.github.io/grantscout/grants/uae-scale-up-platform</id>
     <link href="https://www.moet.gov.ae/en/scale-up" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Ministry of Economy and Tourism UAE · UAE · deadline rolling. The Scale Up Platform is a one-stop online portal for small and medium-sized enterprises with high growth potential, focused on five pillars: digital transformation, global expansion, joint operation and support services, exports promotion and support, and funding. It provides access to debt and equity funding to accelerate business growth.</summary>
   </entry>
 </feed>

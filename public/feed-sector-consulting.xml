@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — consulting grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-22T08:42:30Z</updated>
+  <updated>2026-12-23T17:52:42Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-consulting.xml" rel="self" />
   <entry>
     <title>SME Bank Domestic Consulting Sector Financing Guarantee Product</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sme-bank-domestic-consulting-sector-financing-guarantee</id>
     <link href="https://smebank.gov.sa/en/services/products/domestic-consulting-sector-financing-guarantee-product" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Small and Medium Enterprises Bank (SME Bank) · Saudi Arabia · deadline rolling. Provides financing guarantees for SMEs operating in the domestic consulting non-profit sectors, facilitating access to financing of up to SAR 1,650 million, with support from SME Bank and the Local Content and Government Procurement Authority.</summary>
   </entry>
   <entry>
     <title>State aid for SMEs: investment, consulting, fairs, and cooperation</title>
     <id>https://dulabx-company.github.io/grantscout/grants/bg-state-aid-smes</id>
     <link href="https://www.mi.government.bg/en/general/pomoshti-za-msp/" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Ministry of Economy, Investments and Industry · Bulgaria · deadline rolling. State aid for SMEs under EU Regulation 651/2014: investment aid covering tangible and intangible assets plus two-year payroll for new jobs the investment creates; consulting services from external consultants up to 50%; fair participation (rental, design, attendance) up to 50%; and cooperation costs under European Territorial Cooperation up to 50%.</summary>
   </entry>
 </feed>

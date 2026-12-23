@@ -2,27 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — artificial-intelligence grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-22T08:42:30Z</updated>
+  <updated>2026-12-23T17:52:42Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-artificial-intelligence.xml" rel="self" />
   <entry>
     <title>INNOGLOBO AI - 6th call under the INNOGLOBO programme</title>
     <id>https://dulabx-company.github.io/grantscout/grants/pl-ncbr-innoglobo-ai-6-2026</id>
     <link href="https://www.gov.pl/web/ncbr/innoglobo-innoglobo-ai" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>National Centre for Research and Development (NCBR) · Poland · deadline 2027-02-12. PLN 25 million international call: Polish entities (research organisations, enterprises or groups) with at least one foreign R&amp;D partner, for industrial research and experimental development in AI (edge/data, biotech/medicine, cybersecurity, industry/robotics). Polish share PLN 300,000-2,000,000; applications to 12 Feb 2027.</summary>
   </entry>
   <entry>
     <title>Auf dem Weg zum AI Hub Austria 2026</title>
     <id>https://dulabx-company.github.io/grantscout/grants/at-ffg-ai-hub-austria-2026</id>
     <link href="https://www.ffg.at/ausschreibung/ai-hub-austria-2026" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>FFG — Austrian Research Promotion Agency · Austria · deadline 2027-04-01. Building the national AI ecosystem: EUR 10.3M total across innovation labs (AI Hub coordination, Trust in AI), flagship projects (Industrial AI, Hybrid AI), qualification networks and R&amp;D services. Submission window 12.11.2026-01.04.2027, 12:00.</summary>
   </entry>
   <entry>
     <title>Innovation Hub Wolooj - R&amp;D Programme</title>
     <id>https://dulabx-company.github.io/grantscout/grants/cbk-wolooj-innovation-hub</id>
     <link href="https://www.cbk.gov.kw/en/legislation-and-regulation/innovation-hub/overview" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Central Bank of Kuwait · Kuwait · deadline rolling. The CBK's Innovation Hub Wolooj drives innovation in AI, digitalization, information security, FinTech, and SupTech/RegTech, and accepts two types of requests: forward-looking R&amp;D research and testing of products/services ready for the banking sector. It provides resources and a testing environment for the innovation ecosystem. No application deadline is listed.</summary>
   </entry>
 </feed>

@@ -2,104 +2,97 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — digital grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-22T08:42:30Z</updated>
+  <updated>2026-12-23T17:52:42Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-digital.xml" rel="self" />
-  <entry>
-    <title>INNTERCONECTA STEP 2026 - cooperative company R&amp;D in STEP technologies</title>
-    <id>https://dulabx-company.github.io/grantscout/grants/es-cdti-innteconecta-step-2026</id>
-    <link href="https://www.cdti.es/ayudas/innterconecta-step-2026" />
-    <updated>2026-12-22T08:42:30Z</updated>
-    <summary>[critical] CDTI (Centro para el Desarrollo Tecnológico y la Innovación), Spain · Spain · deadline 2026-12-23. EUR 150M FEDER-cofinanced grants for cooperative R&amp;D led by Spanish company groups (2-6 firms, at least one SME) in STEP areas: digital, zero-emission industrial technologies and biotechnology; EUR 1-4M eligible budget, subsidies up to 65/75/80% for large/medium/small firms, EUR 10M+ reserved for women's-health projects. Open 17 Nov-23 Dec 2026; projects run 2027-2029.</summary>
-  </entry>
   <entry>
     <title>Voucher Cloud &amp; Cybersecurity - non-repayable grant for SMEs and professionals</title>
     <id>https://dulabx-company.github.io/grantscout/grants/it-invitalia-voucher-cloud-cybersecurity</id>
     <link href="https://www.invitalia.it/incentivi-e-strumenti/voucher-cloud-e-cybersecurity" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Invitalia (Ministry of Enterprises and Made in Italy) · Italy · deadline 2027-01-20. Non-repayable grant up to 50% eligible expenses (max EUR 20,000) for SMEs/self-employed buying cloud/cybersecurity solutions (hardware, software, IaaS, PaaS, SaaS, config/monitoring). Requires 30 Mbps connectivity. Budget EUR 150M (EUR 71M for Southern regions). Apply: compile from 2026-10-20, submit 2026-11-10 to 2027-01-20 via Invitalia platform.</summary>
   </entry>
   <entry>
     <title>EU support for Cyber Resilience Act investments (SECURE)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/be-vlaio-cra-secure-2027</id>
     <link href="https://www.vlaio.be/nl/nieuws/europese-steun-voor-investeringen-cyberveiligheid" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>VLAIO (Flemish government), via the EU Digital Europe programme SECURE project · Belgium · deadline 2027-01-29. Micro-enterprises and SMEs investing in cyber security in line with the Cyber Resilience Act (for example securing products with digital elements) can obtain EU support: a 50% subsidy of eligible project costs, max EUR 30,000 per project, from the Digital Europe SECURE budget of EUR 11.5 million. Projects last up to 180 days; call open until 29 January 2027.</summary>
   </entry>
   <entry>
     <title>BG16RFPR002-1.020: Complementary funding for Digital Europe Programme projects</title>
     <id>https://dulabx-company.github.io/grantscout/grants/bg-priidist-digital-europe-1020</id>
     <link href="https://eumis2020.government.bg/en/ab60ee0d/Procedure/Info/2a2c20e0-3fe1-4b04-a3a1-a1fae183e2f8" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Programme Research, Innovation and Digitalisation for Smart Transformation (PRIIDIST), Ministry of Innovation and Growth · Bulgaria · deadline 2027-06-14. Complementary national funding under PRIIDIST for Bulgarian research organisations and higher education institutions in approved Digital Europe Programme projects with concluded EC contracts. Next window opens 1 March 2027, deadline 14 June 2027.</summary>
   </entry>
   <entry>
     <title>France 2030 EcoIDEN — sustainable data centre and digital equipment call</title>
     <id>https://dulabx-company.github.io/grantscout/grants/fr-france2030-ecoiden-datacentres-2027</id>
     <link href="https://presse.economie.gouv.fr/france-2030-le-gouvernement-lance-un-appel-a-projets-pour-accelerer-developpement-dequipements-numertiques-et-de-centres-de-donnees-plus-durables/" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>France 2030 (DGE, CGDD, SGPI), operated by ADEME · France · deadline 2027-12-09. EcoIDEN call under France 2030 'Numérique écoresponsable' strategy, supporting scaling of solutions for data infrastructures (cooling, heat recovery) and circular economy of digital equipment (eco-design, repair, refurbishment). Open 20/07/2026; first call 29/10/2026, second 09/12/2027.</summary>
   </entry>
   <entry>
     <title>Innovation Agency — Digital Europe Programme Call for Proposals</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lt-inovacijuagentura-digital-europe</id>
     <link href="https://www.inovacijuagentura.lt/skaitmenines-europos-programa/kvietimai/" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Inovacijų agentūra (Innovation Agency) · Lithuania · deadline 2027-12-31. Open call under the EU Digital Europe Programme managed by the Lithuanian Innovation Agency. Supports high-tech projects, digital skills, AI, cybersecurity, HPC and semiconductors. Applications accepted until 31 Dec 2027. Co-funded by the EU and national budget.</summary>
   </entry>
   <entry>
     <title>Digital &amp; Beyond Ventures Platform</title>
     <id>https://dulabx-company.github.io/grantscout/grants/qdb-digital-beyond-ventures</id>
     <link href="https://www.qdb.qa/about/news/news/digital-and-beyond-ventures" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Qatar Development Bank (QDB) and Ooredoo · Qatar · deadline rolling. Joint investment platform from Digital &amp; Beyond incubator (2016, 35+ startups, QAR 4M). QDB manages fund/programmes; Ooredoo gives market access. Targets ~10 Qatar advanced-tech startups/year via hackathons, pre-accelerator, accelerator, early-stage investment. Focus: corporate-ready solutions, regional scaling. Signed Feb 2026 at Web Summit Qatar.</summary>
   </entry>
   <entry>
     <title>Digital Transformation - subsidised finance for SME digitalisation</title>
     <id>https://dulabx-company.github.io/grantscout/grants/it-invitalia-digital-transformation</id>
     <link href="https://www.invitalia.it/incentivi-e-strumenti/digital-transformation" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Invitalia (Ministry of Enterprises and Made in Italy) · Italy · deadline rolling. Subsidised loan (40% of eligible costs) plus direct grant (10%) for micro, small and medium enterprises implementing process or organisational innovation projects using Industry 4.0 enabling technologies. Total aid intensity 50%. Open since 2020-12-15; applications via dedicated Invitalia portal.</summary>
   </entry>
   <entry>
     <title>NTDP Tamkeen Product</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ntdp-tamkeen-product</id>
     <link href="https://ntdp.mcit.gov.sa/tamkeen" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>National Technology Development Program (NTDP) / MCIT · Saudi Arabia · deadline rolling. NTDP's Tamkeen product provides support for technology adoption by startups and SMEs. Offers subsidised access to digital tools, cloud services, and technology platforms. Part of NTDP's mandate to accelerate digital transformation in the Kingdom. Currently the main open product on the NTDP portal per 2026-10 check.</summary>
   </entry>
   <entry>
     <title>Nuova Sabatini - financing for capital assets</title>
     <id>https://dulabx-company.github.io/grantscout/grants/it-mimit-nuova-sabatini</id>
     <link href="https://www.mimit.gov.it/en/single-digital-market/funding-a-business-access-to-finance" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Ministry of Enterprises and Made in Italy (MIMIT), managed with Invitalia · Italy · deadline rolling. MIMIT scheme facilitating access to credit for micro, small and medium enterprises, supporting investment in the purchase or leasing of machinery, equipment, plant, capital assets and software or digital technology. Managed by MIMIT with technical support from Invitalia; applications follow the instructions on the official application pages. Page updated 24 April 2026.</summary>
   </entry>
   <entry>
     <title>PNRR Digital Transition Fund - equity for digital start-ups via CDP Venture Capital</title>
     <id>https://dulabx-company.github.io/grantscout/grants/it-mimit-pnrr-digital-transition-fund</id>
     <link href="https://www.mimit.gov.it/index.php/it/pnrr/progetti-pnrr/pnrr-finanziamento-di-start-up" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Ministry of Enterprises and Made in Italy (MIMIT), managed by CDP Venture Capital SGR · Italy · deadline rolling. EUR 400M capital injection into Digital Transition Fund (DTF) managed by CDP Venture Capital SGR under PNRR M4C2 I3.2. Supports start-ups/SMEs in digital transition: AI, cloud, healthcare, Industry 4.0, cybersecurity, fintech, blockchain. DTF provides equity, quasi-equity, debt/quasi-debt directly or via fund-of-funds. Investment calls on MIMIT site (latest Jan 2025). DNSH compliance required.</summary>
   </entry>
   <entry>
     <title>RTE grant for software implementation and integration (EIS)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-eis-rte-software-grant</id>
     <link href="https://eis.ee/en/services/rte-software/" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Estonian Business and Innovation Agency (EIS / Enterprise Estonia) · Estonia · deadline rolling. Open grant of EUR 2,000-5,000 (50% self-financing) for implementing new business software or linking existing systems, including a mandatory digital consultant. Applications can be lodged on an ongoing basis while the status is Open.</summary>
   </entry>
   <entry>
     <title>Smart&amp;Start Italia - interest-free finance for innovative start-ups</title>
     <id>https://dulabx-company.github.io/grantscout/grants/it-invitalia-smartstart</id>
     <link href="https://www.invitalia.it/en/incentives-and-tools/smartstart-italia" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Invitalia (Ministry of Enterprises and Made in Italy) · Italy · deadline rolling. Interest-free finance of 80% of eligible expenses for business plans of EUR 100,000 to EUR 1,500,000, rising to 90% if the start-up is entirely women and/or under-36 or includes a PhD engaged abroad; extra 30% non-repayable grant for Central-South Italy. For innovative start-ups under 60 months old, founding teams and foreign companies setting up an office in Italy.</summary>
   </entry>
   <entry>
     <title>aws Digitalisierung</title>
     <id>https://dulabx-company.github.io/grantscout/grants/at-aws-digitalisierung</id>
     <link href="https://www.aws.at/aws-digitalisierung/" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Austria Wirtschaftsservice (aws) · Austria · deadline rolling. Non-repayable support for digitalization of products/services, processes and e-commerce, for companies (SMEs and large companies) based in Austria. Applications before project start, first come, first served (AI is by Call); project duration up to 2 years (AI up to 12 months); funding volume depends on specific conditions.</summary>
   </entry>
 </feed>

@@ -2,34 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — supply-chain grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-22T08:42:30Z</updated>
+  <updated>2026-12-23T17:52:42Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-supply-chain.xml" rel="self" />
   <entry>
     <title>NRP 87: Deglobalisation and Supply Chain Resilience</title>
     <id>https://dulabx-company.github.io/grantscout/grants/snf-nrp-87-deglobalisation-2027</id>
     <link href="https://www.snf.ch/en/LbfnAehHoqG4Ec4e/news/new-call-for-proposals-nrp-87-deglobalisation-and-resilience" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Swiss National Science Foundation (SNSF) · Switzerland · deadline 2027-01-19. SNSF National Research Programme NRP 87 Deglobalisation and Supply Chain Resilience, launched on a Federal Council mandate: how deglobalisation and supply-chain disruptions reshape constraints and policy choices facing Switzerland. Expression of interest (mandatory) by 24 November 2026, 17:00; full proposals by 19 January 2027, 17:00 Swiss local time.</summary>
   </entry>
   <entry>
     <title>SIDF Supply Chain Financing</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sidf-supply-chain-financing</id>
     <link href="https://www.sidf.gov.sa/en/FinancialSolutions/Incentive-Programs/Supply-Chain-Financing" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Saudi Industrial Development Fund (SIDF) · Saudi Arabia · deadline rolling. Short-term financing designed to facilitate early invoice payments, supporting working capital requirements and improving cash flow management for approved local industrial suppliers of certain large buyers in the Kingdom.</summary>
   </entry>
   <entry>
     <title>SIDF Tawteen Programme — Supply Chain Localization Financing</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sidf-tawteen</id>
     <link href="https://www.sidf.gov.sa/en/FinancialSolutions/Incentive-Programs/Tawteen" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Saudi Industrial Development Fund (SIDF) · Saudi Arabia · deadline rolling. Preferential financing for SMEs that supply major Saudi partner companies (Aramco/IKTVA, SABIC/Nusaned, Ma'aden, STC/Rawafed, SEC/Bena). Replaces imported products with locally manufactured alternatives. Repayment period of no less than 7 years; grace period up to 24 months. Fast-track assessment for projects with a purchase agreement from a partner entity. Source: SIDF Tawteen programme page.</summary>
   </entry>
   <entry>
     <title>Saudi EXIM Bank Jusoor Initiative (Bridges Initiative)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/saudi-exim-jusoor-initiative</id>
     <link href="https://saudiexim.gov.sa/en/FinServices/Pages/Jusoor.aspx" />
-    <updated>2026-12-22T08:42:30Z</updated>
+    <updated>2026-12-23T17:52:42Z</updated>
     <summary>Saudi Export-Import Bank (Saudi EXIM Bank) · Saudi Arabia · deadline rolling. Strategic initiative for manufacturers to access global supply chain financing via trade credit insurance. Reinsurance with 70+ countries' ECAs/insurers. Manufacturer submits form to Saudi EXIM; supplier's ECA insures; Saudi EXIM reinsures. Covers raw materials, equipment, capital goods for strategic industries (mining, automotive, aviation, renewables). All sectors except crude oil.</summary>
   </entry>
 </feed>
