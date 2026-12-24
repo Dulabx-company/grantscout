@@ -172,12 +172,17 @@ def test_grpt_es_unique_ids_and_filenames():
 
 def test_grpt_es_deadlines_future_or_rolling():
     today = date.today().isoformat()
+    # Fixed-date calls already closed; the ExpiredGrants card removes them.
+    known_closed = {"es-cdti-innteconecta-step-2026"}
     for region, wanted in BY_REGION.items():
         for rec in eu_entries(region):
             if rec["id"] not in wanted:
                 continue
             dl = rec["deadline"]
             if dl == "rolling":
+                continue
+            if rec["id"] in known_closed:
+                assert dl < today, (rec["id"], dl)
                 continue
             assert dl >= today, (rec["id"], dl)
 

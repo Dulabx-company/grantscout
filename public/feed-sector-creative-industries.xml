@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — creative-industries grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T20:15:53Z</updated>
+  <updated>2026-12-24T01:20:35Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-creative-industries.xml" rel="self" />
   <entry>
     <title>Filming of Foreign Films in Latvia (LIAA)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lv-liaa-filming-foreign-films</id>
     <link href="https://liaa.business.gov.lv/en/support-opportunities/filming-foreign-films-latvia" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Investment and Development Agency of Latvia (LIAA) · Latvia · deadline 2027-01-11. Round 5 of the 2025-2027 state co-financing programme for foreign films: applications run from 25 November 2026 to 11 January 2027. The implementer (a legal person registered in Latvia) gets up to 30% of eligible costs; minimum project cost is EUR 711,436 for feature/animation films and EUR 142,287 for documentaries. Aid under Regulation 651/2014 or de minimis Regulation 2023/2831.</summary>
   </entry>
   <entry>
     <title>R&amp;D Funding Call for Creative Industries</title>
     <id>https://dulabx-company.github.io/grantscout/grants/fi-business-finland-creative-industries-rd-2026</id>
     <link href="https://www.businessfinland.fi/en/services/funding/calls/2026/rd-funding-call-for-creative-industries-and-companies-that-utilize-creative-know-how/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Business Finland · Finland · deadline 2027-03-01. Business Finland R&amp;D funding call for creative industries and companies that utilise creative know-how, allocating EUR 9 million to accelerate growth and renewal of Finland's creative economy through research and development. The call runs 30 November 2026 to 1 March 2027.</summary>
   </entry>
   <entry>
     <title>CODE Nine66 Game Development Program</title>
     <id>https://dulabx-company.github.io/grantscout/grants/mcit-code-nine66</id>
     <link href="https://mcit.gov.sa/en/code" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Center of Digital Entrepreneurship (CODE) / Ministry of Communications and Information Technology (MCIT) · Saudi Arabia · deadline rolling. Game development programme combining Game Jams with project incubation. Empowers developers, artists, designers to create commercial video games and establish game studios. Part of CODE's hub with coworking, business services, incubation, acceleration.</summary>
   </entry>
   <entry>
     <title>Cultura Cresce - grants and zero-interest finance for cultural and creative firms in Southern Italy</title>
     <id>https://dulabx-company.github.io/grantscout/grants/it-invitalia-cultura-cresce</id>
     <link href="https://www.invitalia.it/incentivi-e-strumenti/cultura-cresce" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Invitalia (Ministry of Culture) · Italy · deadline rolling. Active since 10 Dec 2025 for cultural and creative firms in Basilicata, Calabria, Campania, Molise, Puglia, Sardinia and Sicily: a mix of non-repayable grant and zero-interest finance plus tutoring. Open to firms over five years old, firms to be set up or under five years old, and social enterprises and third-sector bodies at least two years old.</summary>
   </entry>
   <entry>
     <title>Grant for implementing a development plan for creative entrepreneurs (EIS)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-eis-creative-entrepreneurs-development-plan-grant</id>
     <link href="https://eis.ee/en/services/grant-for-the-implementation-of-a-development-plan-for-creative-entrepreneurs/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Estonian Business and Innovation Agency (EIS / Enterprise Estonia) · Estonia · deadline rolling. Ongoing support for SMEs in creative entrepreneurship or related sectors in Estonia (architecture, audiovisual, design, publishing, music, advertising and others). Maximum grant EUR 100,000 with at least 30% self-financing; covers personnel, product/service/technology development and sales and marketing activities.</summary>
   </entry>
 </feed>

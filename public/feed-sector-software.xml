@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — software grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T20:15:53Z</updated>
+  <updated>2026-12-24T01:20:35Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-software.xml" rel="self" />
   <entry>
     <title>QDB Technology and Digitalization Solution Financing</title>
     <id>https://dulabx-company.github.io/grantscout/grants/qdb-technology-digitalization-financing</id>
     <link href="https://www.qdb.qa/financing-and-funding/direct-financing/technology-financing" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Qatar Development Bank · Qatar · deadline rolling. Financing for Qatar-based SMEs acquiring technology solutions (hardware, software or data) to digitize operations or upgrade machinery. Up to 85% of total project cost, preferential pricing starting from 0% in year 1, and a tenor of up to 15 years including up to 3 years grace. Eligibility follows a digital readiness assessment.</summary>
   </entry>
   <entry>
     <title>RTE grant for software implementation and integration (EIS)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-eis-rte-software-grant</id>
     <link href="https://eis.ee/en/services/rte-software/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Estonian Business and Innovation Agency (EIS / Enterprise Estonia) · Estonia · deadline rolling. Open grant of EUR 2,000-5,000 (50% self-financing) for implementing new business software or linking existing systems, including a mandatory digital consultant. Applications can be lodged on an ongoing basis while the status is Open.</summary>
   </entry>
 </feed>

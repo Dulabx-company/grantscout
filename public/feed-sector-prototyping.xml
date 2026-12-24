@@ -2,27 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — prototyping grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T20:15:53Z</updated>
+  <updated>2026-12-24T01:20:35Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-prototyping.xml" rel="self" />
   <entry>
     <title>Increasing energy efficiency of AI systems strand one</title>
     <id>https://dulabx-company.github.io/grantscout/grants/innovate-uk-increasing-energy-efficiency-of-ai-systems-strand-one</id>
     <link href="https://www.ukri.org/opportunity/increasing-energy-efficiency-of-ai-systems-strand-one/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Innovate UK · EU · deadline 2027-01-20. Open to startups, spin-outs, universities and UK registered SMEs, from a £32 million fund. Project grant requests must be between £100,000 and £500,000 for phase one feasibility studies in financial year 2027 and 2028, with progression to phase two prototyping up to £3 million. Deadline 20 January 2027.</summary>
   </entry>
   <entry>
     <title>Development grant (EIS)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-eis-development-grant</id>
     <link href="https://eis.ee/en/services/development-grant/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Estonian Business and Innovation Agency (EIS / Enterprise Estonia) · Estonia · deadline rolling. Rolling support for SMEs in the Estonian Business Register to create innovative products, services or technologies with research institutions, testing labs or IP experts. Covers up to 70% of eligible costs, max EUR 35,000, 30% self-financing, applicable up to twice. Includes prototyping, testing, feasibility studies, patent protection and certification.</summary>
   </entry>
   <entry>
     <title>Innovation grant (EIS)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-eis-innovation-grant</id>
     <link href="https://eis.ee/en/services/innovatsion-grant/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Estonian Business and Innovation Agency (EIS / Enterprise Estonia) · Estonia · deadline rolling. Open voucher for SMEs in the Estonian Business Register to buy development services from research institutions, test labs or IP experts. Covers up to 80% of eligible costs, max EUR 7,500, 20% self-financing; can be applied for up to twice.</summary>
   </entry>
 </feed>

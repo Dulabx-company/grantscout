@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — scale-up grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T20:15:53Z</updated>
+  <updated>2026-12-24T01:20:35Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-scale-up.xml" rel="self" />
   <entry>
     <title>VLAIO Schaalklaar 2027 — scale-up readiness grant up to EUR 350,000</title>
     <id>https://dulabx-company.github.io/grantscout/grants/be-vlaio-schaalklaar-2027</id>
     <link href="https://www.vlaio.be/nl/subsidies-financiering/schaalklaar" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Agentschap Innoveren &amp; Ondernemen (VLAIO), Flanders · EU · deadline 2027-04-23. Annual call for innovative companies aged 1 to 5 years based in the Flemish Region with ambition to scale up: max EUR 350,000 over max 3 years to become scale-ready (not to fund the scale-up phase itself), budgeted cost at least EUR 500,000, 15 best projects supported. 2027: pre-register 11-29 Jan 2027, submit 22 Mar to 23 Apr 2027, jury talks in May, decision July 2027.</summary>
   </entry>
   <entry>
     <title>TechEU — Accelerating Innovation Across Europe</title>
     <id>https://dulabx-company.github.io/grantscout/grants/eib-techeu-platform</id>
     <link href="https://www.eib.org/en/projects/topics/innovation-digital-and-human-capital/techeu/index" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>European Investment Bank Group (EIB) · EU · deadline rolling. EIB Group platform providing blended finance (grant + loan + equity) for deep-tech scale-ups across Europe. Rolling applications; supports ventures from prototype to market.</summary>
   </entry>
 </feed>

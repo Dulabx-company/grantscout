@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — prototype grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T20:15:53Z</updated>
+  <updated>2026-12-24T01:20:35Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-prototype.xml" rel="self" />
   <entry>
     <title>Innoviris R&amp;D Booster — Brussels funding from idea to market launch</title>
     <id>https://dulabx-company.github.io/grantscout/grants/be-innoviris-rd-booster</id>
     <link href="https://www.innoviris.brussels/program/rd-booster" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Innoviris, Brussels-Capital Region · Belgium · deadline rolling. Innoviris R&amp;D Booster covers the whole innovation journey for Brussels companies: industrial research, validation to a proof of concept, and experimental development to a prototype tested in a real environment. Finances 25% to 80% of costs; applications can be submitted at any time of the year.</summary>
   </entry>
   <entry>
     <title>VLAIO Development Project (Ontwikkelingsproject) for Flanders companies</title>
     <id>https://dulabx-company.github.io/grantscout/grants/be-vlaio-ontwikkelingsproject</id>
     <link href="https://www.vlaio.be/nl/subsidies-financiering/ontwikkelingsproject" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Agentschap Innoveren &amp; Ondernemen (VLAIO), Flanders · EU · deadline rolling. Support for companies developing a new technology, improved process or service, prototype or pilot phase where new knowledge must still be acquired. 25 to 50% of the project, minimum EUR 25,000 and maximum EUR 3 million, for costs related to a development project, filed digitally with business case and project plan.</summary>
   </entry>
 </feed>

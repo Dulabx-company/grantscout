@@ -2,48 +2,48 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — applied-research grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T20:15:53Z</updated>
+  <updated>2026-12-24T01:20:35Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-applied-research.xml" rel="self" />
   <entry>
     <title>TA CR SIGMA DC2 19th call: early-career researchers in applied research</title>
     <id>https://dulabx-company.github.io/grantscout/grants/cz-tacr-sigma-dc2-19</id>
     <link href="https://tacr.gov.cz/program-sigma-vyhlaseni-19-verejne-souteze-dilci-cil-2-zacinajici-vyzkumnici-vyzkumnice/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Technology Agency of the Czech Republic (TA CR) · Czechia · deadline 2027-01-20. TA CR's 19th SIGMA Sub-objective 2 call supports collaboration between early-career researchers and the applied research sector, including equal opportunities in applied research projects. Proposals via SISTA from 3 December 2026 until 20 January 2027 (16:29:59); project duration 12-36 months starting July-September 2027.</summary>
   </entry>
   <entry>
     <title>TA CR SIGMA DC1 20th call: Research to Business (Z vyzkumu do byznysu)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/cz-tacr-sigma-dc1-20</id>
     <link href="https://tacr.gov.cz/program-sigma-vyhlaseni-20-verejne-souteze-dilci-cil-1-z-vyzkumu-do-byznysu/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Technology Agency of the Czech Republic (TA CR) · Czechia · deadline 2027-01-27. TA CR's 20th SIGMA Sub-objective 1 call (Research to Business) supports small and medium-sized enterprises building on research results from research organisations, pointing projects toward EIC Accelerator readiness. Proposals via SISTA from 3 December 2026 until 27 January 2027 (16:29:59); results by 30 June 2027.</summary>
   </entry>
   <entry>
     <title>TA CR Clean Energy Transition Partnership joint call 2026</title>
     <id>https://dulabx-company.github.io/grantscout/grants/cz-tacr-cet-call-2026</id>
     <link href="https://tacr.gov.cz/en/clean-energy-transition-cet/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Technology Agency of the Czech Republic (TA CR) · Czechia · deadline 2027-03-11. CETPartnership joint call 2026 for clean energy transition research by consortia from at least three participating countries. TA CR indicative budget EUR 1,200,000, up to EUR 250,000 per project at up to 80% intensity for research organisations and enterprises; full proposals by 11 March 2027.</summary>
   </entry>
   <entry>
     <title>TA CR Water4All joint call 2026 on sustainable water management</title>
     <id>https://dulabx-company.github.io/grantscout/grants/cz-tacr-water4all-call-2026</id>
     <link href="https://tacr.gov.cz/en/water4all/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Technology Agency of the Czech Republic (TA CR) · Czechia · deadline 2027-04-06. Water4All Call 2026 Sustainable Water Management funds transnational projects on circular feedstocks and value chains, water resource efficiency and optimised water use. TA CR budget EUR 500,000, up to EUR 160,000 per project at up to 80% intensity; full proposals by 6 April 2027.</summary>
   </entry>
   <entry>
     <title>TA CR Biodiversity Partnership joint call 2026 (BiodivFuture)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/cz-tacr-biodiversity-call-2026</id>
     <link href="https://tacr.gov.cz/en/biodiversity-partnership/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Technology Agency of the Czech Republic (TA CR) · Czechia · deadline 2027-04-16. Biodiversa+ Call 2026 BiodivFuture funds transnational research on novel ecosystems and nature restoration. TA CR indicative budget EUR 1,000,000, up to EUR 170,000 per project at 80% intensity for research organisations, enterprises and state organisational units; full proposals by 16 April 2027.</summary>
   </entry>
   <entry>
     <title>Applied Research Programme (EIS)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-eis-applied-research-programme</id>
     <link href="https://eis.ee/toetused/rakendusuuringute-programm/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Estonian Business and Innovation Agency (EIS / Enterprise Estonia) · Estonia · deadline rolling. Funds applied research (TRL 3-5) and experimental product development (TRL 6-7) up to €2,000,000. Support rate 25-80% depending on company size and cooperation. 11th round closed; 12th round opens 2027. Mandatory pre-consultation ongoing. Focus areas: digital solutions, health tech, local resources, smart energy. For all Estonia-registered companies not in difficulty.</summary>
   </entry>
 </feed>

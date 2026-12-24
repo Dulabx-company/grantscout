@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — ecosystem grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T20:15:53Z</updated>
+  <updated>2026-12-24T01:20:35Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-ecosystem.xml" rel="self" />
   <entry>
     <title>Elevate Greece National Startup Registry — official accreditation and partner benefits</title>
     <id>https://dulabx-company.github.io/grantscout/grants/gr-elevate-greece-registry</id>
     <link href="https://elevategreece.gov.gr/benefits/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>General Secretariat for Research and Innovation (GSRI), Elevate Greece · Greece · deadline rolling. Elevate Greece is the Greek Government initiative and official platform for the Greek startup ecosystem. Registered startups gain international visibility, networking, updates, job openings and access to state support measures and Official Partner benefits such as awards, incubation programmes, low-interest loans and consulting, assessed case-by-case under the relevant calls.</summary>
   </entry>
   <entry>
     <title>Startup Saudi</title>
     <id>https://dulabx-company.github.io/grantscout/grants/misa-startup-saudi</id>
     <link href="https://eservices.misa.gov.sa/en/startupSaudi" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Ministry of Investment (MISA) · Saudi Arabia · deadline rolling. National platform attracting global startups to establish/expand in KSA. Connects with VC, giga-projects, corporate innovation. Services: market studies, advisory, licensing, partnerships, matchmaking, financing access. Fast-track licensing. 3,900+ startups licensed in 7 years, 1,600+ in 2026. Contact: startup@misa.gov.sa.</summary>
   </entry>
 </feed>
