@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — spin-offs grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-24T01:20:35Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-spin-offs.xml" rel="self" />
+  <entry>
+    <title>Support for new innovative enterprises in Crete — Innovate in Crete (ESPA Crete)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/gr-crete-innovate-startup-support</id>
+    <link href="https://www.pepkritis.gr/prosklisi/crete_1-1-2-1-%ce%b4%cf%81%ce%ac%cf%83%ce%b7-1-1-2-1-%cf%85%cf%80%ce%bf%cf%83%cf%84%ce%ae%cf%81%ce%b9%ce%be%ce%b7-%ce%bd%ce%ad%cf%89%ce%bd-%ce%ba%ce%b1%ce%b9%ce%bd%ce%bf%cf%84/" />
+    <updated>2026-12-24T01:20:35Z</updated>
+    <summary>[urgent] Region of Crete, ESPA Programme Crete 2021-2027 · Greece · deadline 2026-12-29. ESPA Crete action (EUR 2.5m public, 75% intensity) for new or founding very small/small innovative enterprises and startups/spin-offs in Crete; eligible budgets EUR 30k-150k. Applications via OPSKE 29/09/2026 to 29/12/2026 15:00.</summary>
+  </entry>
+  <entry>
+    <title>Financial aid for the creation of spin-offs from public research - Ministry of the Economy</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/lu-meco-spin-off-aid</id>
+    <link href="https://luxinnovation.lu/fund/rdi-law/creation-spin-offs" />
+    <updated>2026-12-24T01:20:35Z</updated>
+    <summary>Ministry of the Economy · Luxembourg · deadline rolling. Ministry of the Economy aid for spin-offs from Luxembourg public research organisations: up to 80% of eligible operating costs over max 18 months before first fundraising, capped at EUR 200,000. Requires EUR 15,000 paid-up capital, SA/SARL, technology licence from public research, and 20% private financing.</summary>
+  </entry>
+</feed>

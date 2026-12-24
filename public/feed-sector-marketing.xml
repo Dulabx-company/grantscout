@@ -2,27 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — marketing grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T20:15:53Z</updated>
+  <updated>2026-12-24T01:20:35Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-marketing.xml" rel="self" />
   <entry>
     <title>International conference grant (EIS)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-eis-international-conference-grant</id>
     <link href="https://eis.ee/en/services/international_conference_grant/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Estonian Business and Innovation Agency (EIS / Enterprise Estonia) · Estonia · deadline 2027-02-08. Supports organising international conferences in Estonia with marketing in foreign markets. Maximum grant €30,000 with 30% self-financing. Total 2027 round budget €400,000. Application round 4 Jan – 8 Feb 2027. For conferences with ≥200 foreign participants (Tallinn) or ≥100 (elsewhere), lasting ≥2 days, marketed in ≥2 foreign markets. Applicant must be Estonia-registered legal entity.</summary>
   </entry>
   <entry>
     <title>BG14MFPR001-2.018: Market offering for fishery and aquaculture products</title>
     <id>https://dulabx-company.github.io/grantscout/grants/bg-pmdra-market-offering-2018</id>
     <link href="https://eumis2020.government.bg/en/50b2ad40/Procedure/Info/d162fd44-1f1d-4d82-81b8-8e2dd4420963" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Maritime, Fisheries and Aquaculture Programme for Bulgaria (PMDRA) · Bulgaria · deadline 2027-03-10. PMDRA activity 2.2.2 Marketing: promote marketing, quality and added value of fishery and aquaculture products and raise public awareness in the sector. Applications open via EUMIS until 10 March 2027.</summary>
   </entry>
   <entry>
     <title>Export support for large companies and the public sector (LIAA)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lv-liaa-export-support-large-companies</id>
     <link href="https://liaa.business.gov.lv/en/support-opportunities/export-support-large-companies-and-public-sector" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Investment and Development Agency of Latvia (LIAA) · Latvia · deadline rolling. Support for individual export promotion activities: international exhibitions, conferences, matchmaking, advertising campaigns, market research, foreign industry experts and telemarketing. Up to EUR 40,000 per year, 60% (de minimis) or 85%. Large companies, state and municipal companies, municipalities, special economic zones, port authorities and scientific institutions; 2026 pool EUR 1,000,000.</summary>
   </entry>
 </feed>

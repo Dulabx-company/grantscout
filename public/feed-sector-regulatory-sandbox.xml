@@ -2,27 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — regulatory-sandbox grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T20:15:53Z</updated>
+  <updated>2026-12-24T01:20:35Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-regulatory-sandbox.xml" rel="self" />
   <entry>
     <title>CMA FinTech Lab — FinTech ExPermit</title>
     <id>https://dulabx-company.github.io/grantscout/grants/cma-fintech-lab</id>
     <link href="https://cma.gov.sa/en/Market/Fintech/Pages/Default.aspx" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Capital Market Authority · Saudi Arabia · deadline rolling. The Capital Market Authority operates a regulatory sandbox (FinTech Lab) under the FinTech Experimental Permit (ExPermit). Fintech firms can test innovative securities-related products and services for up to two years under defined parameters and CMA supervision. Applications are reviewed continuously; submit via the FinTech Lab application form to fintech.expermit@cma.gov.sa.</summary>
   </entry>
   <entry>
     <title>Innovation Hub Wolooj - Regulatory Sandbox</title>
     <id>https://dulabx-company.github.io/grantscout/grants/cbk-wolooj-regulatory-sandbox</id>
     <link href="https://www.cbk.gov.kw/en/legislation-and-regulation/innovation-hub/apply" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Central Bank of Kuwait · Kuwait · deadline rolling. Wolooj regulatory sandbox where startups and fintech firms test new technologies, products, and services under CBK supervision. Cohort themes: cybersecurity and data privacy, regulatory compliance, sustainable finance, open banking, and AI in finance. Stages: pre-application, application, guidance, pilot, graduation. Access limited to products under CBK jurisdiction.</summary>
   </entry>
   <entry>
     <title>Special regulatory environment – sandbox (LIAA)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lv-liaa-special-regulatory-environment</id>
     <link href="https://liaa.business.gov.lv/en/support-opportunities/special-regulatory-environment" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Investment and Development Agency of Latvia (LIAA) · Latvia · deadline rolling. LIAA accepts applications from 21 August 2026 for a special regulatory environment (sandbox) where, for a limited time and in a specific area, rules that differ from the norm are applied, so companies and research institutions can safely test new products, technologies or services and verify market readiness. Support is non-financial; sandbox work is at the applicant's expense.</summary>
   </entry>
 </feed>

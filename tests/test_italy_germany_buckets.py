@@ -64,6 +64,8 @@ DE_IDS = {
 KNOWN_CLOSED = {
     "it-invitalia-brevetti-plus-2026",
     "it-mimit-investimenti-sostenibili-4-0-2026",
+    # Closed 2026-12-21 as of 2026-12-24; the ExpiredGrants card removes it.
+    "it-invitalia-sviluppo-competenze-specialistiche-pmi",
 }
 
 

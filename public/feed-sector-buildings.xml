@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — buildings grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T20:15:53Z</updated>
+  <updated>2026-12-24T01:20:35Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-buildings.xml" rel="self" />
   <entry>
     <title>SME and water-utility energy-efficiency loan (KEHOP Plusz-4.1.6-25)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/hu-kehop-plusz-416-25-sme-energy-efficiency-loan</id>
     <link href="https://mfb.hu/backend/documents/MFB_KEHOP_416_25_termeklap_202512.pdf" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Hungarian Development Bank (MFB) · Hungary · deadline 2027-05-31. Interest-free (0%) loan for micro/small/medium enterprises and water utilities outside Budapest (HUF 10-500m, at least 10% own funds, min. 30% primary-energy saving) for building or process energy-efficiency upgrades. MFB sheet: applications 02/02/2026 to 31/05/2027 via MFB Pont Plusz.</summary>
   </entry>
   <entry>
     <title>ISDE: Investment Subsidy for Sustainable Energy and Energy Saving</title>
     <id>https://dulabx-company.github.io/grantscout/grants/nl-rvo-isde-energy-saving-investment-2026</id>
     <link href="https://www.rvo.nl/subsidies-financiering/isde" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>RVO.nl (Netherlands Enterprise Agency) · Netherlands · deadline 2030-12-31. ISDE is the investment subsidy for homeowners and business users for energy-saving and sustainable measures in a home or business building, such as heat pumps and solar boilers. In 2026 EUR 500 million is available, plus EUR 5 million extra for small wind turbines for business users.</summary>
   </entry>
 </feed>

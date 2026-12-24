@@ -2,34 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — fellowships grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T20:15:53Z</updated>
+  <updated>2026-12-24T01:20:35Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-fellowships.xml" rel="self" />
   <entry>
     <title>KAUST Global Fellowship Program (KGFP)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/kaust-kgfp</id>
     <link href="https://kgfp.kaust.edu.sa/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>King Abdullah University of Science and Technology (KAUST) · Saudi Arabia · deadline 2027-01-15. Merit-based fellowship for early-career (postdoctoral) researchers at KAUST with up to USD 40,000 per year in research grant funding. Call 2027 two-stage process: Stage 2 full proposals (by invitation) open 15 November to 15 January. Published deadline 15 January 2027.</summary>
   </entry>
   <entry>
     <title>JSPS Postdoctoral Fellowship for Research in Japan 2027 (ETAG)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-etag-jsps-postdoc-japan-2027</id>
     <link href="https://etag.ee/en/event/2027-call-deadline-for-the-jsps-postdoctoral-fellowship-for-research-in-japan/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Estonian Research Council (ETAG), Japan Society for the Promotion of Science (JSPS) · Estonia · deadline 2027-03-01. Annual postdoctoral fellowships for research in Japan, run jointly by ETAG and the Japan Society for the Promotion of Science (JSPS) since 2002, promoting international cooperation and mutual understanding through research in Japan. The 2027 call deadline is 01/03/2027.</summary>
   </entry>
   <entry>
     <title>BNSF-1.028: Petar Beron and SIE 2026 fellowships (Science and Innovation with Europe)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/bg-bnsf-petar-beron-2026</id>
     <link href="https://eumis2020.government.bg/en/4b47590d/ProcedureNims/Info/ec0ef43d-3857-4b37-9248-df44bbc89c37" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Bulgarian National Science Fund (BNSF), National Science Programme Petar Beron · Bulgaria · deadline 2027-03-31. Fellowships to attract and reintegrate promising researchers into Bulgarian universities and research organisations, across eight areas (chemistry, social/humanities, economics, information science and engineering, environment/geosciences, life sciences, mathematics, physics). Single beneficiary in Bulgaria; via UMIS by 17:30 on 31/03/2027.</summary>
   </entry>
   <entry>
     <title>FCT Research Scholarships (Bolsas de Investigação)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/pt-fct-bolsas-investigacao</id>
     <link href="https://www.fct.pt/financiamento/programas-de-financiamento/bolsas/" />
-    <updated>2026-12-18T20:15:53Z</updated>
+    <updated>2026-12-24T01:20:35Z</updated>
     <summary>Fundação para a Ciência e a Tecnologia (FCT), Portugal · Portugal · deadline rolling. FCT grants, funds and manages research scholarships: doctoral scholarships in all scientific fields, scholarships under partnership protocols, short-term scholarships and the DoutorAP programme qualifying public-administration staff. The 2025 scholarship regulation and the 2026 subsidy rate table are in force. In 2022 FCT financed 8,598 scholarships, EUR 142M, 23% of its total 2022 investment.</summary>
   </entry>
 </feed>
