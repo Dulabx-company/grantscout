@@ -2,20 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — experimental-development grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T02:03:22Z</updated>
+  <updated>2026-12-18T20:15:53Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-experimental-development.xml" rel="self" />
   <entry>
-    <title>STEP industrial research and experimental development (PSK-MH-013-2026-DV-EFRR)</title>
-    <id>https://dulabx-company.github.io/grantscout/grants/sk-mh-step-industrial-research-2026</id>
-    <link href="https://www.mhsr.sk/eu-a-fondy/eurofondy/programove-obdobie-2021-2027/vyzvy/vyhlasene-vyzvy/vyzva-step-psk-13-vyskum-vyvoj" />
-    <updated>2026-12-18T02:03:22Z</updated>
-    <summary>Ministry of Economy of the Slovak Republic (MH SR), Programme Slovakia · Slovakia · deadline 2027-01-15. Programme Slovakia call PSK-MH-013-2026-DV-EFRR for industrial research and experimental development under the STEP platform, excluding the Bratislava self-governing region. Allocation EUR 15 million; grant per project above EUR 100,000 and at most EUR 800,000. Announced 21 Oct 2026, closes 15 Jan 2027.</summary>
+    <title>Applied Research Programme (EIS)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/ee-eis-applied-research-programme</id>
+    <link href="https://eis.ee/toetused/rakendusuuringute-programm/" />
+    <updated>2026-12-18T20:15:53Z</updated>
+    <summary>Estonian Business and Innovation Agency (EIS / Enterprise Estonia) · Estonia · deadline rolling. Funds applied research (TRL 3-5) and experimental product development (TRL 6-7) up to €2,000,000. Support rate 25-80% depending on company size and cooperation. 11th round closed; 12th round opens 2027. Mandatory pre-consultation ongoing. Focus areas: digital solutions, health tech, local resources, smart energy. For all Estonia-registered companies not in difficulty.</summary>
   </entry>
   <entry>
     <title>SPW Win4Company — Walloon aid for industrial research and experimental development</title>
     <id>https://dulabx-company.github.io/grantscout/grants/be-spw-win4company</id>
     <link href="https://recherche.wallonie.be/en/home/nos-aides-1/mener-un-projet-de-recherche-project/win4company.html" />
-    <updated>2026-12-18T02:03:22Z</updated>
+    <updated>2026-12-18T20:15:53Z</updated>
     <summary>Service public de Wallonie (SPW) Recherche · Belgium · deadline rolling. Win4Company helps your company fund an industrial research or experimental development project, alone or in partnership, in any field and any company size. It can be submitted to the Administration at any time; aid may be a grant or a recoverable advance, with the rate depending on research type, company size and partnership.</summary>
+  </entry>
+  <entry>
+    <title>State aid for research, development and innovation activities</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/bg-state-aid-rdi</id>
+    <link href="https://www.mi.government.bg/en/general/pomoshti-za-nauchnoizsledovatelska-i-razvoina-deinost/" />
+    <updated>2026-12-18T20:15:53Z</updated>
+    <summary>Ministry of Economy, Investments and Industry · Bulgaria · deadline rolling. State aid under EU Regulation 651/2014 for R&amp;D and innovation: fundamental up to 100%, industrial research up to 50%, experimental development up to 25%, feasibility up to 50%. Covers personnel, equipment, building depreciation, contracted research and materials, plus research-infrastructure investment up to 50%, innovation-cluster investment and SME innovation up to 50%.</summary>
   </entry>
 </feed>

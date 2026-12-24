@@ -1,4 +1,4 @@
-import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, countClosingSoon, countClosingSoon90, resolveRegionParam, SORT_OPTIONS, createSectorIndex, rankSectorFeeds, rankRegionFeeds, thinRegions, debounce } from "./filter.js";
+import { filterGrants, sortGrants, toCSV, buildQueryParams, countActiveFilters, countClosingSoon, countClosingSoon7, countClosingSoon90, resolveRegionParam, SORT_OPTIONS, createSectorIndex, rankSectorFeeds, rankRegionFeeds, thinRegions, debounce } from "./filter.js";
 import { daysLeft } from "./daysleft.js";
 import { openInNewTab, safeGrantUrl, grantShareQuery } from "./links.js";
 import { loadFilters, saveFilters, clearSavedFilters } from "./prefs.js";
@@ -34,6 +34,8 @@ const els = {
   closingSoon: document.querySelector("#closing-soon"),
   closingSoonCount: document.querySelector("#closing-soon-count"),
   closingSoonCountSubscribe: document.querySelector("#closing-soon-count-subscribe"),
+  closingSoon7: document.querySelector("#closing-soon-7"),
+  closingSoon7Count: document.querySelector("#closing-soon-7-count"),
   closingSoon90: document.querySelector("#closing-soon-90"),
   closingSoon90Count: document.querySelector("#closing-soon-90-count"),
   watchedOnly: document.querySelector("#watched-only"),
@@ -80,6 +82,8 @@ els.hideClosed.checked =
   params.get("hide-closed") === "1" || savedFilters.hideClosed === true;
 els.closingSoon.checked =
   params.get("closing-30") === "1" || savedFilters.closingSoon === true;
+els.closingSoon7.checked =
+  params.get("closing-7") === "1" || savedFilters.closingSoon7 === true;
 els.closingSoon90.checked =
   params.get("closing-90") === "1" || savedFilters.closingSoon90 === true;
 // The "Watched only" toggle is remembered per browser but is deliberately
@@ -113,6 +117,7 @@ function currentFilters() {
     sort: els.sort.value,
     hideClosed: els.hideClosed.checked,
     closingSoon: els.closingSoon.checked,
+    closingSoon7: els.closingSoon7.checked,
     closingSoon90: els.closingSoon90.checked,
     watchedOnly: els.watchedOnly.checked,
   };
@@ -333,6 +338,15 @@ function render() {
       : "";
   }
 
+  const closing7Count = countClosingSoon7(allGrants);
+  const closing7Label = closing7Count ? `(${closing7Count} closing within 7 days)` : "";
+  if (els.closingSoon7Count) els.closingSoon7Count.textContent = closing7Label;
+  if (els.closingSoon7CountSubscribe) {
+    els.closingSoon7CountSubscribe.textContent = closing7Count
+      ? `(${closing7Count} closing within 7 days)`
+      : "";
+  }
+
   const closing90Count = countClosingSoon90(allGrants);
   const closing90Label = closing90Count ? `(${closing90Count} closing within 90 days)` : "";
   if (els.closingSoon90Count) els.closingSoon90Count.textContent = closing90Label;
@@ -412,6 +426,7 @@ els.source.addEventListener("change", render);
 els.sort.addEventListener("change", render);
 els.hideClosed.addEventListener("change", render);
 els.closingSoon.addEventListener("change", render);
+els.closingSoon7.addEventListener("change", render);
 els.closingSoon90.addEventListener("change", render);
 els.watchedOnly.addEventListener("change", render);
 
@@ -527,6 +542,7 @@ function clearAllFilters() {
   els.source.value = "";
   els.hideClosed.checked = false;
   els.closingSoon.checked = false;
+  els.closingSoon7.checked = false;
   els.closingSoon90.checked = false;
   // "Clear" turns off the "Watched only" view but keeps the watchlist itself:
   // saved grants are the viewer's data, not part of the rejected filter set.
@@ -576,6 +592,24 @@ document.addEventListener("keydown", (e) => {
     case "C": {
       e.preventDefault();
       els.copyLink.click();
+      break;
+    }
+    case "s":
+    case "S": {
+      e.preventDefault();
+      if (!els.shortlist.disabled) els.shortlist.click();
+      break;
+    }
+    case "i":
+    case "I": {
+      e.preventDefault();
+      if (!els.watchIcs.disabled) els.watchIcs.click();
+      break;
+    }
+    case "w":
+    case "W": {
+      e.preventDefault();
+      els.watchedOnly.click();
       break;
     }
   }

@@ -2,111 +2,132 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — r&amp;d grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-18T02:03:22Z</updated>
+  <updated>2026-12-18T20:15:53Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-r-d.xml" rel="self" />
   <entry>
     <title>France 2030 — 6G standardisation ecosystem call</title>
     <id>https://dulabx-company.github.io/grantscout/grants/fr-france2030-6g-standardisation-2026</id>
     <link href="https://presse.economie.gouv.fr/france-2030-le-gouvernement-lance-un-appel-a-projets-pour-lecosysteme-francais-autour-de-la-standardisation-6g/" />
-    <updated>2026-12-18T02:03:22Z</updated>
+    <updated>2026-12-18T20:15:53Z</updated>
     <summary>Direction générale des Entreprises and Secrétariat général pour l'investissement (France 2030), operated by Bpifrance · France · deadline 2027-01-15. France 2030 '5G and future networks' strategy: collaborative R&amp;D and standardisation projects bringing together majors, SMEs and academic bodies to select strategic projects in 6G standardisation. Opened 07/07/2026; first call 15/09/2026, final deadline 15/01/2027.</summary>
+  </entry>
+  <entry>
+    <title>Eurostars (EIS)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/ee-eis-eurostars</id>
+    <link href="https://eis.ee/en/services/eurostars/" />
+    <updated>2026-12-18T20:15:53Z</updated>
+    <summary>Estonian Business and Innovation Agency (EIS / Enterprise Estonia) · Estonia · deadline 2027-01-20. Funds Estonian partners in Eurostars/Eureka international product development projects. Maximum grant €500,000 with 40-60% self-financing. Globalstars Japan 2026 call deadline 20 Jan 2027; Eurostars 3 12th call opens Dec 2026. For SMEs and large enterprises with international partners.</summary>
+  </entry>
+  <entry>
+    <title>Grant for Companies' Research and Development Employees (EIS)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/ee-eis-grant-rd-employees</id>
+    <link href="https://eis.ee/en/services/grant-for-companies-research-and-development-employees/" />
+    <updated>2026-12-18T20:15:53Z</updated>
+    <summary>Estonian Business and Innovation Agency (EIS / Enterprise Estonia) · Estonia · deadline 2027-02-01. Covers 50% of income tax paid for R&amp;D employees. Total budget €2,500,000 per round. For Estonian-registered companies with at least one R&amp;D employee. Next application round planned February 2027. No reporting obligation; payment based on Tax and Customs Board data. De minimis aid limit €300,000 over three years.</summary>
+  </entry>
+  <entry>
+    <title>Applied Research Programme (EIS)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/ee-eis-applied-research-programme</id>
+    <link href="https://eis.ee/toetused/rakendusuuringute-programm/" />
+    <updated>2026-12-18T20:15:53Z</updated>
+    <summary>Estonian Business and Innovation Agency (EIS / Enterprise Estonia) · Estonia · deadline rolling. Funds applied research (TRL 3-5) and experimental product development (TRL 6-7) up to €2,000,000. Support rate 25-80% depending on company size and cooperation. 11th round closed; 12th round opens 2027. Mandatory pre-consultation ongoing. Focus areas: digital solutions, health tech, local resources, smart energy. For all Estonia-registered companies not in difficulty.</summary>
   </entry>
   <entry>
     <title>Bpifrance Innovation Grant (Subvention Innovation)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/fr-bpifrance-subvention-innovation</id>
     <link href="https://www.bpifrance.fr/catalogue-offres/subvention-innovation" />
-    <updated>2026-12-18T02:03:22Z</updated>
+    <updated>2026-12-18T20:15:53Z</updated>
     <summary>Bpifrance · EU · deadline rolling. Grant for European-definition SMEs to fund internal and external R&amp;D for innovation projects in maturation or feasibility phase. Covers up to 50% of eligible expenses (up to 70% depending on company category); maximum grant EUR 50,000 under conditions. Programme duration up to 24 months; no expenses incurred before application date are eligible.</summary>
   </entry>
   <entry>
     <title>Bpifrance Innovation R&amp;D Loan — ERDF (Prêt Innovation R&amp;D FEDER)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/fr-bpifrance-pret-innovation-rd-feder</id>
     <link href="https://www.bpifrance.fr/catalogue-offres/pret-innovation-rd-feder-pi-rd-feder" />
-    <updated>2026-12-18T02:03:22Z</updated>
+    <updated>2026-12-18T20:15:53Z</updated>
     <summary>Bpifrance · EU · deadline rolling. Zero-interest loan up to EUR 3,000,000 (subject to regional convention and capped at twice equity/quasi-equity) for technological innovation projects before industrial/commercial launch, in FEDER partner regions. For EU-definition SMEs and mid-caps under 499 FTE registered in France with an establishment in the region; 5-8 year term with 12-36 month deferral; no file fees.</summary>
   </entry>
   <entry>
     <title>Bpifrance Zero-Rate Innovation Loan (Prêt à taux zéro pour l'innovation — PTZI)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/fr-bpifrance-ptzi</id>
     <link href="https://www.bpifrance.fr/catalogue-offres/pret-a-taux-zero-pour-linnovation-ptzi" />
-    <updated>2026-12-18T02:03:22Z</updated>
+    <updated>2026-12-18T20:15:53Z</updated>
     <summary>Bpifrance · EU · deadline rolling. Zero-rate loan up to EUR 3,000,000 (capped at twice equity/quasi-equity) for innovation projects in Bourgogne-Franche-Comté, Auvergne-Rhône-Alpes, Normandie and Grand Est partner regions. For EU-definition SMEs and large firms up to 2,000 FTE registered in France for over 3 years; 5-8 year term with 12-36 month deferral; file fee 3% (minimum EUR 3,000).</summary>
   </entry>
   <entry>
     <title>Brevetti+ 2025 - non-repayable grants for the economic valorisation of patents</title>
     <id>https://dulabx-company.github.io/grantscout/grants/it-invitalia-brevetti-plus-2025</id>
     <link href="https://www.invitalia.it/en/incentives-and-tools/brevetti" />
-    <updated>2026-12-18T02:03:22Z</updated>
+    <updated>2026-12-18T20:15:53Z</updated>
     <summary>Invitalia (Ministry of Enterprises and Made in Italy) · Italy · deadline rolling. Non-repayable contribution up to EUR 140,000 (max 80% of eligible costs, 85% with gender-equality certification, 100% when jointly owned with a public research body) for micro, small and medium enterprises with Italian registered offices buying services for patent valorisation (industrialisation, organisation, technology transfer). EUR 20 million budget; de minimis. Opening since 2025-11-20.</summary>
   </entry>
   <entry>
     <title>Circular Economy - support for productive reconversion</title>
     <id>https://dulabx-company.github.io/grantscout/grants/it-invitalia-circular-economy</id>
     <link href="https://www.invitalia.it/en/incentives-and-tools/circular-economy" />
-    <updated>2026-12-18T02:03:22Z</updated>
+    <updated>2026-12-18T20:15:53Z</updated>
     <summary>Invitalia (Ministry of Enterprises and Made in Italy) · Italy · deadline rolling. Subsidised loans (up to 50% of eligible expenses) and direct contributions (20% micro/small, 15% medium, 10% large companies) for productive reconversion towards a circular economy, including R&amp;D projects. Resources: EUR 100 million loans plus EUR 40 million contributions. Companies of any size and research organisations; MIMIT Decree of 11 June 2020. Active since 2020-12-10.</summary>
   </entry>
   <entry>
     <title>Innovative Factories Grants</title>
     <id>https://dulabx-company.github.io/grantscout/grants/mim-innovative-factories-grants</id>
     <link href="https://www.mim.gov.sa/en/initiatives-programs/industrial-sector-initiatives/industrial-sector-support-initiative/Innovative-Factories-Promotion-Initiative" />
-    <updated>2026-12-18T02:03:22Z</updated>
+    <updated>2026-12-18T20:15:53Z</updated>
     <summary>Ministry of Industry and Mineral Resources (MIM) · Saudi Arabia · deadline rolling. Grants up to SAR 2M (max 70% of cost) for industrial R&amp;D and innovation projects at TRL 4–7. For national factories, inventors, entrepreneurs, and joint factory-R&amp;D projects. Requires Saudi nationality/license, implementation plan, financial capacity. 20% upfront; milestone-based payments (min 3). Budget caps: 40% workforce, 75% equipment, 15% travel/training, 15% misc. Apply to iip@mim.gov.sa.</summary>
   </entry>
   <entry>
     <title>KFAS Co-Funding Support for In-House R&amp;D</title>
     <id>https://dulabx-company.github.io/grantscout/grants/kuwait-kfas-cofunding-inhouse-rd</id>
     <link href="https://app.kfas.org.kw/coFunding%20Support%20Form/Form1.aspx" />
-    <updated>2026-12-18T02:03:22Z</updated>
+    <updated>2026-12-18T20:15:53Z</updated>
     <summary>Kuwait Foundation for the Advancement of Sciences · GCC · deadline rolling. KFAS ERD Program co-funds private sector R&amp;D: (1) feasibility studies 3-6 months; (2) R&amp;D project implementation 6 months to 2 years. For Kuwait-licensed companies (priority to KFAS-contributing shareholding companies). Requires Knowledge Provider partner. Applications to enterprisesupport@kfas.org.kw or in-person.</summary>
   </entry>
   <entry>
     <title>KFAS Private Sector Projects Co-Funding Grant</title>
     <id>https://dulabx-company.github.io/grantscout/grants/kfas-private-sector-projects</id>
     <link href="https://apply.kfas.org.kw/FormDetails/Index?Id=f75163e4-b3f6-f011-8406-6045bd6a4103" />
-    <updated>2026-12-18T02:03:22Z</updated>
+    <updated>2026-12-18T20:15:53Z</updated>
     <summary>Kuwait Foundation for the Advancement of Sciences · Kuwait · deadline rolling. KFAS Private Sector Co-Funding Grant for Kuwait-based private sector entities registered with the Ministry of Commerce and Industry, with a clear R&amp;D or technology development component and ability to co-fund part of the project. Available from 1 January 2026.</summary>
   </entry>
   <entry>
     <title>NCA CyberIC Innovation</title>
     <id>https://dulabx-company.github.io/grantscout/grants/nca-cyberic-innovation</id>
     <link href="https://nca.gov.sa/en/innovation-and-investment/cyberic-innovation/" />
-    <updated>2026-12-18T02:03:22Z</updated>
+    <updated>2026-12-18T20:15:53Z</updated>
     <summary>National Cybersecurity Authority (NCA) · Saudi Arabia · deadline rolling. NCA-NEOM partnership programme to empower cybersecurity innovators to turn ideas into market-ready products, attract investment, and position Saudi Arabia as a cybersecurity innovation hub.</summary>
   </entry>
   <entry>
     <title>QRDI Small Business Innovation Grant (SBIG)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/qrdi-small-business-innovation-grant</id>
     <link href="https://innolight.qrdi.org.qa/opportunities/p/101" />
-    <updated>2026-12-18T02:03:22Z</updated>
+    <updated>2026-12-18T20:15:53Z</updated>
     <summary>Qatar Research, Development and Innovation Council · Qatar · deadline rolling. Phased non-dilutive funding for Qatari SMEs. Phase 1: up to QAR 800K, 6-12 months, TRL&lt;4. Phase 2: up to QAR 2.2M, 12-24 months, TRL 4+. Encourages academia-industry collaboration. Cycle closed; next cycle on Innolight.</summary>
   </entry>
   <entry>
     <title>QRDI Technology Development Grant (TDG)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/qrdi-technology-development-grant</id>
     <link href="https://innolight.qrdi.org.qa/opportunities/p/54" />
-    <updated>2026-12-18T02:03:22Z</updated>
+    <updated>2026-12-18T20:15:53Z</updated>
     <summary>Qatar Research, Development and Innovation Council · Qatar · deadline rolling. Co-funding for Qatari companies developing new products/processes/services. Up to QAR 10M per project over 3 years. Applicants must co-fund. Open to SMEs, MNCs, large local enterprises. Cycle closed; contact tdg@qrdi.org.qa for next cycle.</summary>
   </entry>
   <entry>
     <title>Smart&amp;Start Italia - interest-free finance for innovative start-ups</title>
     <id>https://dulabx-company.github.io/grantscout/grants/it-invitalia-smartstart</id>
     <link href="https://www.invitalia.it/en/incentives-and-tools/smartstart-italia" />
-    <updated>2026-12-18T02:03:22Z</updated>
+    <updated>2026-12-18T20:15:53Z</updated>
     <summary>Invitalia (Ministry of Enterprises and Made in Italy) · Italy · deadline rolling. Interest-free finance of 80% of eligible expenses for business plans of EUR 100,000 to EUR 1,500,000, rising to 90% if the start-up is entirely women and/or under-36 or includes a PhD engaged abroad; extra 30% non-repayable grant for Central-South Italy. For innovative start-ups under 60 months old, founding teams and foreign companies setting up an office in Italy.</summary>
   </entry>
   <entry>
     <title>US-Ireland R&amp;D Partnership Programme</title>
     <id>https://dulabx-company.github.io/grantscout/grants/research-ireland-us-ireland-rd-partnership-programme</id>
     <link href="https://www.researchireland.ie/funding/us-ireland/" />
-    <updated>2026-12-18T02:03:22Z</updated>
+    <updated>2026-12-18T20:15:53Z</updated>
     <summary>Research Ireland · Ireland · deadline rolling. Tri-partite projects between the US, the Republic of Ireland and Northern Ireland on seven themes: sensors and sensor networks, nanoscale science and engineering, telecommunications, energy and sustainability, cybersecurity, health, agriculture. The US investigator submits to NSF or NIH, which set the assessment. Awards are EUR 350,000-700,000 for up to 5 years and are accepted on a rolling basis.</summary>
   </entry>
   <entry>
     <title>VLAIO Research Project (Onderzoeksproject) for Flanders-based companies</title>
     <id>https://dulabx-company.github.io/grantscout/grants/be-vlaio-onderzoeksproject</id>
     <link href="https://www.vlaio.be/nl/subsidies-financiering/onderzoeksproject" />
-    <updated>2026-12-18T02:03:22Z</updated>
+    <updated>2026-12-18T20:15:53Z</updated>
     <summary>Agentschap Innoveren &amp; Ondernemen (VLAIO), Flanders · EU · deadline rolling. Subsidies to companies active in the Flemish Region for individual projects starting from an innovative idea requiring new knowledge, with research and possibly development activities. 25 to 60% of the project budget, minimum budget equivalent to EUR 100,000 subsidy, for personnel and other costs of the knowledge-building phase.</summary>
   </entry>
 </feed>

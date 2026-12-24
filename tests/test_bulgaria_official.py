@@ -1,10 +1,11 @@
 """Bulgaria batch: sourced programmes with a real region bucket.
 
 Every entry must validate against the grant schema, carry an official
-Bulgarian https link (UMIS/EUMIS at eumis2020.government.bg, or the
-National Innovation Fund at nif.government.bg), and have a distinct id;
-a Bulgaria region must exist so the region calendars/feeds pick the
-entries up.
+Bulgarian https link (UMIS/EUMIS at eumis2020.government.bg, the
+National Innovation Fund at nif.government.bg, or the Ministry of
+Innovation and Growth / Ministry of Economy at mi.government.bg), and
+have a distinct id; a Bulgaria region must exist so the region
+calendars/feeds pick the entries up.
 """
 
 import json
@@ -21,6 +22,7 @@ BG = Path(__file__).parent.parent / "data" / "bg"
 OFFICIAL_PREFIXES = (
     "https://eumis2020.government.bg/",
     "https://nif.government.bg/",
+    "https://www.mi.government.bg/",
 )
 
 
