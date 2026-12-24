@@ -2,27 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — advanced-manufacturing grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:05:24Z</updated>
+  <updated>2026-12-24T02:09:47Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-advanced-manufacturing.xml" rel="self" />
   <entry>
     <title>Eureka SMART Call 10 — International collaborative projects in advanced manufacturing 2027</title>
     <id>https://dulabx-company.github.io/grantscout/grants/se-vinnova-eureka-smart-call10-2027</id>
     <link href="https://www.vinnova.se/en/calls-for-proposals/eureka-cluster-within-sustainable-development/eureka-smart-international-2026-01106" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Vinnova (Swedish Innovation Agency) · Sweden · deadline 2027-01-26. Eureka SMART Call 10 for international collaborative projects in advanced manufacturing toward competitive, resilient manufacturing with net zero greenhouse gas emissions. Consortia from at least two Eureka countries with at least one Swedish company; Vinnova funds up to SEK 5 million, max 50% of eligible costs.</summary>
   </entry>
   <entry>
     <title>SMART Eureka Cluster 10th call — advanced manufacturing projects</title>
     <id>https://dulabx-company.github.io/grantscout/grants/es-cdti-smart-eureka-10th-call</id>
     <link href="https://www.cdti.es/noticias/cdti-innovacion-10a-convocatoria-cluster-smart-eureka-fabricacion-avanzada" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>SMART Eureka Cluster; CDTI supports Spanish participants · Spain · deadline 2027-01-26. Two-phase international call for collaborative advanced-manufacturing R&amp;D projects from companies in the 24 participating countries including Spain. Project outlines (PO) by 26 Jan 2027; selected consortia submit full proposals (FPP) by 15 Apr 2027. Selected projects receive the SMART Eureka seal to access national funding instruments.</summary>
   </entry>
   <entry>
     <title>SRTIP Sharjah Advanced Industry Accelerator (SAIA)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/srtip-saia-accelerator</id>
     <link href="https://srtip.ae/innovation-ecosystem-srti-park/" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Sharjah Research Technology and Innovation Park (SRTIP) · UAE · deadline rolling. Annual accelerator for tech-based startups and scaleups focused on Sustainability and Healthcare Technology themes. Two-week intensive programme in Sharjah with mentorship, world-class lab facilities (SoiLab prototyping hub), market access and a robust investor network. Previous editions attracted 4,200+ applications from 75 countries with over USD 100M invested by ecosystem partners.</summary>
   </entry>
 </feed>

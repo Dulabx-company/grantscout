@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — research-development grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:05:24Z</updated>
+  <updated>2026-12-24T02:09:47Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-research-development.xml" rel="self" />
   <entry>
     <title>Polish Product of the Future competition XXXVIII edition (Polski Produkt Przyszlosci)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/pl-parp-polski-produkt-przyszlosci-2026</id>
     <link href="https://www.parp.gov.pl/component/site/site/polski-produkt-przyszlosci" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Polish Agency for Enterprise Development (PARP) · Poland · deadline 2027-01-19. Competition promoting the most innovative products/technologies (TRL 6+ or first sale within 24 months) from Polish higher-education/science institutions, entrepreneurs, or both. Main prize PLN 200,000; applications 10 Nov 2026-19 Jan 2027.</summary>
   </entry>
   <entry>
     <title>Digitalisation innovation and regional potential (PSK-MIRRI-641-2026-DV-EFRR)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sk-mirri-digitalisation-innovation-2026</id>
     <link href="https://eurofondy.gov.sk/vyhlasena-vyzva-z-programu-slovensko-podpori-inovacie-a-digitalizaciu-v-regionoch/" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Ministry of Investments, Regional Development and Informatisation (MIRRI SR), Programme Slovakia · Slovakia · deadline rolling. Programme Slovakia call PSK-MIRRI-641-2026-DV-EFRR supporting innovation and regional potential in digitalisation: funding projects that introduce modern technologies and strengthen competitiveness and cooperation between business, academia and the public sector. MIRRI SR announced the open call on 17 Nov 2026.</summary>
   </entry>
 </feed>

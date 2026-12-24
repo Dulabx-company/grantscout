@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — antimicrobial resistance grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:05:24Z</updated>
+  <updated>2026-12-24T02:09:47Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-antimicrobial-resistance.xml" rel="self" />
   <entry>
     <title>EUP OHAMR 2027 call — understand, model and stop AMR transmission</title>
     <id>https://dulabx-company.github.io/grantscout/grants/pt-eup-ohamr-2027</id>
     <link href="https://www.fct.pt/concursos/concurso-de-2027-da-parceria-europeia-one-health-antimicrobial-resistance-eup-ohamr-" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>FCT as EUP OHAMR partner (European Partnership One Health AMR) · Portugal · deadline 2027-02-01. EUP OHAMR second call, 'Understand, Model and Stop AMR Transmission': collaborative projects under the One Health approach on modelling AMR transmission, host commensals in resistance, and tools to reduce resistant bacteria, fungi and genes at environmental hotspots. Portuguese entities and companies. Pre-proposals to 01/02/2027 12:00.</summary>
   </entry>
   <entry>
     <title>One Health Antimicrobial Resistance Partnership Joint Call 2027</title>
     <id>https://dulabx-company.github.io/grantscout/grants/research-ireland-ohamr-2027</id>
     <link href="https://www.researchireland.ie/funding/ohamr/" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Research Ireland · Ireland · deadline 2027-02-01. EUP OHAMR second Joint Transnational Call JTC 2027 - Understand, Model and Stop AMR Transmission: 37 funding organisations across 27 countries, combined budget over EUR 31 million, projects up to 36 months. Irish applicants: up to EUR 330,000 direct costs as partner, EUR 405,000 as coordinator. Pre-proposal deadline 1 February 2027.</summary>
   </entry>
 </feed>

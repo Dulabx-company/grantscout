@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — microfinance grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:05:24Z</updated>
+  <updated>2026-12-24T02:09:47Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-microfinance.xml" rel="self" />
   <entry>
     <title>Ruwad Financing Programme</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ruwad-financing</id>
     <link href="https://ruwad.ae/en/financing-program" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Sharjah Entrepreneurship Foundation (Ruwad) · UAE · deadline rolling. Interest-free microfinance up to AED 300,000 for new Emirati-owned enterprises in Sharjah (first-year payment holiday, no interest or bank charges). Direct financing above AED 300K via bank partnership — Ruwad covers 25% of guarantees and first year of bank profits. Indirect support includes licensing fee exemptions and exhibition discounts.</summary>
   </entry>
   <entry>
     <title>SIDF Microfinance Programme</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sidf-microfinance</id>
     <link href="https://www.sidf.gov.sa/en/FinancialSolutions/Incentive-Programs/Microfinance" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Saudi Industrial Development Fund (SIDF) · Saudi Arabia · deadline rolling. Microfinance programme for small industrial enterprises and craft workshops. Provides financing up to SAR 2 million for projects with total costs up to SAR 5 million. Grace period up to 24 months, repayment up to 7 years. Targets new and existing factories in manufacturing and supporting sectors.</summary>
   </entry>
 </feed>

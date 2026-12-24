@@ -2,97 +2,97 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — Germany grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:05:24Z</updated>
+  <updated>2026-12-24T02:09:47Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-germany.xml" rel="self" />
   <entry>
     <title>INVEST – Zuschuss für Wagniskapital (venture capital grant for business angels)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/de-invest-wagniskapital</id>
     <link href="https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Bund/BAFA/invest-zuschuss-fuer-wagniskapital.html" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>[urgent] German Federal Ministry for Economic Affairs and Energy (BMWE) — INVEST via BAFA · Germany · deadline 2026-12-31. Acquisition grant for private business angels buying newly issued shares in young innovative companies (max 7 years old, small with a German branch): 15% of the issue price, max EUR 50,000 per investment and EUR 100,000 per investor overall; up to EUR 3 million per company per year subsidised, capped at EUR 450,000. Complete applications must reach BAFA by 31 December 2026.</summary>
   </entry>
   <entry>
     <title>KfW ERP-Förderkredit Digitalisierung (511, 512)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/de-kfw-erp-digitalisierung-511-512</id>
     <link href="https://www.kfw.de/inlandsfoerderung/Unternehmen/Innovation-und-Digitalisierung/F%C3%B6rderprodukte/ERP-F%C3%B6rderkredit-Digitalisierung-(511-512)/" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>KfW Bankengruppe (KfW), ERP Fund for Reconstruction · Germany · deadline rolling. ERP loan for companies and freelancers digitalising: new hard- and software, digital business models through use of future technologies such as artificial intelligence, plus running costs. Up to EUR 25 million in level-up/high-end tiers (EUR 7.5 million basis), term up to 10 years, with a possible supplementary grant up to 5%. Apply via a financing partner bank. Rolling.</summary>
   </entry>
   <entry>
     <title>KfW ERP-Förderkredit Gründung und Nachfolge (077)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/de-kfw-erp-gruendung-nachfolge-077</id>
     <link href="https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCndung-und-Nachfolge/F%C3%B6rderprodukte/ERP-F%C3%B6rderkredit-Gr%C3%BCndung-und-Nachfolge-(077)/" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>KfW Bankengruppe (KfW), ERP Fund for Reconstruction · Germany · deadline rolling. ERP loan of up to EUR 500,000 for founding a business, taking over a company or an active share in one, and consolidation and expansion within five years of starting activity: investments and working capital. ERP refinancing keeps the interest rate low, with a grace period with no repayments. Rolling, applied through a financing partner bank.</summary>
   </entry>
   <entry>
     <title>KfW ERP-Förderkredit Innovation (513, 514)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/de-kfw-erp-innovation-513-514</id>
     <link href="https://www.kfw.de/inlandsfoerderung/Unternehmen/Innovation-und-Digitalisierung/F%C3%B6rderprodukte/ERP-F%C3%B6rderkredit-Innovation-(513-514)/" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>KfW Bankengruppe (KfW), ERP Fund for Reconstruction · Germany · deadline rolling. ERP loan for companies and freelancers on innovation projects, from simple product, process or service improvements to comprehensive research and development and its implementation. Up to EUR 25 million in level-up/high-end tiers (EUR 7.5 million basis), term up to 10 years, with a possible supplementary grant up to 5%. Apply via a financing partner bank. Rolling.</summary>
   </entry>
   <entry>
     <title>KfW ERP-Förderkredit KMU (365, 366)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/de-kfw-erp-kmu-365-366</id>
     <link href="https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCndung-und-Nachfolge/F%C3%B6rderprodukte/ERP-F%C3%B6rderkredit-KMU-(365-366)/" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>KfW Bankengruppe (KfW), ERP Fund for Reconstruction · Germany · deadline rolling. ERP loan for small and medium-sized companies, founders, and successors: investments and working capital. Variant 366 is with KfW risk takeover (KfW assumes 50% of the credit risk, requiring at least two full years of financial statements); young companies under 5 years in regional development areas get a preferential rate. Rolling, applied through a financing partner bank.</summary>
   </entry>
   <entry>
     <title>KfW ERP-Gründerkredit – StartGeld (067)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/de-kfw-erp-startgeld-067</id>
     <link href="https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCnden-Nachfolgen/F%C3%B6rderprodukte/ERP-Gr%C3%BCnderkredit-Startgeld-(067)/" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>KfW Bankengruppe (KfW), ERP Fund for Reconstruction · Germany · deadline rolling. Subsidised loan of up to EUR 200,000 to set up and run a business (foundings, succession, and expansion of companies up to 5 years old): investments and working capital. No own equity required; KfW takes over 80% of the credit risk. Apply through a financing partner bank, not the KfW directly. Not for mid-cap or large companies. Rolling.</summary>
   </entry>
   <entry>
     <title>KfW-Konsortialkredit Innovation und Digitalisierung (290)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/de-kfw-konsortialkredit-innovation-digitalisierung-290</id>
     <link href="https://www.kfw.de/inlandsfoerderung/Unternehmen/Innovation/F%C3%B6rderprodukte/KfW-Kredit-f%C3%BCr-Wachstum-(290)/" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>KfW Bankengruppe (KfW) · Germany · deadline rolling. Consortium loan financing investments and working capital for innovation and digitalisation projects by commercial companies and project companies, in Germany and abroad. KfW share typically EUR 7.5-100 million, up to 50% of project financing, with KfW sharing risk. Applied for via the financing partner bank. Rolling.</summary>
   </entry>
   <entry>
     <title>KfW-Umweltprogramm (240, 241)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/de-kfw-umweltprogramm-240-241</id>
     <link href="https://www.kfw.de/inlandsfoerderung/Unternehmen/Energie-und-Umwelt/F%C3%B6rderprodukte/Umweltprogramm-(240-241)/" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>KfW Bankengruppe (KfW) · Germany · deadline rolling. Subsidised loan covering up to 100% of eligible costs, up to EUR 25 million per project, terms up to 20 years, for investments that improve the environment, contribute to climate protection, or save resources (circular economy, waste, water, air). No. 240 for companies of all sizes, No. 241 for small enterprises. Rolling, applied through a financing partner bank.</summary>
   </entry>
   <entry>
     <title>ZIM funding for R&amp;D single projects (Zentrales Innovationsprogramm Mittelstand)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/de-zim-fue-einzelprojekte</id>
     <link href="https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Bund/BMWi/fue-einzelprojekte-zim.html" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>German Federal Ministry for Economic Affairs and Energy (BMWE) — ZIM · Germany · deadline rolling. Non-repayable grant for SMEs, craft businesses and freelance offices in Germany with under 500 employees for R&amp;D single projects aiming at innovative products, processes or technical services. Grant up to 45% of eligible costs, eligible costs capped at EUR 690,000, at most 2 projects per year; applications may be submitted continuously. Rolling.</summary>
   </entry>
   <entry>
     <title>ZIM funding for businesses in R&amp;D cooperation projects (Zentrales Innovationsprogramm Mittelstand)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/de-zim-fue-kooperationsprojekte</id>
     <link href="https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Bund/BMWi/fue-kooperationsprojekte-zim.html" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>German Federal Ministry for Economic Affairs and Energy (BMWE) — ZIM · Germany · deadline rolling. Grant for companies in R&amp;D cooperation projects with other companies or research institutions, towards new products, technical services or better production processes. National grant up to 55% of eligible costs capped at EUR 560,000 per sub-project; with international partners up to 60%, total capped at EUR 3 million. Applications may be submitted continuously. Rolling.</summary>
   </entry>
   <entry>
     <title>exist Research Transfer (Forschungstransfer)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/de-exist-research-transfer</id>
     <link href="https://exist.de/programm/forschungstransfer/" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>German Federal Ministry for Economic Affairs and Energy (BMWE) — exist · Germany · deadline rolling. Support for technology-oriented startups from German universities and research institutions whose development is high-risk and research-intensive (deep tech), in two phases: up to EUR 250,000 for phase 1 and up to EUR 180,000 for phase 2, with mentoring, startup coaching, and access to the startup ecosystem. Rolling.</summary>
   </entry>
   <entry>
     <title>exist Startup Grant (Gründungsstipendium)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/de-exist-startup-grant</id>
     <link href="https://exist.de/programm/gruendungsstipendium/" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>German Federal Ministry for Economic Affairs and Energy (BMWE) — exist · Germany · deadline rolling. exist scholarship for students, graduates, and researchers at German universities and research institutions to launch a knowledge-based startup: 12-month scholarship of up to EUR 3,000 per month (researchers), plus up to EUR 10,000 material costs for solo founders (up to EUR 30,000 for teams) and up to EUR 5,000 coaching. Rolling, via the university startup network.</summary>
   </entry>
   <entry>
     <title>exist Women (Gründungsstipendium für Frauen)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/de-exist-women</id>
     <link href="https://exist.de/en/programm/women/" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>German Federal Ministry for Economic Affairs and Energy (BMWE) — exist · Germany · deadline rolling. Support for women students, graduates, and researchers at German universities and research institutions with an initial startup idea: EUR 2,000 in in-kind support over up to ten months, plus mentoring, workshops, networking and community access. Some participants may get a scholarship of up to three months. Rolling, via the university startup network.</summary>
   </entry>
 </feed>

@@ -2,27 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — life-science grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:05:24Z</updated>
+  <updated>2026-12-24T02:09:47Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-life-science.xml" rel="self" />
   <entry>
     <title>European collaboration for cell- and gene therapies in precision medicine (EP PerMed JTC 2027)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/se-vinnova-ep-permed-cell-gene-therapies-2027</id>
     <link href="https://www.vinnova.se/en/calls-for-proposals/european-partnership-for-personalised-medicine/european-collaboration-for-cell-and-2026-03892" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Vinnova (Swedish Innovation Agency) · Sweden · deadline 2027-01-27. Vinnova funding for Swedish participation in the EP PerMed JTC 2027 call on developing and validating innovative cell and gene therapies; consortia of at least three partners from three countries. Up to SEK 3 million per Swedish participant (SEK 5 million for two), projects up to three years.</summary>
   </entry>
   <entry>
     <title>Innovative solutions of the future in life science</title>
     <id>https://dulabx-company.github.io/grantscout/grants/se-vinnova-life-science-innovative-solutions-2027</id>
     <link href="https://www.vinnova.se/en/calls-for-proposals/call-for-proposals-for-initiating-2026-01816/innovative-solutions-of-the-future-in-2026-01895" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Vinnova (Swedish Innovation Agency) · Sweden · deadline 2027-02-09. Vinnova Advanced Life Science call for collaborative projects where companies, academia and healthcare actors develop innovative technologies, products and processes. Up to SEK 3 million per project, max 50% of eligible costs, duration up to 12 months.</summary>
   </entry>
   <entry>
     <title>Grand Solutions 2027 (Phase 1): Life science, health and welfare technology</title>
     <id>https://dulabx-company.github.io/grantscout/grants/dk-innofond-grand-solutions-life-science-2027</id>
     <link href="https://danmarksinnovationsfond.dk/en/calls/grand-solutions-2027-phase-1-life-science-health-and-welfare-technology/" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Innovation Fund Denmark · Denmark · deadline 2027-03-02. Grand Solutions 2027 phase 1 on life science, health and welfare technology, translating Denmark's research position into innovations, products and technologies for citizens, the healthcare system and exports. Two-phase call; phase 1 Letter of Interest deadline 2 March 2027, total budget minimum DKK 91.5 million, DKK 5-30 million per project.</summary>
   </entry>
 </feed>

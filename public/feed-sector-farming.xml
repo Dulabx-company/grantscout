@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — farming grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:05:24Z</updated>
+  <updated>2026-12-24T02:09:47Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-farming.xml" rel="self" />
   <entry>
     <title>Full ADOPT Grant: Round 11</title>
     <id>https://dulabx-company.github.io/grantscout/grants/innovate-uk-full-adopt-grant-round-11</id>
     <link href="https://www.ukri.org/opportunity/full-adopt-grant-round-11/" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Innovate UK · EU · deadline 2027-02-03. Farming, growing or forestry businesses based in England can apply for a share of up to £5 million for on-farm trial and demonstration projects to improve adoption of new ideas in agriculture. Collaborations only; the lead must be an established business based in England collaborating with at least one other UK farming business. Deadline 3 February 2027.</summary>
   </entry>
   <entry>
     <title>Oman Development Bank Seasonal (Mawsami) Agricultural Finance</title>
     <id>https://dulabx-company.github.io/grantscout/grants/oman-development-bank-seasonal-finance</id>
     <link href="https://db.om/service/seasonal-loan" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Oman Development Bank · Oman · deadline rolling. Mawsami seasonal agricultural finance: short-term loans for a vegetable growing cycle, up to OMR 50,000 per crop, financing 70% of total cost at a subsidized interest rate not exceeding 3%, repaid in two instalments within 9 months of first disbursement. Each crop is treated as a separate loan based on planted area.</summary>
   </entry>
 </feed>

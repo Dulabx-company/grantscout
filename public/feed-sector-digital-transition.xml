@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — digital-transition grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:05:24Z</updated>
+  <updated>2026-12-24T02:09:47Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-digital-transition.xml" rel="self" />
   <entry>
     <title>National Champions combined loan (GINOP Plusz-1.4.5-25)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/hu-ginop-plusz-145-25-national-champions-combined-loan</id>
     <link href="https://www.mfb.hu/backend/documents/MFB_Nemzeti_Bajnokok_termeklap_A4_20260409_2.pdf" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>[urgent] Hungarian Development Bank (MFB), Széchenyi Plan Plus · Hungary · deadline 2026-12-31. Combined interest-free loan plus up to 45% non-repayable grant for SMEs outside Budapest (HUF 150m-1bn per firm; at least 5 staff, 3 closed years, HUF 100m+ revenue, supplier, exporter or growth potential). MFB product sheet: applications by 31/12/2026 via MFB Pont Plusz.</summary>
   </entry>
   <entry>
     <title>Cyber Security Review Grant</title>
     <id>https://dulabx-company.github.io/grantscout/grants/enterprise-ireland-cyber-security-review-grant</id>
     <link href="https://www.enterprise-ireland.com/en/supports/cyber-security-review-grant" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Enterprise Ireland · Ireland · deadline 2027-12-31. 80% funding of a fixed €3,000 cost for an independent cyber security review by a qualified expert, aligned with the National Cyber Security Centre framework. Covers review, structured report with prioritised action plan, and cyber security training workshop. One review per company per 12 months. Enterprise Ireland clients only. Rolling applications via Client Portal.</summary>
   </entry>
 </feed>

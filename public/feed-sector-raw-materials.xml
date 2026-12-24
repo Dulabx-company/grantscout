@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — raw-materials grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:05:24Z</updated>
+  <updated>2026-12-24T02:09:47Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-raw-materials.xml" rel="self" />
   <entry>
     <title>RAMP 2026: First transnational call of the European Raw Materials Partnership</title>
     <id>https://dulabx-company.github.io/grantscout/grants/anr-ramp-2026</id>
     <link href="https://anr.fr/fr/detail/call/premier-appel-a-projets-transnational-du-partenariat-europeen-sur-les-matieres-premieres-ramp-ap/" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Agence nationale de la recherche (ANR) and CNRTEC New Caledonia, European Partnership RAMP · EU · deadline 2027-02-15. First joint call of the European Raw Materials Partnership (RAMP): transnational R&amp;I projects across the whole value chain, from mine to recycling, for green and digital transitions. 40 funding agencies from 27 countries; national and regional commitments over EUR 40 million. Six thematic modules. Pre-proposals by 22/09/2026; full proposals by 15/02/2027.</summary>
   </entry>
   <entry>
     <title>NordForsk Preparatory Projects for Raw Materials Partnership (RAMP)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/fi-business-finland-nordforsk-ramp-2026</id>
     <link href="https://www.businessfinland.fi/en/services/funding/calls/2026/nordforsk-call-ramp-2026/" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Business Finland · Finland · deadline 2028-06-14. Business Finland NordForsk RAMP call for preparatory projects and partnership building in the raw materials value chain beyond Finland: EUR 1.5 million total budget for the call, NOK 2-4 million per project, Finnish share up to EUR 150,000, applications assessed as received until funding is exhausted or 14 June 2028.</summary>
   </entry>
 </feed>

@@ -2,76 +2,76 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — science grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:05:24Z</updated>
+  <updated>2026-12-24T02:09:47Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-science.xml" rel="self" />
   <entry>
     <title>IPDE-2026-12: German-Croatian bilateral research projects (Weave)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/hr-hrzz-ipde-2026-12-weave-germany</id>
     <link href="https://hrzz.hr/prijava/otvoreni-natjecaji/" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>[urgent] Croatian Science Foundation (HRZZ) with the German Research Foundation (DFG), Weave instrument · Croatia · deadline 2026-12-31. Under the Weave instrument, HRZZ co-finances the Croatian part of a bilateral research project led by a German partner. The German PI files the joint proposal on DFG's permanently open call; the Croatian applicant must submit to HRZZ by 31 December 2026, 17:00 CET via the EPP system (term WEAVE-2024). Croatian part funded from 60K to 200K EUR; project duration 3 years; evaluation run by DFG.</summary>
   </entry>
   <entry>
     <title>Grant for research infrastructure of national interest</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sv-vr-research-infrastructure-national-interest-2027</id>
     <link href="https://www.vr.se/english/applying-for-funding/calls/2025-11-11-grant-for-research-infrastructure-of-national-interest.html" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Swedish Research Council · EU · deadline 2027-02-16. Swedish Research Council grant for research infrastructure of national interest, organisation applicants only: supports listed national infrastructures or Swedish participation in international infrastructure. Application period 2 December 2026 to 16 February 2027.</summary>
   </entry>
   <entry>
     <title>FCT Science and Technology Prizes (Prémios)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/pt-fct-premios</id>
     <link href="https://www.fct.pt/financiamento/premios/" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Fundação para a Ciência e a Tecnologia (FCT), Portugal · Portugal · deadline rolling. FCT supports and promotes science and technology prizes: Prémio Arquivo.pt, Prémio João Monjardino, L'Oréal Portugal Honorary Medals for Women in Science, Prémio for the Impact of Science on the Economy and Society in Portugal, Fundação Belmiro de Azevedo Prize, Fernando Gil International Prize in Philosophy of Science, and the Maratona da Saúde prizes.</summary>
   </entry>
   <entry>
     <title>FWF ESPRIT Programme</title>
     <id>https://dulabx-company.github.io/grantscout/grants/fwf-esprit</id>
     <link href="https://www.fwf.ac.at/en/funding/portfolio/careers/esprit" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Austrian Science Fund (FWF), Austria · Austria · deadline rolling. FWF career programme for early-stage postdoctoral researchers (career stage R2): skill development and career advancement; an ESPRIT grant pays the principal investigator salary for three years. Submissions are rolling.</summary>
   </entry>
   <entry>
     <title>FWF Erwin Schroedinger Programme</title>
     <id>https://dulabx-company.github.io/grantscout/grants/fwf-erwin-schroedinger</id>
     <link href="https://www.fwf.ac.at/en/funding/portfolio/careers/erwin-schroedinger" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Austrian Science Fund (FWF), Austria · Austria · deadline rolling. FWF career programme (career stages R2-R3): a career-enhancing stay at an international research institution. Submissions are rolling.</summary>
   </entry>
   <entry>
     <title>FWF Principal Investigator Projects</title>
     <id>https://dulabx-company.github.io/grantscout/grants/fwf-principal-investigator-projects</id>
     <link href="https://www.fwf.ac.at/en/funding/portfolio/projects/principal-investigator-projects" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Austrian Science Fund (FWF), Austria · Austria · deadline rolling. FWF project funding for individual, flexible and long-term thematically open basic research (career stages R1-R4); the funding amount is not capped and the maximum funding period is four years. Submissions are rolling.</summary>
   </entry>
   <entry>
     <title>KFAS Research and Innovation Grants</title>
     <id>https://dulabx-company.github.io/grantscout/grants/kfas</id>
     <link href="https://www.kfas.org.kw/research/grants" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Kuwait Foundation for the Advancement of Sciences · GCC · deadline rolling. Kuwait Foundation for the Advancement of Sciences grant programmes covering fundamental, applied, policy and young researcher grants, plus research infrastructure. Established in 1976, KFAS is a private non-profit supporting research, training and development in science, technology and innovation.</summary>
   </entry>
   <entry>
     <title>Saudi Emerging Investigator Program</title>
     <id>https://dulabx-company.github.io/grantscout/grants/rdia-saudi-emerging-investigator</id>
     <link href="https://saudiminds.rdia.gov.sa/account/national-priorities" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Research, Development and Innovation Authority (RDIA) · Saudi Arabia · deadline rolling. Supports early-career researchers in leading their first national projects in basic and applied sciences. Aims to advance knowledge and foster career growth, helping participants transition into distinguished Principal Investigators.</summary>
   </entry>
   <entry>
     <title>Young Researchers' Career Development Programme (doctoral training)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/hr-hrzz-young-researchers-programme</id>
     <link href="https://hrzz.hr/en/young-researchers/" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Croatian Science Foundation (HRZZ) · Croatia · deadline rolling. HRZZ's Young Researchers' Career Development Programme lets scientifically active mentors include doctoral students in their projects, funding the students' gross salaries, with the primary aim of delivering a doctoral dissertation. The programme also strengthens mentoring capacities, the transfer and application of new knowledge, and postgraduate education quality.</summary>
   </entry>
   <entry>
     <title>in5 Innovation Centres</title>
     <id>https://dulabx-company.github.io/grantscout/grants/in5-innovation-centres</id>
     <link href="https://infive.ae/" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>TECOM Group (Dubai Holding) · UAE · deadline rolling. Dubai enabling platform for startups and entrepreneurs since 2013, with incubation centres for tech in Dubai Internet City, media in Dubai Production City, design in Dubai Design District and science in Dubai Science Park. Offers subsidised business setup, prototyping labs, studios and creative spaces.</summary>
   </entry>
 </feed>

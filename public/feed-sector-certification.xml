@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — certification grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:05:24Z</updated>
+  <updated>2026-12-24T02:09:47Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-certification.xml" rel="self" />
   <entry>
     <title>OP TAK Advisory III: certifications for strategic-industry supply chains</title>
     <id>https://dulabx-company.github.io/grantscout/grants/cz-mpo-optak-advisory-iii-2027</id>
     <link href="https://optak.gov.cz/poradenstvi/a-29/" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Ministry of Industry and Trade of the Czech Republic (MPO), OP TAK 2021-2027 · Czechia · deadline 2027-02-01. Call III funds advisory services so SMEs can obtain internationally recognised certifications needed to enter the supply chains of strategic industries. Allocation CZK 50 million; announced 20 August 2026, applications from 4 September 2026 to 1 February 2027 via ISKP2021+.</summary>
   </entry>
   <entry>
     <title>Excellence in Energy Efficient Design (EXEED)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/seai-exeed-programme</id>
     <link href="https://www.seai.ie/grants/business-grants/exeed" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Sustainable Energy Authority of Ireland · Ireland · deadline 2027-12-31. Grant support up to €3 million or 40% per project for large energy users to decarbonise through energy-efficient design. Covers training, design/feasibility, capital investment, and EXEED certification. Open to all organisations; typical users exceed 100,000 kWh/year. Rolling applications.</summary>
   </entry>
   <entry>
     <title>HRDF Professional Certification Support Program</title>
     <id>https://dulabx-company.github.io/grantscout/grants/hrdf-certification</id>
     <link href="https://www.hrdf.org.sa/en/" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Human Resources Development Fund · Saudi Arabia · deadline rolling. Provides financial compensation for accredited professional certifications. 13,065 beneficiaries in 2024 with approximately 114.4 million SAR in total compensation. 268 professional certifications accredited across various fields. Funding operates on reimbursement basis.</summary>
   </entry>
   <entry>
     <title>Monsha'at Academy Training</title>
     <id>https://dulabx-company.github.io/grantscout/grants/monshaat-academy-training</id>
     <link href="https://www.monshaat.gov.sa/en/academy" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Monsha'at (SME General Authority) / SDAIA · Saudi Arabia · deadline rolling. Free virtual and in-person training with SDAIA-signed certificates. Covers entrepreneurship, digital skills, business management, marketing, finance, and sector-specific topics. Open to Saudi entrepreneurs, startup founders, and SME employees. Certificates recognized by government and private sector partners.</summary>
   </entry>
   <entry>
     <title>Monsha'at Jadeer Pre-qualification Certificate</title>
     <id>https://dulabx-company.github.io/grantscout/grants/monshaat-jadeer-prequalification</id>
     <link href="https://www.monshaat.gov.sa/en/jadeer" />
-    <updated>2026-12-24T02:05:24Z</updated>
+    <updated>2026-12-24T02:09:47Z</updated>
     <summary>Monsha'at (SME General Authority) / SDAIA · Saudi Arabia · deadline rolling. Free pre-qualification that produces an SDAIA-signed certificate accepted by buyers and government entities. Helps Saudi SMEs demonstrate compliance and readiness for government contracts and corporate procurement. Digital process through the Monsha'at platform.</summary>
   </entry>
 </feed>
