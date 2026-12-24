@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — commercialisation grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:09:47Z</updated>
+  <updated>2026-12-24T02:15:13Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-commercialisation.xml" rel="self" />
   <entry>
     <title>ICURe Exploit 2027–2029</title>
     <id>https://dulabx-company.github.io/grantscout/grants/innovate-uk-icure-exploit-2027-2029</id>
     <link href="https://www.ukri.org/opportunity/icure-exploit-2027-to-2029/" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Innovate UK · EU · deadline 2027-01-15. Up to £7M over three years (FY2027–2029) for UK academic institutions to exploit university research into commercial impact. Open from 16 Nov 2026; deadline 15 Jan 2027.</summary>
   </entry>
   <entry>
     <title>Disruptive Technologies Innovation Fund Call 8</title>
     <id>https://dulabx-company.github.io/grantscout/grants/enterprise-ireland-disruptive-technologies-fund-call-8</id>
     <link href="https://www.enterprise-ireland.com/en/news/minister-burke-seeks-new-applications-for-40-million-disruptive-technologies-funding" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Enterprise Ireland · Ireland · deadline 2027-02-03. EUR 40 million competitive Call 8 for collaborative projects developing and deploying disruptive technologies on a commercial basis, geared to commercialisation over 3 to 7 years. Consortia need at least one SME among three or more partners; minimum funding request EUR 1.5 million. Deadline extended to 3 February 2027, 15:00 Irish time.</summary>
   </entry>
   <entry>
     <title>FNR TREK/JUMP - Technology Readiness and Commercialisation Funding</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lu-fnr-trekjump</id>
     <link href="https://www.fnr.lu/funding-instruments/trekjump/" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>National Research Fund (FNR) · Luxembourg · deadline 2027-03-25. FNR programme bridging research and commercialisation. TREK: TRL 3 to 4 or 4 to 5 in 12 months, up to EUR 200,000 (up to 2 consecutive grants). JUMP: TRL 6+ in 12-18 months, up to EUR 250,000, plus up to EUR 50,000 via the Ministry of Economy Entrepreneur in Residence add-on. 2027-1 call deadline 25 Mar 2027, 14:00 CET.</summary>
   </entry>
   <entry>
     <title>Commercialisation Fund</title>
     <id>https://dulabx-company.github.io/grantscout/grants/enterprise-ireland-commercialisation-fund</id>
     <link href="https://www.enterprise-ireland.com/en/supports/commercialisation-fund" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Enterprise Ireland · EU · deadline rolling. Enterprise Ireland fund to turn research into a product or business, with access to funding and supports and advice from a dedicated Commercialisation Specialist. Aimed at researchers. No application deadline is listed on the official page.</summary>
   </entry>
   <entry>
     <title>Innovation Partnership Programme</title>
     <id>https://dulabx-company.github.io/grantscout/grants/enterprise-ireland-innovation-partnership-programme</id>
     <link href="https://www.enterprise-ireland.com/en/supports/innovation-partnership-programme" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Enterprise Ireland · EU · deadline rolling. Manufacturing or internationally traded services companies based in Ireland collaborate with Irish research institutes on new or improved products, processes or services. Up to 80% of research costs, with up to 100% capital funding for large equipment. Outline proposals can be submitted at any time; the company must contribute at least 20% cash.</summary>
   </entry>
 </feed>

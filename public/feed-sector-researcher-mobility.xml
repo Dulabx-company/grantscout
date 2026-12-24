@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — researcher-mobility grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:09:47Z</updated>
+  <updated>2026-12-24T02:15:13Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-researcher-mobility.xml" rel="self" />
   <entry>
     <title>JSPS Researcher Exchange 2027 (ETAG)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-etag-jsps-researcher-exchange-2027</id>
     <link href="https://etag.ee/en/event/deadline-for-jsps-2027-call-for-researcher-exchange-programme-japanese-researcher-to-estonia/" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Estonian Research Council (ETAG) / Japan Society for the Promotion of Science (JSPS) · Estonia · deadline 2027-09-03. Brings Japanese researchers to Estonia for 6-12 months (departure 1 Apr 2027 – 31 Mar 2028). Covers airfare up to €5,000, maintenance €1,600/month, family allowance €500/month, accommodation up to €1,000/month, domestic travel €650. For positively evaluated Estonian R&amp;I institutions. Deadline 3 Sep 2027. Host institution covers research costs and overheads.</summary>
   </entry>
   <entry>
     <title>Incoming Postdoctoral Grant (ETAG)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-etag-incoming-postdoctoral-grant</id>
     <link href="https://etag.ee/en/funding/mobility-funding/incoming-postdoctoral-grant/" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Estonian Research Council (ETAG) · Estonia · deadline rolling. Funds MSCA Postdoctoral Fellowship projects hosted in Estonia. Unit cost €76,000/year (€60,800 direct + €15,200 overhead); 13.42% co-financing by host institution. Two tracks: for MSCA applicants who chose Estonia (next call early 2027 after MSCA results), and for those transferring unfunded projects to Estonia (open from May 2025). 2026 call closed.</summary>
   </entry>
 </feed>

@@ -2,83 +2,76 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — university grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:09:47Z</updated>
+  <updated>2026-12-24T02:15:13Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-university.xml" rel="self" />
   <entry>
     <title>IPDE-2026-12: German-Croatian bilateral research projects (Weave)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/hr-hrzz-ipde-2026-12-weave-germany</id>
     <link href="https://hrzz.hr/prijava/otvoreni-natjecaji/" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>[urgent] Croatian Science Foundation (HRZZ) with the German Research Foundation (DFG), Weave instrument · Croatia · deadline 2026-12-31. Under the Weave instrument, HRZZ co-finances the Croatian part of a bilateral research project led by a German partner. The German PI files the joint proposal on DFG's permanently open call; the Croatian applicant must submit to HRZZ by 31 December 2026, 17:00 CET via the EPP system (term WEAVE-2024). Croatian part funded from 60K to 200K EUR; project duration 3 years; evaluation run by DFG.</summary>
   </entry>
   <entry>
     <title>FWF doc.funds</title>
     <id>https://dulabx-company.github.io/grantscout/grants/fwf-docfunds</id>
     <link href="https://www.fwf.ac.at/en/funding/portfolio/careers/docfunds" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Austrian Science Fund (FWF), Austria · Austria · deadline 2027-02-24. FWF career programme offering attractive career opportunities for doctoral students (career stages R1-R4, including arts); the current submission window runs 3 December 2026 to 24 February 2027.</summary>
   </entry>
   <entry>
     <title>FWF doc.funds.connect</title>
     <id>https://dulabx-company.github.io/grantscout/grants/fwf-docfunds-connect</id>
     <link href="https://www.fwf.ac.at/en/funding/portfolio/careers/docfundsconnect" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Austrian Science Fund (FWF), Austria · Austria · deadline 2027-02-24. FWF career programme offering attractive career opportunities for doctoral students at universities and universities of applied sciences (career stages R1-R4, including arts); the current submission window runs 3 December 2026 to 24 February 2027.</summary>
   </entry>
   <entry>
     <title>BMFTR programme 'Research at UAS' (Research at Universities of Applied Sciences)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/bmftr-research-at-uas</id>
     <link href="https://www.bmftr.bund.de/EN/Research/ScienceSystem/HigherEducationInstitutions/ResearchAtUniversitiesOfAppliedSciences/researchatuniversitiesofappliedsciences_node.html" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Federal Ministry of Research, Technology and Space (BMFTR), with the Laender · EU · deadline rolling. Federal-Laender programme funding application-oriented research at German universities of applied sciences, across several funding lines and measures, with transfer of results into applications such as start-ups. The current 7-year agreement (2024-2030) provides EUR 493 million for project funding; since 2010 more than 135 UAS have received funding, over 1,700 projects funded by early 2024.</summary>
   </entry>
   <entry>
     <title>Doctoral scholarships via the 13 Begabtenfoerderungswerke (funded by BMFTR)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/bmftr-doctoral-scholarships</id>
     <link href="https://www.bmftr.bund.de/EN/Research/ScienceSystem/AcademicCareers/DoctoralScholarships/doctoralscholarships.html" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Federal Ministry of Research, Technology and Space (BMFTR), via the 13 Begabtenfoerderungswerke · EU · deadline rolling. Doctoral scholarships administered by the 13 Begabtenfoerderungswerke and funded by the BMFTR; the ministry does not award them directly - apply to the organisations via stipendiumplus.de. Each has a different thematic focus, and civic engagement weighs as heavily as academic performance. Monthly amounts: EUR 1,550 from the 2024/25 winter semester, EUR 1,650 from the 2025/26 winter semester.</summary>
   </entry>
   <entry>
     <title>FWF Erwin Schroedinger Programme</title>
     <id>https://dulabx-company.github.io/grantscout/grants/fwf-erwin-schroedinger</id>
     <link href="https://www.fwf.ac.at/en/funding/portfolio/careers/erwin-schroedinger" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Austrian Science Fund (FWF), Austria · Austria · deadline rolling. FWF career programme (career stages R2-R3): a career-enhancing stay at an international research institution. Submissions are rolling.</summary>
   </entry>
   <entry>
     <title>Graduation Project to Startup Transformation Program (Upgrade)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ria-upgrade-program</id>
     <link href="https://orp.moheri.gov.om/section/innovation?id=upgradeprogram" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Research and Innovation Authority (RIA) · Oman · deadline rolling. RIA Upgrade Program transforms final-year undergraduate graduation projects into innovation-based emerging companies. Provides financial, advisory, and technical support from programme partners. Targets students in higher education institutions. Includes submission process for project evaluation. Aims to build sustainable, innovation-driven startups from academic research outputs.</summary>
-  </entry>
-  <entry>
-    <title>KAUST Entrepreneurship Program</title>
-    <id>https://dulabx-company.github.io/grantscout/grants/kaust-entrepreneurship-program</id>
-    <link href="https://entrepreneurship.kaust.edu.sa/" />
-    <updated>2026-12-24T02:09:47Z</updated>
-    <summary>King Abdullah University of Science and Technology (KAUST) · Saudi Arabia · deadline rolling. KAUST's flagship entrepreneurship programme supporting deep-tech startups from research commercialization. Provides incubation, mentoring, funding access, and connections to KAUST's research ecosystem. Targets high-impact ventures in AI, biotech, energy, environment, and advanced materials. Open to KAUST students, faculty, alumni, and external Saudi-based deep-tech founders.</summary>
   </entry>
   <entry>
     <title>University Startup Accelerator Program</title>
     <id>https://dulabx-company.github.io/grantscout/grants/monshaat-university-startup-accelerator</id>
     <link href="https://www.monshaat.gov.sa/en/node/13973" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Monsha'at (Small and Medium Enterprises General Authority) · Saudi Arabia · deadline rolling. Acceleration for students, recent grads (within 2 yrs), and university staff to build investment-ready startups. With universities in Riyadh, Jeddah, Abha. 3-month in-person + 3-month virtual. Grants, workshops, mentoring, legal/accounting/marketing consulting, workspace, investor connections. Free.</summary>
   </entry>
   <entry>
     <title>University Startup Capacity Development Program</title>
     <id>https://dulabx-company.github.io/grantscout/grants/monshaat-university-startup-capacity-development</id>
     <link href="https://www.monshaat.gov.sa/en/node/12574" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Monsha'at (Small and Medium Enterprises General Authority) · Saudi Arabia · deadline rolling. National incubation for students/recent grads (within 2 yrs) to turn projects into startups. Three incubators in Riyadh, Al-Qassim, Al-Ahsa. 6-month incubation with workshops, mentoring, legal/accounting/marketing services, workspace, licensing support, investor networking. Targets early-stage tech-driven projects with initial business model. Free.</summary>
   </entry>
   <entry>
     <title>Young Researchers' Career Development Programme (doctoral training)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/hr-hrzz-young-researchers-programme</id>
     <link href="https://hrzz.hr/en/young-researchers/" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Croatian Science Foundation (HRZZ) · Croatia · deadline rolling. HRZZ's Young Researchers' Career Development Programme lets scientifically active mentors include doctoral students in their projects, funding the students' gross salaries, with the primary aim of delivering a doctoral dissertation. The programme also strengthens mentoring capacities, the transfer and application of new knowledge, and postgraduate education quality.</summary>
   </entry>
 </feed>

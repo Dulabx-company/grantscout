@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — southern-italy grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:09:47Z</updated>
+  <updated>2026-12-24T02:15:13Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-southern-italy.xml" rel="self" />
   <entry>
     <title>Fondo Cresci al Sud - Grow in the South Fund</title>
     <id>https://dulabx-company.github.io/grantscout/grants/it-invitalia-cresci-al-sud</id>
     <link href="https://www.invitalia.it/en/incentives-and-tools/grow-south-fund-fondo-cresci-al-sud" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Invitalia (Ministry of Enterprises and Made in Italy) · Italy · deadline rolling. Minority equity investments in the risk capital of SMEs with registered office and operations in the eight Southern Italian regions, supporting size growth, competitiveness and M&amp;A. Indicative co-investment range EUR 1 to 10 million per transaction; no single investment exceeds 15% of the fund's budget. Companies present themselves to Invitalia by form.</summary>
   </entry>
   <entry>
     <title>Resto al Sud 2.0 - start-up grant for under-35s in Southern Italy</title>
     <id>https://dulabx-company.github.io/grantscout/grants/it-invitalia-resto-al-sud-2</id>
     <link href="https://www.invitalia.it/incentivi-e-strumenti/resto-al-sud-20" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Invitalia (Ministry of Labour and Social Policies / Ministry of Enterprises and Made in Italy) · Italy · deadline rolling. Non-repayable voucher up to EUR 40,000 (50,000) plus 70-75% grant for investments up to EUR 200,000. For ages 18-35 (inactive/unemployed/GOL/working poor) starting self-employment in 8 Southern regions (Abruzzo, Basilicata, Calabria, Campania, Molise, Puglia, Sardegna, Sicilia). Excludes agriculture/fisheries. FSE+ 2021-2027, EUR 356.4M. Open since 2025-10-15; apply via Invitalia personal area.</summary>
   </entry>
 </feed>

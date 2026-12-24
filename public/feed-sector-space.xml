@@ -2,27 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — space grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:09:47Z</updated>
+  <updated>2026-12-24T02:15:13Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-space.xml" rel="self" />
   <entry>
     <title>Grand Solutions 2027 (Phase 1): Critical and digital technologies — space, AI and nuclear power</title>
     <id>https://dulabx-company.github.io/grantscout/grants/dk-innofond-grand-solutions-critical-digital-2027</id>
     <link href="https://danmarksinnovationsfond.dk/en/calls/grand-solutions-2027-phase-1-critical-and-digital-technologies-including-space-technologies-ai-and-nuclear-power/" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Innovation Fund Denmark · Denmark · deadline 2027-03-02. Grand Solutions 2027 phase 1 on critical and digital technologies including space technologies, AI and nuclear research: a two-phase call, Letter of Interest in e-grant from 18 December 2026, phase 1 deadline 2 March 2027. Total budget minimum DKK 239.3 million; DKK 5-30 million per project (DKK 5-10 million for nuclear research).</summary>
-  </entry>
-  <entry>
-    <title>CST Emerging Technologies Regulatory Sandbox</title>
-    <id>https://dulabx-company.github.io/grantscout/grants/cst-emerging-tech-sandbox</id>
-    <link href="https://www.cst.gov.sa/en/regulatory-sandbox" />
-    <updated>2026-12-24T02:09:47Z</updated>
-    <summary>Communications, Space and Technology Commission (CST) · Saudi Arabia · deadline rolling. Regulatory sandbox for emerging technologies in communications, space, and technology sectors. Allows startups and companies to test innovative products and services under regulatory supervision. Provides a safe environment for experimentation with CST oversight. Supports innovation in 5G/6G, satellite communications, IoT, and space technologies.</summary>
   </entry>
   <entry>
     <title>Future 100 Initiative</title>
     <id>https://dulabx-company.github.io/grantscout/grants/future100-uae</id>
     <link href="https://www.future100.ae/" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Ministry of Economy and Tourism / Government Development and the Future Office · UAE · deadline rolling. National initiative by the Ministry of Economy listing and accelerating top 100 UAE startups in future economy sectors (AI, biotech, fintech, space). Offers investor access, acceleration support, and partner ecosystem introductions. Fourth cohort opened Oct 2026.</summary>
   </entry>
 </feed>

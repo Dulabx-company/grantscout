@@ -2,34 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — events grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:09:47Z</updated>
+  <updated>2026-12-24T02:15:13Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-events.xml" rel="self" />
   <entry>
     <title>Organisation of international sports events and exhibitions in Latvia (LIAA)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lv-liaa-international-sports-events-exhibitions</id>
     <link href="https://liaa.business.gov.lv/en/support-opportunities/organisation-international-sports-events-exhibitions" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>[urgent] Investment and Development Agency of Latvia (LIAA) · Latvia · deadline 2026-12-31. Grants of up to EUR 200,000 (de minimis) at 60% to organise international sports events and exhibitions in Latvia. Events must last at least 2 consecutive days, draw 500+ foreign visitors or participants from 4+ countries, and be completed by 31 December 2026. Eligible costs include marketing, venue and land rental, technical equipment, transport rental and referee fees (EUR 15,400,000 pool).</summary>
   </entry>
   <entry>
     <title>Organisation of a major event in Latvia (LIAA)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lv-liaa-major-event-2027</id>
     <link href="https://liaa.business.gov.lv/en/support-opportunities/organisation-major-event-latvia" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Investment and Development Agency of Latvia (LIAA) · Latvia · deadline 2027-01-11. State co-financing of 30% of eligible costs for large, significant public events in Latvia under Cabinet Regulation No. 99 of 11 Feb 2025. Round 5 applications run 25 Nov 2026 to 11 Jan 2027 via business.gov.lv.</summary>
   </entry>
   <entry>
     <title>FNR RESCOM - Promoting Scientific Outcomes</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lu-fnr-rescom</id>
     <link href="https://www.fnr.lu/funding-instruments/rescom/" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>National Research Fund (FNR) · Luxembourg · deadline 2027-02-02. FNR RESCOM supports scientific events in Luxembourg: international conferences (100+ participants, 5+ countries) or lecture series (5-15 lectures/year). Open to public research institutions and authorised non-profits. Apply via grants.fnr.lu. 2027 call deadline 2 Feb 2027.</summary>
   </entry>
   <entry>
     <title>FNR PSP-Flagship - Promoting Science to the Public (Long-Term Outreach)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lu-fnr-psp-flagship</id>
     <link href="https://www.fnr.lu/funding-instruments/psp-flagship/" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>National Research Fund (FNR) · Luxembourg · deadline rolling. FNR's flagship scheme for long-term science outreach with a 3-year compulsory duration. Co-funding up to EUR 350,000-400,000 per project (exceptions may be justified), with applicant or other co-funding expected. Open to all scientific disciplines, new and ongoing projects. Calls launched periodically; applications via the FNR Online Grant Management System.</summary>
   </entry>
 </feed>

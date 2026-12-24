@@ -2,62 +2,48 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — sme grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:09:47Z</updated>
+  <updated>2026-12-24T02:15:13Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-sme.xml" rel="self" />
-  <entry>
-    <title>Cyber Security Review Grant</title>
-    <id>https://dulabx-company.github.io/grantscout/grants/enterprise-ireland-cyber-security-review-grant</id>
-    <link href="https://www.enterprise-ireland.com/en/supports/cyber-security-review-grant" />
-    <updated>2026-12-24T02:09:47Z</updated>
-    <summary>Enterprise Ireland · Ireland · deadline 2027-12-31. 80% funding of a fixed €3,000 cost for an independent cyber security review by a qualified expert, aligned with the National Cyber Security Centre framework. Covers review, structured report with prioritised action plan, and cyber security training workshop. One review per company per 12 months. Enterprise Ireland clients only. Rolling applications via Client Portal.</summary>
-  </entry>
-  <entry>
-    <title>Support Scheme for Energy Audits (SSEA)</title>
-    <id>https://dulabx-company.github.io/grantscout/grants/seai-support-scheme-energy-audits</id>
-    <link href="https://www.seai.ie/grants/business-grants/energy-audits" />
-    <updated>2026-12-24T02:09:47Z</updated>
-    <summary>Sustainable Energy Authority of Ireland · Ireland · deadline 2027-12-31. SMEs consuming under 2.8 GWh/year can claim a €2,000 voucher towards a professional energy audit from SEAI's Register of Energy Auditors. Automatic approval for eligible businesses; one voucher per applicant. Applications open year-round via the SEAI online portal.</summary>
-  </entry>
   <entry>
     <title>KfW ERP-Förderkredit Digitalisierung (511, 512)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/de-kfw-erp-digitalisierung-511-512</id>
     <link href="https://www.kfw.de/inlandsfoerderung/Unternehmen/Innovation-und-Digitalisierung/F%C3%B6rderprodukte/ERP-F%C3%B6rderkredit-Digitalisierung-(511-512)/" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>KfW Bankengruppe (KfW), ERP Fund for Reconstruction · Germany · deadline rolling. ERP loan for companies and freelancers digitalising: new hard- and software, digital business models through use of future technologies such as artificial intelligence, plus running costs. Up to EUR 25 million in level-up/high-end tiers (EUR 7.5 million basis), term up to 10 years, with a possible supplementary grant up to 5%. Apply via a financing partner bank. Rolling.</summary>
   </entry>
   <entry>
     <title>KfW ERP-Förderkredit Innovation (513, 514)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/de-kfw-erp-innovation-513-514</id>
     <link href="https://www.kfw.de/inlandsfoerderung/Unternehmen/Innovation-und-Digitalisierung/F%C3%B6rderprodukte/ERP-F%C3%B6rderkredit-Innovation-(513-514)/" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>KfW Bankengruppe (KfW), ERP Fund for Reconstruction · Germany · deadline rolling. ERP loan for companies and freelancers on innovation projects, from simple product, process or service improvements to comprehensive research and development and its implementation. Up to EUR 25 million in level-up/high-end tiers (EUR 7.5 million basis), term up to 10 years, with a possible supplementary grant up to 5%. Apply via a financing partner bank. Rolling.</summary>
   </entry>
   <entry>
     <title>KfW ERP-Förderkredit KMU (365, 366)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/de-kfw-erp-kmu-365-366</id>
     <link href="https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCndung-und-Nachfolge/F%C3%B6rderprodukte/ERP-F%C3%B6rderkredit-KMU-(365-366)/" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>KfW Bankengruppe (KfW), ERP Fund for Reconstruction · Germany · deadline rolling. ERP loan for small and medium-sized companies, founders, and successors: investments and working capital. Variant 366 is with KfW risk takeover (KfW assumes 50% of the credit risk, requiring at least two full years of financial statements); young companies under 5 years in regional development areas get a preferential rate. Rolling, applied through a financing partner bank.</summary>
   </entry>
   <entry>
     <title>KfW-Umweltprogramm (240, 241)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/de-kfw-umweltprogramm-240-241</id>
     <link href="https://www.kfw.de/inlandsfoerderung/Unternehmen/Energie-und-Umwelt/F%C3%B6rderprodukte/Umweltprogramm-(240-241)/" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>KfW Bankengruppe (KfW) · Germany · deadline rolling. Subsidised loan covering up to 100% of eligible costs, up to EUR 25 million per project, terms up to 20 years, for investments that improve the environment, contribute to climate protection, or save resources (circular economy, waste, water, air). No. 240 for companies of all sizes, No. 241 for small enterprises. Rolling, applied through a financing partner bank.</summary>
   </entry>
   <entry>
     <title>ZIM funding for R&amp;D single projects (Zentrales Innovationsprogramm Mittelstand)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/de-zim-fue-einzelprojekte</id>
     <link href="https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Bund/BMWi/fue-einzelprojekte-zim.html" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>German Federal Ministry for Economic Affairs and Energy (BMWE) — ZIM · Germany · deadline rolling. Non-repayable grant for SMEs, craft businesses and freelance offices in Germany with under 500 employees for R&amp;D single projects aiming at innovative products, processes or technical services. Grant up to 45% of eligible costs, eligible costs capped at EUR 690,000, at most 2 projects per year; applications may be submitted continuously. Rolling.</summary>
   </entry>
   <entry>
     <title>ZIM funding for businesses in R&amp;D cooperation projects (Zentrales Innovationsprogramm Mittelstand)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/de-zim-fue-kooperationsprojekte</id>
     <link href="https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Bund/BMWi/fue-kooperationsprojekte-zim.html" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>German Federal Ministry for Economic Affairs and Energy (BMWE) — ZIM · Germany · deadline rolling. Grant for companies in R&amp;D cooperation projects with other companies or research institutions, towards new products, technical services or better production processes. National grant up to 55% of eligible costs capped at EUR 560,000 per sub-project; with international partners up to 60%, total capped at EUR 3 million. Applications may be submitted continuously. Rolling.</summary>
   </entry>
 </feed>

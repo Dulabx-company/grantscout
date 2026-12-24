@@ -2,27 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — careers grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:09:47Z</updated>
+  <updated>2026-12-24T02:15:13Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-careers.xml" rel="self" />
   <entry>
     <title>Postdoc.Mobility Fellowships</title>
     <id>https://dulabx-company.github.io/grantscout/grants/snf-postdoc-mobility</id>
     <link href="https://www.snf.ch/en/XIZpfY3iVS5KRRoD/funding/careers/postdoc-mobility" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Swiss National Science Foundation (SNSF) · Switzerland · deadline 2027-02-02. Mobility fellowships for researchers who completed a doctorate and want a research stay abroad in view of a career in Switzerland. Grants cover subsistence, travel and a possible research or conference allowance; 24 months plus an optional 3 to 12 month return grant. Next deadline 02.02.2027, 17:00 CET. Final Postdoc.Mobility deadline August 2027; new postdoctoral scheme launches 2028.</summary>
   </entry>
   <entry>
     <title>FNR ATTRACT - Setting Up Independent Research Teams</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lu-fnr-attract</id>
     <link href="https://www.fnr.lu/funding-instruments/attract/" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>National Research Fund (FNR) · Luxembourg · deadline 2027-02-16. FNR advanced-career grant for researchers not yet established in Luxembourg to set up their own team at a national host institution. 2-8 years post-PhD, 5-year lifespan, up to EUR 1.5M (Starting) or EUR 2M (Consolidating). 2027 call launched 30 Jul 2026; pre-proposals closed 17 Nov 2026; full proposals 16 Feb 2027, 14:00 CET. Apply via the FNR grant system.</summary>
   </entry>
   <entry>
     <title>SNSF Starting Grants</title>
     <id>https://dulabx-company.github.io/grantscout/grants/snf-starting-grants</id>
     <link href="https://www.snf.ch/en/w728UqT1Yw256Mz2/funding/careers/snsf-starting-grants" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Swiss National Science Foundation (SNSF) · Switzerland · deadline 2027-05-04. The highest level of SNSF career funding: researchers with several years of post-PhD experience can carry out their own independent project and lead a research team in Switzerland, in any discipline. Budget up to CHF 1 million for project costs over five years, plus a separate application for own salary. The 2027 call deadline is 04.05.2027, 17:00 CEST.</summary>
   </entry>
 </feed>

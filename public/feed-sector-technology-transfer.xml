@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — technology-transfer grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:09:47Z</updated>
+  <updated>2026-12-24T02:15:13Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-technology-transfer.xml" rel="self" />
   <entry>
     <title>PR Nord-Vest 114: Support for the innovation and technology-transfer ecosystem</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ro-adrnv-114-innovation-transfer</id>
     <link href="https://regionordvest.ro/apel-prnv-2026-114-1-sprijin-pentru-ecosistemul-de-inovare-si-transfer-tehnologic/" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>North-West Regional Development Agency (ADR Nord-Vest), Regional Programme Nord-Vest 2021-2027 · Romania · deadline 2027-01-18. Call PRNV/2026/114/1 with EUR 100,000,000 (ERDF + national contribution) for R&amp;D and technology-transfer infrastructure (demo-lab, living lab, fab lab, makerspace, HPC-AI) in North-West Romania. Eligible: public/private research organisations alone or in partnership with SMEs and/or local administrative units. Applications in MySMIS from 23/11/2026 to 18/01/2027, 10:00.</summary>
   </entry>
   <entry>
     <title>Programme Scientific Research Innovation and Digitalization for Smart Transformation (PSRIDST) 2021-2027</title>
     <id>https://dulabx-company.github.io/grantscout/grants/bg-priidst-2021-2027</id>
     <link href="https://www.mi.government.bg/en/general/programme-scientific-research-innovation-and-digitalization-for-smart-transformation-2021-2027/" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Ministry of Innovation and Growth, European Regional Development Fund (ERDF) · Bulgaria · deadline 2027-12-31. ERDF programme for scientific organisations and higher education institutions with two priorities: sustainable development of Bulgaria's RDI ecosystem (research capacity, industry cooperation, technology transfer, internationalisation, regional balance) and digital transformation of the public sector. Apply via UMIS per procedure deadline, until 2027; two-stage evaluation.</summary>
   </entry>
   <entry>
     <title>Brevetti+ 2025 - non-repayable grants for the economic valorisation of patents</title>
     <id>https://dulabx-company.github.io/grantscout/grants/it-invitalia-brevetti-plus-2025</id>
     <link href="https://www.invitalia.it/en/incentives-and-tools/brevetti" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Invitalia (Ministry of Enterprises and Made in Italy) · Italy · deadline rolling. Non-repayable contribution up to EUR 140,000 (max 80% of eligible costs, 85% with gender-equality certification, 100% when jointly owned with a public research body) for micro, small and medium enterprises with Italian registered offices buying services for patent valorisation (industrialisation, organisation, technology transfer). EUR 20 million budget; de minimis. Opening since 2025-11-20.</summary>
   </entry>
   <entry>
     <title>KFAS Co-Funding Support for In-House R&amp;D</title>
     <id>https://dulabx-company.github.io/grantscout/grants/kuwait-kfas-cofunding-inhouse-rd</id>
     <link href="https://app.kfas.org.kw/coFunding%20Support%20Form/Form1.aspx" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Kuwait Foundation for the Advancement of Sciences · GCC · deadline rolling. KFAS ERD Program co-funds private sector R&amp;D: (1) feasibility studies 3-6 months; (2) R&amp;D project implementation 6 months to 2 years. For Kuwait-licensed companies (priority to KFAS-contributing shareholding companies). Requires Knowledge Provider partner. Applications to enterprisesupport@kfas.org.kw or in-person.</summary>
   </entry>
   <entry>
     <title>Spain-Japan Innovation Programme (JSIP) — bilateral technology cooperation projects</title>
     <id>https://dulabx-company.github.io/grantscout/grants/es-cdti-jsip-spain-japan</id>
     <link href="https://www.cdti.es/programas-bilaterales-japon" />
-    <updated>2026-12-24T02:09:47Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>CDTI Innovation (Spain) and NEDO (Japan) · Spain · deadline rolling. Standing bilateral Spain-Japan programme funding joint technological development, innovation and technology-transfer projects in any technical area, led by at least one Spanish company with a Japanese partner. Spanish firms can obtain soft loans covering up to 85% of the total budget with a non-repayable tranche of up to 30%.</summary>
   </entry>
 </feed>
