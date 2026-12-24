@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — market-entry grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-24T02:09:47Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-market-entry.xml" rel="self" />
+  <entry>
+    <title>Startup Platforms for new ideas, component IIa - business development support</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/pl-parp-platformy-startowe-iia-2026</id>
+    <link href="https://www.parp.gov.pl/component/grants/grants/2023-platformy-startowe-dla-nowych-pomyslow-komponent-iia---wsparcie-rozwoju-dzialalnosci-gospodarczej-startupu" />
+    <updated>2026-12-24T02:09:47Z</updated>
+    <summary>Polish Agency for Enterprise Development (PARP) · Poland · deadline 2027-02-02. Support (max PLN 600,000) for micro and small startups in Eastern Poland that completed incubation on a FEPW Startup Platform, to develop an innovative product and reach first sale. Call extended to 2 Feb 2027.</summary>
+  </entry>
+  <entry>
+    <title>Individual Participation in International Exhibitions</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/saudi-exports-exhibitions</id>
+    <link href="https://www.saudiexports.sa/en/programs/international-exhibitions" />
+    <updated>2026-12-24T02:09:47Z</updated>
+    <summary>Saudi Export Development Authority (Saudi Exports) · Saudi Arabia · deadline rolling. Reimbursement to beneficiaries for identifying new business opportunities through participation in selected international and trade exhibitions. Covers 65% of eligible activity costs, with a maximum of SAR 400,000 per exhibition per application and a yearly cap of SAR 1,000,000. Supports Saudi SMEs in global market expansion.</summary>
+  </entry>
+</feed>

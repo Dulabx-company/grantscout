@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — design grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-24T02:09:47Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-design.xml" rel="self" />
+  <entry>
+    <title>Excellence in Energy Efficient Design (EXEED)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/seai-exeed-programme</id>
+    <link href="https://www.seai.ie/grants/business-grants/exeed" />
+    <updated>2026-12-24T02:09:47Z</updated>
+    <summary>Sustainable Energy Authority of Ireland · Ireland · deadline 2027-12-31. Grant support up to €3 million or 40% per project for large energy users to decarbonise through energy-efficient design. Covers training, design/feasibility, capital investment, and EXEED certification. Open to all organisations; typical users exceed 100,000 kWh/year. Rolling applications.</summary>
+  </entry>
+  <entry>
+    <title>Design in Saudi Arabia with AI Initiative</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/rdia-design-saudi-ai</id>
+    <link href="https://rdia.gov.sa/en/design-saudi-ai" />
+    <updated>2026-12-24T02:09:47Z</updated>
+    <summary>Research, Development and Innovation Authority (RDIA) with Qualcomm and Aramco · Saudi Arabia · deadline rolling. Supports early-stage startups from design through to commercialization, offering financial grants of $10,670 (around SAR 40,000) and reimbursements of up to $5,335 (around SAR 20,000) for patent applications. Collaboration between RDIA, Qualcomm, and Aramco to catalyze local AI innovation in Saudi Arabia.</summary>
+  </entry>
+  <entry>
+    <title>Monsha'at Virtual Lab Support Vouchers</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/monshaat-virtual-lab-vouchers</id>
+    <link href="https://www.monshaat.gov.sa/en/virtual-lab" />
+    <updated>2026-12-24T02:09:47Z</updated>
+    <summary>Monsha'at (SME General Authority) · Saudi Arabia · deadline rolling. Vouchers covering part or all of prototyping service costs including 3D printing, design/modelling, and manufacturing advice. For entrepreneurs and idea owners in Saudi Arabia, including students. Vouchers spent only with service providers listed on the Virtual Lab platform; assessed on innovation, documentation, commercial viability and scalability.</summary>
+  </entry>
+  <entry>
+    <title>in5 Innovation Centres</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/in5-innovation-centres</id>
+    <link href="https://infive.ae/" />
+    <updated>2026-12-24T02:09:47Z</updated>
+    <summary>TECOM Group (Dubai Holding) · UAE · deadline rolling. Dubai enabling platform for startups and entrepreneurs since 2013, with incubation centres for tech in Dubai Internet City, media in Dubai Production City, design in Dubai Design District and science in Dubai Science Park. Offers subsidised business setup, prototyping labs, studios and creative spaces.</summary>
+  </entry>
+</feed>

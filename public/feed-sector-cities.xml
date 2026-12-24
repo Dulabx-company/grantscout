@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — cities grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T01:20:35Z</updated>
+  <updated>2026-12-24T02:15:13Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-cities.xml" rel="self" />
   <entry>
     <title>Driving Urban Transitions DUT 2027 transnational call on future cities (ANR)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/fr-anr-dut-2027</id>
     <link href="https://anr.fr/fr/detail/call/cinquieme-edition-de-lappel-a-projets-transnational-dans-le-cadre-du-partenariat-europeen-driving-u/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Agence nationale de la recherche (ANR), Driving Urban Transitions partnership · France · deadline 2027-04-15. Fifth Driving Urban Transitions transnational call financing research and innovation projects on international urban challenges to help cities transition to a more sustainable and functioning economy. Pre-proposals by 17 November 2026; full proposals close 15 April 2027, 13:00 CEST.</summary>
   </entry>
   <entry>
     <title>EU Missions 2027 calls (ETAG)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-etag-eu-missions-2027</id>
     <link href="https://etag.ee/en/cooperation/horizon-europe/eu-missions/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Estonian Research Council (ETAG) · Estonia · deadline 2027-10-07. ETAG supports Estonian participation in Horizon Europe Missions 2027 calls (Climate Adaptation, Cancer, Oceans, Cities, Soil). Calls open 9 Feb 2027, deadline 7 Oct 2027. ETAG provides preparation assistance and support for brokerage event travel. Estonian organisations have secured €286M in HEU since 2022 across ~600 projects.</summary>
   </entry>
 </feed>

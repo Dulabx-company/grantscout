@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — upskilling grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-24T02:09:47Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-upskilling.xml" rel="self" />
+  <entry>
+    <title>IDA Ireland Training Grant</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/ida-ireland-training-grant</id>
+    <link href="https://idaireland.com/doing-business-in-ireland/grants-supports/training-and-upskilling-grants" />
+    <updated>2026-12-24T02:09:47Z</updated>
+    <summary>[urgent] IDA Ireland · Ireland · deadline 2026-12-31. Co-funds client company training plans up to 50% of eligible costs, maximum €3 million over 3 years. Focus areas: digitisation (AI, IoT, robotics, cloud, data), sustainability &amp; climate action, innovation management, organisational agility &amp; resilience. For existing employees of IDA Ireland client companies (minimum 250 staff or 10% of workforce trained). Apply via IDA Project Executive.</summary>
+  </entry>
+  <entry>
+    <title>HRDF Professional Certification Support Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/hrdf-certification</id>
+    <link href="https://www.hrdf.org.sa/en/" />
+    <updated>2026-12-24T02:09:47Z</updated>
+    <summary>Human Resources Development Fund · Saudi Arabia · deadline rolling. Provides financial compensation for accredited professional certifications. 13,065 beneficiaries in 2024 with approximately 114.4 million SAR in total compensation. 268 professional certifications accredited across various fields. Funding operates on reimbursement basis.</summary>
+  </entry>
+  <entry>
+    <title>HRDF Training Support Programme</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/hrdf-training-support</id>
+    <link href="https://www.hrdf.org.sa/en/support-programs/training" />
+    <updated>2026-12-24T02:09:47Z</updated>
+    <summary>Human Resources Development Fund (HRDF / Hadaf) · Saudi Arabia · deadline rolling. Supports private sector companies in training and upskilling Saudi employees. Covers a portion of training costs for approved programmes aligned with national skills priorities. Includes digital skills, technical training, leadership development, and sector-specific certifications. Applications through the HRDF portal.</summary>
+  </entry>
+  <entry>
+    <title>Monsha'at Academy Training</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/monshaat-academy-training</id>
+    <link href="https://www.monshaat.gov.sa/en/academy" />
+    <updated>2026-12-24T02:09:47Z</updated>
+    <summary>Monsha'at (SME General Authority) / SDAIA · Saudi Arabia · deadline rolling. Free virtual and in-person training with SDAIA-signed certificates. Covers entrepreneurship, digital skills, business management, marketing, finance, and sector-specific topics. Open to Saudi entrepreneurs, startup founders, and SME employees. Certificates recognized by government and private sector partners.</summary>
+  </entry>
+</feed>

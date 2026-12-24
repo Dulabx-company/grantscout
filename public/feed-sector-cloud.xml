@@ -2,27 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — cloud grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T01:20:35Z</updated>
+  <updated>2026-12-24T02:15:13Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-cloud.xml" rel="self" />
   <entry>
     <title>FCT Advanced Computing Projects 7th ed. — A2/A3 access, lot B fast track</title>
     <id>https://dulabx-company.github.io/grantscout/grants/pt-fct-computacao-avancada-7a1-2027</id>
     <link href="https://www.fct.pt/concursos/concurso-de-projetos-de-computacao-avancada-7-ed-a2-a3-lote-b-via-rapida" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Fundação para a Ciência e a Tecnologia (FCT), Portugal · Portugal · deadline 2027-01-19. 7th edition of FCT's Advanced Computing Projects call reallocates National Advanced Computing Network (RNCA) resources. A2 (regular) and A3 (larger) access types, fast track with technical validation only, for teams with consolidated experience using Deucalion, Cirrus+, Stratus or MareNostrum5 for 12 months. Lot B applications 17/11/2026 to 19/01/2027 17:00; later lots run to Sep 2027.</summary>
   </entry>
   <entry>
     <title>Voucher Cloud &amp; Cybersecurity - non-repayable grant for SMEs and professionals</title>
     <id>https://dulabx-company.github.io/grantscout/grants/it-invitalia-voucher-cloud-cybersecurity</id>
     <link href="https://www.invitalia.it/incentivi-e-strumenti/voucher-cloud-e-cybersecurity" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Invitalia (Ministry of Enterprises and Made in Italy) · Italy · deadline 2027-01-20. Non-repayable grant up to 50% eligible expenses (max EUR 20,000) for SMEs/self-employed buying cloud/cybersecurity solutions (hardware, software, IaaS, PaaS, SaaS, config/monitoring). Requires 30 Mbps connectivity. Budget EUR 150M (EUR 71M for Southern regions). Apply: compile from 2026-10-20, submit 2026-11-10 to 2027-01-20 via Invitalia platform.</summary>
   </entry>
   <entry>
     <title>PNRR Digital Transition Fund - equity for digital start-ups via CDP Venture Capital</title>
     <id>https://dulabx-company.github.io/grantscout/grants/it-mimit-pnrr-digital-transition-fund</id>
     <link href="https://www.mimit.gov.it/index.php/it/pnrr/progetti-pnrr/pnrr-finanziamento-di-start-up" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Ministry of Enterprises and Made in Italy (MIMIT), managed by CDP Venture Capital SGR · Italy · deadline rolling. EUR 400M capital injection into Digital Transition Fund (DTF) managed by CDP Venture Capital SGR under PNRR M4C2 I3.2. Supports start-ups/SMEs in digital transition: AI, cloud, healthcare, Industry 4.0, cybersecurity, fintech, blockchain. DTF provides equity, quasi-equity, debt/quasi-debt directly or via fund-of-funds. Investment calls on MIMIT site (latest Jan 2025). DNSH compliance required.</summary>
   </entry>
 </feed>

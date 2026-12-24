@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — international grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T01:20:35Z</updated>
+  <updated>2026-12-24T02:15:13Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-international.xml" rel="self" />
   <entry>
     <title>Eureka GlobalStars-Ausschreibung mit Japan 2026/27</title>
     <id>https://dulabx-company.github.io/grantscout/grants/at-ffg-eureka-globalstars-japan-2026</id>
     <link href="https://www.ffg.at/europa/ausschreibungen/eureka-japan-2026" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>FFG — Austrian Research Promotion Agency · Austria · deadline 2027-01-20. Open-theme Eureka GlobalStars call with Japan, for market-oriented experimental development (TRL 5-7). Open 07.10.2026-20.01.2027; minimum consortium one independent company each from Austria and Japan; FFG support up to EUR 1,000,000 (Austria national eCall application due 15.12.2026).</summary>
   </entry>
   <entry>
     <title>FNR INTER - International Research Co-Funding</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lu-fnr-inter</id>
     <link href="https://www.fnr.lu/funding-instruments/inter/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>National Research Fund (FNR) · Luxembourg · deadline rolling. FNR's main instrument for co-funding international research collaborations led by foreign agencies (UKRI, NWO, ANR, DFG, NSF), including WEAVE partner agencies. Applications via the FNR Online Grant Management System at grants.fnr.lu, at latest 7 working days after the lead agency's deadline. FNR funding page lists INTER as ongoing.</summary>
   </entry>
 </feed>

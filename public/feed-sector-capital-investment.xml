@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — capital-investment grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-24T02:09:47Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-capital-investment.xml" rel="self" />
+  <entry>
+    <title>Excellence in Energy Efficient Design (EXEED)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/seai-exeed-programme</id>
+    <link href="https://www.seai.ie/grants/business-grants/exeed" />
+    <updated>2026-12-24T02:09:47Z</updated>
+    <summary>Sustainable Energy Authority of Ireland · Ireland · deadline 2027-12-31. Grant support up to €3 million or 40% per project for large energy users to decarbonise through energy-efficient design. Covers training, design/feasibility, capital investment, and EXEED certification. Open to all organisations; typical users exceed 100,000 kWh/year. Rolling applications.</summary>
+  </entry>
+  <entry>
+    <title>Nuova Sabatini - financing for capital assets</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/it-mimit-nuova-sabatini</id>
+    <link href="https://www.mimit.gov.it/en/single-digital-market/funding-a-business-access-to-finance" />
+    <updated>2026-12-24T02:09:47Z</updated>
+    <summary>Ministry of Enterprises and Made in Italy (MIMIT), managed with Invitalia · Italy · deadline rolling. MIMIT scheme facilitating access to credit for micro, small and medium enterprises, supporting investment in the purchase or leasing of machinery, equipment, plant, capital assets and software or digital technology. Managed by MIMIT with technical support from Invitalia; applications follow the instructions on the official application pages. Page updated 24 April 2026.</summary>
+  </entry>
+</feed>

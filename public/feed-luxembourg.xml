@@ -2,90 +2,90 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — Luxembourg grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T01:20:35Z</updated>
+  <updated>2026-12-24T02:15:13Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-luxembourg.xml" rel="self" />
   <entry>
     <title>FNR RESCOM - Promoting Scientific Outcomes</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lu-fnr-rescom</id>
     <link href="https://www.fnr.lu/funding-instruments/rescom/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>National Research Fund (FNR) · Luxembourg · deadline 2027-02-02. FNR RESCOM supports scientific events in Luxembourg: international conferences (100+ participants, 5+ countries) or lecture series (5-15 lectures/year). Open to public research institutions and authorised non-profits. Apply via grants.fnr.lu. 2027 call deadline 2 Feb 2027.</summary>
   </entry>
   <entry>
     <title>FNR ATTRACT - Setting Up Independent Research Teams</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lu-fnr-attract</id>
     <link href="https://www.fnr.lu/funding-instruments/attract/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>National Research Fund (FNR) · Luxembourg · deadline 2027-02-16. FNR advanced-career grant for researchers not yet established in Luxembourg to set up their own team at a national host institution. 2-8 years post-PhD, 5-year lifespan, up to EUR 1.5M (Starting) or EUR 2M (Consolidating). 2027 call launched 30 Jul 2026; pre-proposals closed 17 Nov 2026; full proposals 16 Feb 2027, 14:00 CET. Apply via the FNR grant system.</summary>
   </entry>
   <entry>
     <title>FNR PSP-Classic - Promoting Science to the Public</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lu-fnr-psp-classic</id>
     <link href="https://www.fnr.lu/funding-instruments/psp/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>National Research Fund (FNR) · Luxembourg · deadline 2027-03-02. PSP-Classic funds projects that bring science into interactive contact with school children, students and the wider public. The FNR co-finances EUR 1,000 to EUR 60,000 per application (generally EUR 60,000 maximum per year). Open to researchers, teachers, private individuals, non-profit organisations and foundations. Open-call deadline 2 Mar 2027, 14:00 CET per the FNR funding page.</summary>
   </entry>
   <entry>
     <title>FNR TREK/JUMP - Technology Readiness and Commercialisation Funding</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lu-fnr-trekjump</id>
     <link href="https://www.fnr.lu/funding-instruments/trekjump/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>National Research Fund (FNR) · Luxembourg · deadline 2027-03-25. FNR programme bridging research and commercialisation. TREK: TRL 3 to 4 or 4 to 5 in 12 months, up to EUR 200,000 (up to 2 consecutive grants). JUMP: TRL 6+ in 12-18 months, up to EUR 250,000, plus up to EUR 50,000 via the Ministry of Economy Entrepreneur in Residence add-on. 2027-1 call deadline 25 Mar 2027, 14:00 CET.</summary>
   </entry>
   <entry>
     <title>FNR CORE - Multi-Annual Thematic Research Programme</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lu-fnr-core</id>
     <link href="https://www.fnr.lu/funding-instruments/core/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>National Research Fund (FNR) · Luxembourg · deadline 2027-04-20. FNR's central multi-annual thematic research programme, peer-reviewed by international reviewers. Funding range EUR 240,000-780,000 for a three-year project (pro-rata for shorter), 2026 call capped at EUR 2.8M. Bilateral/trilateral projects with DFG, SNF, FWF, FWO, FNRS, GACR, NCN, Formas, NWO under the lead-agency principle. Open-call deadline 20 Apr 2027, 14:00 CET (FNR funding page).</summary>
   </entry>
   <entry>
     <title>Aid for research and development (R&amp;D) projects - Ministry of the Economy</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lu-meco-rd-projects</id>
     <link href="https://luxinnovation.lu/fund/rdi-law/industrial-research-projects" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Ministry of the Economy · Luxembourg · deadline rolling. Ministry of the Economy state aid for industrial research and experimental development projects in Luxembourg, under the Law of 6 June 2025. Maximum aid rates: industrial research 60% SMEs, 50% large; experimental development 40% SMEs, 30% large; plus a 15% competitive-call bonus. Applications are simple-procedure; Luxinnovation supports applicants to submission.</summary>
   </entry>
   <entry>
     <title>FNR INTER - International Research Co-Funding</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lu-fnr-inter</id>
     <link href="https://www.fnr.lu/funding-instruments/inter/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>National Research Fund (FNR) · Luxembourg · deadline rolling. FNR's main instrument for co-funding international research collaborations led by foreign agencies (UKRI, NWO, ANR, DFG, NSF), including WEAVE partner agencies. Applications via the FNR Online Grant Management System at grants.fnr.lu, at latest 7 working days after the lead agency's deadline. FNR funding page lists INTER as ongoing.</summary>
   </entry>
   <entry>
     <title>FNR Open Access Fund - Article Processing Charges</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lu-fnr-open-access-fund</id>
     <link href="https://www.fnr.lu/funding-instruments/open-access-fund/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>National Research Fund (FNR) · Luxembourg · deadline rolling. FNR Open Access Fund covers article processing charges (APCs) for peer-reviewed Open Access publications reporting results of FNR-funded projects (funding decisions from 1 Jan 2017, plus PRIDE 2016-call exceptions). Submissions are real-time through the ChronosHub platform at fnr.chronoshub.io; there is no fixed call deadline.</summary>
   </entry>
   <entry>
     <title>FNR PSP-Flagship - Promoting Science to the Public (Long-Term Outreach)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lu-fnr-psp-flagship</id>
     <link href="https://www.fnr.lu/funding-instruments/psp-flagship/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>National Research Fund (FNR) · Luxembourg · deadline rolling. FNR's flagship scheme for long-term science outreach with a 3-year compulsory duration. Co-funding up to EUR 350,000-400,000 per project (exceptions may be justified), with applicant or other co-funding expected. Open to all scientific disciplines, new and ongoing projects. Calls launched periodically; applications via the FNR Online Grant Management System.</summary>
   </entry>
   <entry>
     <title>Financial aid for SME innovation - Ministry of the Economy</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lu-meco-sme-innovation-aid</id>
     <link href="https://luxinnovation.lu/fund/rdi-law/innovation-aid" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Ministry of the Economy · Luxembourg · deadline rolling. Ministry of the Economy support for SMEs acquiring, validating or defending intellectual property (patents, licences, know-how), hosting highly qualified staff from research organisations or large companies, and non-recurrent external innovation consultancy. Up to 50% co-funding, higher in exceptional cases.</summary>
   </entry>
   <entry>
     <title>Financial aid for the creation of spin-offs from public research - Ministry of the Economy</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lu-meco-spin-off-aid</id>
     <link href="https://luxinnovation.lu/fund/rdi-law/creation-spin-offs" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Ministry of the Economy · Luxembourg · deadline rolling. Ministry of the Economy aid for spin-offs from Luxembourg public research organisations: up to 80% of eligible operating costs over max 18 months before first fundraising, capped at EUR 200,000. Requires EUR 15,000 paid-up capital, SA/SARL, technology licence from public research, and 20% private financing.</summary>
   </entry>
   <entry>
     <title>Financial aid for young innovative enterprises (YIE) - Ministry of the Economy</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lu-meco-young-innovative-enterprise</id>
     <link href="https://luxinnovation.lu/fund/rdi-law/young-innovative-enterprise" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Ministry of the Economy · Luxembourg · deadline rolling. Young Innovative Enterprise co-matching grant from the Ministry of the Economy for companies younger than 5 years that recently received new private capital, to enter a growth phase. Up to EUR 1,000,000 non-dilutive support; requires a Luxinnovation certificate as an innovative enterprise, with R&amp;D expenses at least 15% of total operating expenses in one of the last three years.</summary>
   </entry>
 </feed>

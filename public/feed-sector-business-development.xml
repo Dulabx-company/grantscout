@@ -2,48 +2,48 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — business-development grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T01:20:35Z</updated>
+  <updated>2026-12-24T02:15:13Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-business-development.xml" rel="self" />
   <entry>
     <title>Deep tech start-up business development support (EIS)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-eis-deep-tech-startup-support</id>
     <link href="https://eis.ee/toetused/iduettevotja-toetus/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Estonian Business and Innovation Agency (EIS / Enterprise Estonia) · Estonia · deadline 2027-06-01. Supports early-stage business development of deep tech start-ups (AI, biotech, quantum, photonics, medtech, space tech). Max grant €100,000, ≥25% self-financing. 2026 round closed; next Q2 2027. For micro/small Estonian companies ≤7 years old, ≥2 FTEs. Covers market validation, internationalisation, investor search, IP analysis, regulatory compliance.</summary>
   </entry>
   <entry>
     <title>Women TechEU (ETAG)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-etag-women-techeu</id>
     <link href="https://etag.ee/en/news/women-entrepreneurs-invited-to-apply-for-the-women-techeu-programme/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>European Innovation Council / Estonian Research Council (ETAG) · Estonia · deadline 2027-07-08. Supports early-stage deep-tech companies founded/co-founded by women in leadership. Grant €75,000 plus 6-month business development programme (mentoring, coaching, investor connections). Continuously open call with four evaluation deadlines through 2026-2027; final eligibility check 14 Jun 2027, final application 8 Jul 2027. Nine Estonian women entrepreneurs funded since 2022.</summary>
   </entry>
   <entry>
     <title>Business development grant (EIS)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-eis-business-development-grant</id>
     <link href="https://eis.ee/en/services/business-development-grant/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Estonian Business and Innovation Agency (EIS / Enterprise Estonia) · Estonia · deadline rolling. Supports implementing a company's comprehensive development plan to raise competitiveness, value added and exports. Grants of EUR 100,000-500,000 cover up to 50% of eligible costs for Estonian-registered companies; 2026 budget EUR 3,000,000, processed in submission order. A mandatory preliminary consultation (registration currently suspended) must be completed before applying.</summary>
   </entry>
   <entry>
     <title>CzechInvest CzechStarter - seven-month mentoring for early startups</title>
     <id>https://dulabx-company.github.io/grantscout/grants/cz-czechinvest-czechstarter</id>
     <link href="https://czechinvest.gov.cz/en/Startups/Develop-your-business/CzechStarter" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>CzechInvest (Business and Investment Development Agency) · Czechia · deadline rolling. CzechStarter is a seven-month programme helping startups break through on the Czech market and prepare for foreign expansion, with up to 350 hours of mentoring (first 100 hours covered, VAT payable) and tailored support worth a maximum of CZK 800,000 over the programme.</summary>
   </entry>
   <entry>
     <title>Enterprise Development Programme (EIS)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-eis-enterprise-development-programme</id>
     <link href="https://eis.ee/en/services/enterprise-development-programme/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Estonian Business and Innovation Agency (EIS / Enterprise Estonia) · Estonia · deadline rolling. Development programme supporting a company's strategic plan and international competitiveness, with a personal client manager from the mandatory preliminary consultation through implementation. Max grant EUR 500,000 per project, at least 55% self-financing. For Estonian-registered companies operating at least two years with at least eight full-time employees.</summary>
   </entry>
   <entry>
     <title>Grant for implementing a development plan for creative entrepreneurs (EIS)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-eis-creative-entrepreneurs-development-plan-grant</id>
     <link href="https://eis.ee/en/services/grant-for-the-implementation-of-a-development-plan-for-creative-entrepreneurs/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:15:13Z</updated>
     <summary>Estonian Business and Innovation Agency (EIS / Enterprise Estonia) · Estonia · deadline rolling. Ongoing support for SMEs in creative entrepreneurship or related sectors in Estonia (architecture, audiovisual, design, publishing, music, advertising and others). Maximum grant EUR 100,000 with at least 30% self-financing; covers personnel, product/service/technology development and sales and marketing activities.</summary>
   </entry>
 </feed>
