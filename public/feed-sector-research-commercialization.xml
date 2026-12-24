@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — research-commercialization grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-24T02:05:24Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-research-commercialization.xml" rel="self" />
+  <entry>
+    <title>Innovation Centers Support Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/ria-innovation-centers-support</id>
+    <link href="https://orp.moheri.gov.om/section/innovation?id=innovation_centers" />
+    <updated>2026-12-24T02:05:24Z</updated>
+    <summary>Research and Innovation Authority (RIA) · Oman · deadline rolling. RIA Innovation Centers Support Program establishes new innovation centres and empowers existing ones in higher education institutions. Develops infrastructure/operational capabilities, provides incubation/acceleration/support. Transforms research outputs into knowledge-based startups. Regulatory guide in Arabic. Supports innovators, researchers, entrepreneurs with commercialisation pathway.</summary>
+  </entry>
+  <entry>
+    <title>KAUST Entrepreneurship Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/kaust-entrepreneurship-program</id>
+    <link href="https://entrepreneurship.kaust.edu.sa/" />
+    <updated>2026-12-24T02:05:24Z</updated>
+    <summary>King Abdullah University of Science and Technology (KAUST) · Saudi Arabia · deadline rolling. KAUST's flagship entrepreneurship programme supporting deep-tech startups from research commercialization. Provides incubation, mentoring, funding access, and connections to KAUST's research ecosystem. Targets high-impact ventures in AI, biotech, energy, environment, and advanced materials. Open to KAUST students, faculty, alumni, and external Saudi-based deep-tech founders.</summary>
+  </entry>
+</feed>

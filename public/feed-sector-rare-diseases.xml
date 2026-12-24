@@ -2,27 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — rare-diseases grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T01:20:35Z</updated>
+  <updated>2026-12-24T02:05:24Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-rare-diseases.xml" rel="self" />
   <entry>
     <title>BNSF-1.031: ERDERA Call 2026 - rare diseases</title>
     <id>https://dulabx-company.github.io/grantscout/grants/bg-bnsf-erdera-call-2026</id>
     <link href="https://eumis2020.government.bg/en/4b47590d/ProcedureNims/Info/64d50a33-609b-45c5-895a-be57a77272af" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Bulgarian National Science Fund (BNSF), European Rare Diseases Research Alliance (ERDERA) · Bulgaria · deadline 2027-02-01. Third ERDERA joint transnational call, Catalysing Collaborative Research for Recently Identified Rare Diseases: diseases first described in peer-reviewed literature on or after 1 January 2010. Covers natural history and registries, biomarkers, disease models, and pathophysiology. Bulgarian research organisations apply in international consortia; proposals via UMIS by 17:00 on 01/02/2027.</summary>
   </entry>
   <entry>
     <title>ERDERA 2027: Catalysing collaborative research for recently identified rare diseases</title>
     <id>https://dulabx-company.github.io/grantscout/grants/anr-erdera-2027</id>
     <link href="https://anr.fr/en/call-for-proposals-details/call/erdera-2027-catalysing-collaborative-research-for-recently-identified-rare-diseases/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Agence nationale de la recherche (ANR), European Rare Diseases Research Alliance (ERDERA) · EU · deadline 2027-06-24. Third ERDERA joint transnational call on recently identified rare diseases: collaborative research for diseases first reported in peer-reviewed literature on or after 1 January 2010 and registered in Orphanet. Pre-proposals by 01/02/2027; full proposals by 24/06/2027. Topics include natural history, biomarkers, models and pathophysiology.</summary>
   </entry>
   <entry>
     <title>ERDERA ECTC2026: Multinational clinical trials for rare diseases (UEFISCDI)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ro-uefiscdi-erdera-ectc2026</id>
     <link href="https://uefiscdi.gov.ro/european-rare-disease-research-alliance-erdera" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Executive Agency for Higher Education, Research, Development and Innovation Funding (UEFISCDI), European Rare Disease Research Alliance (ERDERA) · Romania · deadline rolling. ERDERA clinical trials call (ECTC2026) supporting multinational interventional clinical studies for rare diseases to generate robust clinical evidence and, where relevant, regulatory-grade data. Priority (not eligibility) areas: paediatric rare diseases, rapidly progressing rare diseases, and rare diseases with no approved treatment or substantial unmet need. Contact UEFISCDI for call details.</summary>
   </entry>
 </feed>

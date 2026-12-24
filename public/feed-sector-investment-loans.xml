@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — investment-loans grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T01:20:35Z</updated>
+  <updated>2026-12-24T02:05:24Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-investment-loans.xml" rel="self" />
   <entry>
     <title>National Champions combined loan (GINOP Plusz-1.4.5-25)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/hu-ginop-plusz-145-25-national-champions-combined-loan</id>
     <link href="https://www.mfb.hu/backend/documents/MFB_Nemzeti_Bajnokok_termeklap_A4_20260409_2.pdf" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>[urgent] Hungarian Development Bank (MFB), Széchenyi Plan Plus · Hungary · deadline 2026-12-31. Combined interest-free loan plus up to 45% non-repayable grant for SMEs outside Budapest (HUF 150m-1bn per firm; at least 5 staff, 3 closed years, HUF 100m+ revenue, supplier, exporter or growth potential). MFB product sheet: applications by 31/12/2026 via MFB Pont Plusz.</summary>
   </entry>
   <entry>
     <title>SME and water-utility energy-efficiency loan (KEHOP Plusz-4.1.6-25)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/hu-kehop-plusz-416-25-sme-energy-efficiency-loan</id>
     <link href="https://mfb.hu/backend/documents/MFB_KEHOP_416_25_termeklap_202512.pdf" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Hungarian Development Bank (MFB) · Hungary · deadline 2027-05-31. Interest-free (0%) loan for micro/small/medium enterprises and water utilities outside Budapest (HUF 10-500m, at least 10% own funds, min. 30% primary-energy saving) for building or process energy-efficiency upgrades. MFB sheet: applications 02/02/2026 to 31/05/2027 via MFB Pont Plusz.</summary>
   </entry>
   <entry>
     <title>SME Technology Budapest Plusz loan (GINOP Plusz-1.4.4-24)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/hu-ginop-plusz-144-24-sme-technology-budapest-loan</id>
     <link href="https://www.palyazat.gov.hu/programok/szechenyi-terv-plusz/ginop-plusz/ginop-plusz-144-24/alapadatok" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Hungarian Development Bank (MFB), Széchenyi Plan Plus · Hungary · deadline 2027-06-30. Interest-free (0% fixed) financial-instrument loan for Budapest-based micro, small and medium enterprises: HUF 5-250 million, 90% support intensity, budget HUF 73,185,414,649. Purpose: strengthen SME product/service development capacity, energy-efficiency investments and S3-aligned projects. Applications to 30 Jun 2027.</summary>
   </entry>
   <entry>
     <title>SME Technology Plusz loan (GINOP Plusz-1.4.3-24)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/hu-ginop-plusz-143-24-sme-technology-plusz-loan</id>
     <link href="https://www.palyazat.gov.hu/programok/szechenyi-terv-plusz/ginop-plusz/ginop-plusz-143-24/alapadatok" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Hungarian Development Bank (MFB), Széchenyi Plan Plus · Hungary · deadline 2027-06-30. Interest-free (0% fixed) financial-instrument loan for Hungarian micro, small and medium enterprises outside Budapest: HUF 5-250 million per enterprise, 90% support intensity, budget HUF 155,540,000,000. Purpose: raise SME productivity and added value through technological and organisational renewal. Applications to 30 Jun 2027.</summary>
   </entry>
   <entry>
     <title>SME digitalisation loan (DIMOP Plusz-1.2.3/B-24)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/hu-dimop-plusz-123b-24-sme-digitalisation-loan</id>
     <link href="https://www.palyazat.gov.hu/programok/szechenyi-terv-plusz/dimop-plusz/dimop-plusz-123b-24/alapadatok" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Hungarian Development Bank (MFB), Széchenyi Plan Plus · Hungary · deadline 2027-06-30. 0% financial-instrument loan for medium and small enterprises with at least low digital intensity adopting advanced digital solutions: HUF 20-200 million, 90% support intensity, budget HUF 6,950,000,000. Applications from 5 Dec 2024 to 30 Jun 2027.</summary>
   </entry>
 </feed>

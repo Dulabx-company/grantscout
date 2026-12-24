@@ -2,34 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — outreach grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T01:20:35Z</updated>
+  <updated>2026-12-24T02:05:24Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-outreach.xml" rel="self" />
   <entry>
     <title>FNR RESCOM - Promoting Scientific Outcomes</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lu-fnr-rescom</id>
     <link href="https://www.fnr.lu/funding-instruments/rescom/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>National Research Fund (FNR) · Luxembourg · deadline 2027-02-02. FNR RESCOM supports scientific events in Luxembourg: international conferences (100+ participants, 5+ countries) or lecture series (5-15 lectures/year). Open to public research institutions and authorised non-profits. Apply via grants.fnr.lu. 2027 call deadline 2 Feb 2027.</summary>
   </entry>
   <entry>
     <title>FNR PSP-Classic - Promoting Science to the Public</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lu-fnr-psp-classic</id>
     <link href="https://www.fnr.lu/funding-instruments/psp/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>National Research Fund (FNR) · Luxembourg · deadline 2027-03-02. PSP-Classic funds projects that bring science into interactive contact with school children, students and the wider public. The FNR co-finances EUR 1,000 to EUR 60,000 per application (generally EUR 60,000 maximum per year). Open to researchers, teachers, private individuals, non-profit organisations and foundations. Open-call deadline 2 Mar 2027, 14:00 CET per the FNR funding page.</summary>
   </entry>
   <entry>
     <title>FCT Special Support (Outros Apoios)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/pt-fct-outros-apoios</id>
     <link href="https://www.fct.pt/financiamento/programas-de-financiamento/outros-apoios/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Fundação para a Ciência e a Tecnologia (FCT), Portugal · Portugal · deadline rolling. FCT special support lines: the RESTART programme, FCT Mobility, Verão com Ciência outreach, guest chairs, Science4Policy, and support for the operation of scientific societies. Many of these supports are delivered as project calls resulting from FCT protocols with other institutions.</summary>
   </entry>
   <entry>
     <title>FNR PSP-Flagship - Promoting Science to the Public (Long-Term Outreach)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lu-fnr-psp-flagship</id>
     <link href="https://www.fnr.lu/funding-instruments/psp-flagship/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>National Research Fund (FNR) · Luxembourg · deadline rolling. FNR's flagship scheme for long-term science outreach with a 3-year compulsory duration. Co-funding up to EUR 350,000-400,000 per project (exceptions may be justified), with applicant or other co-funding expected. Open to all scientific disciplines, new and ongoing projects. Calls launched periodically; applications via the FNR Online Grant Management System.</summary>
   </entry>
 </feed>

@@ -2,41 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — rd-and-innovation grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T01:20:35Z</updated>
+  <updated>2026-12-24T02:05:24Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-rd-and-innovation.xml" rel="self" />
-  <entry>
-    <title>INVEST R&amp;D 2026 (No. 02-130-K)</title>
-    <id>https://dulabx-company.github.io/grantscout/grants/lt-liaa-invest-rd-2026</id>
-    <link href="https://esinvesticijos.lt/kvietimai/invest-rd-2026" />
-    <updated>2026-12-24T01:20:35Z</updated>
-    <summary>[urgent] Innovation Agency under the Ministry of the Economy and Innovation (Inovacijų agentūra) · Lithuania · deadline 2026-12-31. R&amp;D grants for SMEs and mid-caps under the 2021-2027 EU Investment Programme (call 02-130-K, EUR 30,000,000): up to EUR 2,000,000 per project, co-financing up to 80% for industrial research and experimental development, 85% for patenting and market preparation. Applications until 31 Dec 2026.</summary>
-  </entry>
   <entry>
     <title>STEP defence manufacturing pilot project</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lt-step-defence-2026</id>
-    <link href="https://esinvesticijos.lt/kvietimai/step-defence" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <link href="https://www.esinvesticijos.lt/kvietimai/step-defence" />
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Ministry of the Economy and Innovation of the Republic of Lithuania (Ekonomikos ir inovacijų ministerija) · Lithuania · deadline 2027-01-29. Call for pilot defence manufacturing projects under the STEP platform: EUR 9.3M ERDF, max EUR 3M per project with up to 75% co-financing; SMEs and mid-caps eligible; applications until 29 Jan 2027.</summary>
   </entry>
   <entry>
     <title>Žaliasis eksperimentas 2026 (Green Experiment 2026)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lt-zaliasis-eksperimentas-2026</id>
     <link href="https://www.inovacijuagentura.lt/finansavimo-kvietimas/zaliasis-eksperimentas-2/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Innovation Agency under the Ministry of the Economy and Innovation (Inovacijų agentūra) · Lithuania · deadline 2027-01-29. Green Experiment 2026 call for enterprise R&amp;D: EUR 10M total, minimum EUR 50,000 per project, co-financing up to 80% for industrial research, 60% for experimental development and 85% for patenting and bringing the product to market. Applications until 29 Jan 2027, 16:00.</summary>
   </entry>
   <entry>
     <title>INVEST MTEP (No. 02-118-K)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lt-invest-mtep-2026</id>
     <link href="https://esinvesticijos.lt/kvietimai/invest-mtep" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Innovation Agency under the Ministry of the Economy and Innovation (Inovacijų agentūra) · Lithuania · deadline 2027-02-08. R&amp;D grants under the 2021-2027 EU Investment Programme (call 02-118-K, EUR 40,773,375) for SMEs and large companies cooperating with SMEs in the Central and Western Lithuania region: up to EUR 1.5-1.8M per project, co-financing up to 80% for R&amp;D and 85% for patenting and market preparation, for smart-specialisation health technology and biotechnology topics. Applications until 8 Feb 2027.</summary>
+  </entry>
+  <entry>
+    <title>INVEST MTEP (No. 02-118-K)</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/lt-liaa-invest-rd-2026</id>
+    <link href="https://esinvesticijos.lt/kvietimai/invest-mtep" />
+    <updated>2026-12-24T02:05:24Z</updated>
+    <summary>Innovation Agency under the Ministry of the Economy and Innovation (Inovacijų agentūra) · Lithuania · deadline 2027-02-08. Grants for MTEP activities and technology transfer between large companies and SMEs under the 2021-2027 EU Investment Programme (call 02-118-K, EUR 40,773,375): open to SMEs, large companies collaborating with SMEs, and foreign investors; up to EUR 1.5-1.8M per project, co-financing up to 80% for MTEP activities and 85% for patenting and market preparation. Applications 7 Oct 2026 to 8 Feb 2027.</summary>
   </entry>
   <entry>
     <title>EIT Jumpstarter 2026 — Lithuania</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lt-liaa-eit-jumpstarter-2026</id>
-    <link href="https://www.inovacijuagentura.lt/finansavimo-kvietimas/eit-jumpstarter-2026/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <link href="https://www.inovacijuagentura.lt/finansavimo-kvietimas/eit-jumpstarter-2026-kvietimas/" />
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Innovation Agency under the Ministry of the Economy and Innovation (Inovacijų agentūra) · Lithuania · deadline rolling. EIT Jumpstarter pre-acceleration programme for early-stage innovators: training, mentoring, and up to EUR 10,000 grant for validation. Managed by LIAA as the EIT RIS Hub Lithuania. Rolling applications for 2026 cohorts.</summary>
   </entry>
 </feed>

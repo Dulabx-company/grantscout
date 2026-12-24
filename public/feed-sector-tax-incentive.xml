@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — tax-incentive grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T01:20:35Z</updated>
+  <updated>2026-12-24T02:05:24Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-tax-incentive.xml" rel="self" />
   <entry>
     <title>Grant for Companies' Research and Development Employees (EIS)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-eis-grant-rd-employees</id>
     <link href="https://eis.ee/en/services/grant-for-companies-research-and-development-employees/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Estonian Business and Innovation Agency (EIS / Enterprise Estonia) · Estonia · deadline 2027-02-01. Covers 50% of income tax paid for R&amp;D employees. Total budget €2,500,000 per round. For Estonian-registered companies with at least one R&amp;D employee. Next application round planned February 2027. No reporting obligation; payment based on Tax and Customs Board data. De minimis aid limit €300,000 over three years.</summary>
   </entry>
   <entry>
     <title>Entrepreneurship Card — Income Tax Reduction/Exemption for Innovation Startups</title>
     <id>https://dulabx-company.github.io/grantscout/grants/smea-entrepreneurship-card-tax-incentive</id>
     <link href="https://www.sme.gov.om/startup-forums/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Small and Medium Enterprises Development Authority (Riyada) · Oman · deadline rolling. SMEDA Entrepreneurship Card incentive (first package, May 2025): reduced income tax rate of 3% on annual net profit for establishments with capital ≤ OMR 60,000, revenue ≤ OMR 150,000, ≤ 25 employees. Card holders employing 2+ Omanis &gt;6 months qualify for 0% rate. Permanent incentive. Apply via Tax Authority online system with activity license, exemption application, commercial registration.</summary>
   </entry>
 </feed>

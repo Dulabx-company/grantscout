@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — electronics grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T01:20:35Z</updated>
+  <updated>2026-12-24T02:05:24Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-electronics.xml" rel="self" />
   <entry>
     <title>Eureka Xecs Call 6</title>
     <id>https://dulabx-company.github.io/grantscout/grants/fi-business-finland-eureka-xecs-call-6</id>
     <link href="https://www.businessfinland.fi/en/services/funding/calls/2026/eureka-xecs-call-6/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Business Finland · Finland · deadline 2027-01-21. Business Finland Eureka Xecs Call 6, 23 June 2026 to 21 January 2027, for Electronics Components and Systems consortia addressing the 2025 ECS Strategic Research and Innovation Agenda. Companies and research organisations may participate; pre-proposal deadline 21 January 2027.</summary>
   </entry>
   <entry>
     <title>Chips JU Calls 2026: European collaborative projects in electronic components and systems</title>
     <id>https://dulabx-company.github.io/grantscout/grants/se-vinnova-chips-ju-ecs-2026</id>
     <link href="https://www.vinnova.se/en/calls-for-proposals/chips-ju/chips-ju-calls-2026-european-2026-00518" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Vinnova (Swedish Innovation Agency) · Sweden · deadline 2027-03-31. Vinnova co-funding for Swedish companies, universities and research institutes joining European Chips JU collaborative projects in electronic components and systems (e.g. mobility, energy, industrial digitalisation, health). Up to EUR 750,000 per large company/university/institute and EUR 450,000 per SME.</summary>
   </entry>
 </feed>

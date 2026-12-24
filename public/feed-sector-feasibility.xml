@@ -2,34 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — feasibility grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T01:20:35Z</updated>
+  <updated>2026-12-24T02:05:24Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-feasibility.xml" rel="self" />
   <entry>
     <title>Increasing energy efficiency of AI systems strand one</title>
     <id>https://dulabx-company.github.io/grantscout/grants/innovate-uk-increasing-energy-efficiency-of-ai-systems-strand-one</id>
     <link href="https://www.ukri.org/opportunity/increasing-energy-efficiency-of-ai-systems-strand-one/" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Innovate UK · EU · deadline 2027-01-20. Open to startups, spin-outs, universities and UK registered SMEs, from a £32 million fund. Project grant requests must be between £100,000 and £500,000 for phase one feasibility studies in financial year 2027 and 2028, with progression to phase two prototyping up to £3 million. Deadline 20 January 2027.</summary>
   </entry>
   <entry>
     <title>Bpifrance Innovation Grant (Subvention Innovation)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/fr-bpifrance-subvention-innovation</id>
     <link href="https://www.bpifrance.fr/catalogue-offres/subvention-innovation" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Bpifrance · EU · deadline rolling. Grant for European-definition SMEs to fund internal and external R&amp;D for innovation projects in maturation or feasibility phase. Covers up to 50% of eligible expenses (up to 70% depending on company category); maximum grant EUR 50,000 under conditions. Programme duration up to 24 months; no expenses incurred before application date are eligible.</summary>
   </entry>
   <entry>
     <title>Exploring Innovation Grant</title>
     <id>https://dulabx-company.github.io/grantscout/grants/enterprise-ireland-exploring-innovation</id>
     <link href="https://www.enterprise-ireland.com/en/supports/exploring-innovation-grant" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Enterprise Ireland · EU · deadline rolling. Enterprise Ireland grant to investigate the technical feasibility of an RD&amp;I project, with max funding of EUR 35,000. It helps companies develop a research and development strategy. No application deadline is listed on the official page.</summary>
   </entry>
   <entry>
     <title>HPSU Feasibility Study Grant</title>
     <id>https://dulabx-company.github.io/grantscout/grants/enterprise-ireland-hpsu-feasibility-study-grant</id>
     <link href="https://www.enterprise-ireland.com/en/supports/hpsu-feasibility-study-grant" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Enterprise Ireland · EU · deadline rolling. For innovative high potential startups preparing to raise investment that are existing Enterprise Ireland clients: maximum grant funding of 70% of eligible expenditures or €30,000 toward a feasibility study to prepare an investor-ready business plan. Covers export market research, technical research and prototyping, and business and financial plan development. No application deadline is listed.</summary>
   </entry>
 </feed>

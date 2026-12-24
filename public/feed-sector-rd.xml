@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>GrantScout — rd grants</title>
+  <id>https://dulabx-company.github.io/grantscout/</id>
+  <updated>2026-12-24T02:05:24Z</updated>
+  <link href="https://dulabx-company.github.io/grantscout/feed-sector-rd.xml" rel="self" />
+  <entry>
+    <title>Eurostars Call 12 for projects</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/innosuisse-eurostars-call-12-2027</id>
+    <link href="https://www.innosuisse.admin.ch/en/eurostars-call-for-projects" />
+    <updated>2026-12-24T02:05:24Z</updated>
+    <summary>Innosuisse (Swiss Innovation Agency) · Switzerland · deadline 2027-03-04. Eurostars-3 Call 12, a funding programme for innovative SMEs leading international project consortia on market-driven research, development and innovation projects. Open to SMEs, large companies, research organisations and universities with no thematic restrictions; Swiss partners also submit nationally via Innolink. Call launches 17 December 2026; submission deadline 4 March 2027, 14:00 CET.</summary>
+  </entry>
+  <entry>
+    <title>Agricultural Development Fund – Innovative Projects and Patents Funding Program</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/agricultural-dev-fund-innovative-patents</id>
+    <link href="https://www.adf.gov.sa/en/programs/innovative-projects-patents" />
+    <updated>2026-12-24T02:05:24Z</updated>
+    <summary>Agricultural Development Fund (ADF) · Saudi Arabia · deadline rolling. Funding programme for innovative agricultural projects and patent development in Saudi Arabia. Supports SMEs and researchers developing novel agricultural technologies, processes, and patentable innovations. Part of ADF's mandate to advance agricultural innovation and food security in the Kingdom.</summary>
+  </entry>
+</feed>

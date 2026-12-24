@@ -2,55 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — financing-guarantee grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T01:20:35Z</updated>
+  <updated>2026-12-24T02:05:24Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-financing-guarantee.xml" rel="self" />
   <entry>
     <title>SME Bank Cultural Sector Financing Guarantee Product</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sme-bank-cultural-sector-financing-guarantee</id>
     <link href="https://smebank.gov.sa/en/services/products/cultural-sector-financing-guarantee-product" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Small and Medium Enterprises Bank (SME Bank) · Saudi Arabia · deadline rolling. Provides financing guarantees for SMEs across cultural and related sectors, facilitating access to financing of up to SAR 504 million, with support from the Cultural Development Fund.</summary>
   </entry>
   <entry>
     <title>SME Bank Domestic Consulting Sector Financing Guarantee Product</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sme-bank-domestic-consulting-sector-financing-guarantee</id>
     <link href="https://smebank.gov.sa/en/services/products/domestic-consulting-sector-financing-guarantee-product" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Small and Medium Enterprises Bank (SME Bank) · Saudi Arabia · deadline rolling. Provides financing guarantees for SMEs operating in the domestic consulting non-profit sectors, facilitating access to financing of up to SAR 1,650 million, with support from SME Bank and the Local Content and Government Procurement Authority.</summary>
   </entry>
   <entry>
     <title>SME Bank Entertainment Sector Financing Guarantee Product</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sme-bank-entertainment-sector-financing-guarantee</id>
     <link href="https://smebank.gov.sa/en/services/products/entertainment-sector-financing-guarantee-product" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Small and Medium Enterprises Bank (SME Bank) · Saudi Arabia · deadline rolling. Provides financing guarantees for SMEs across the entertainment and related sectors, facilitating access to financing of up to SAR 556 million, with support from the General Entertainment Authority.</summary>
   </entry>
   <entry>
     <title>SME Bank Export Sectors Financing Guarantee Product</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sme-bank-export-sectors-financing-guarantee</id>
     <link href="https://smebank.gov.sa/en/services/loan-guarantee-products/export-sectors-financing-guarantee-product-0" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Small and Medium Enterprises Bank (SME Bank) · Saudi Arabia · deadline rolling. Provides financing guarantees for SMEs operating in the export and import sectors, domestically and internationally, facilitating access to financing of up to SAR 556 million, with support from the Saudi Export-Import Bank. Maximum coverage ratio 90%, fee rate 1%. Maximum guarantee value: micro SAR 2.5 million, small SAR 5 million, medium SAR 15 million.</summary>
   </entry>
   <entry>
     <title>SME Bank Non-Profit Sectors Financing Guarantee Product</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sme-bank-non-profit-sectors-financing-guarantee</id>
     <link href="https://smebank.gov.sa/en/services/products/non-profit-sectors-financing-guarantee-product" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Small and Medium Enterprises Bank (SME Bank) · Saudi Arabia · deadline rolling. Provides financing guarantees for SMEs operating in the awqaf and non-profit sectors, facilitating access to financing of up to SAR 330 million, with support from the General Authority for Awqaf.</summary>
   </entry>
   <entry>
     <title>SME Bank Regular Financing Guarantee Product</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sme-bank-regular-financing-guarantee</id>
     <link href="https://smebank.gov.sa/en/services/products/regular-financing-guarantee-product" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Small and Medium Enterprises Bank (SME Bank) · Saudi Arabia · deadline rolling. Financing guarantee product serving sectors not covered by other SME Bank guarantee initiatives, with support from the Small and Medium Enterprises Financing Guarantee Program. Guarantees are provided through participating financing entities to help expand lending to micro, small and medium enterprises.</summary>
   </entry>
   <entry>
     <title>SME Bank Tourism Sector Financing Guarantee Product</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sme-bank-tourism-sector-financing-guarantee</id>
     <link href="https://smebank.gov.sa/en/services/products/tourism-sector-financing-guarantee-product" />
-    <updated>2026-12-24T01:20:35Z</updated>
+    <updated>2026-12-24T02:05:24Z</updated>
     <summary>Small and Medium Enterprises Bank (SME Bank) · Saudi Arabia · deadline rolling. Provides financing guarantees for SMEs across various tourism activities and sectors, facilitating access to financing of up to SAR 1,800 million, with support from the Tourism Development Fund.</summary>
   </entry>
 </feed>
