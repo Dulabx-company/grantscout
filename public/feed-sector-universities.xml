@@ -2,27 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — universities grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:15:13Z</updated>
+  <updated>2026-12-25T00:38:13Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-universities.xml" rel="self" />
   <entry>
     <title>FNR ATTRACT - Setting Up Independent Research Teams</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lu-fnr-attract</id>
     <link href="https://www.fnr.lu/funding-instruments/attract/" />
-    <updated>2026-12-24T02:15:13Z</updated>
+    <updated>2026-12-25T00:38:13Z</updated>
     <summary>National Research Fund (FNR) · Luxembourg · deadline 2027-02-16. FNR advanced-career grant for researchers not yet established in Luxembourg to set up their own team at a national host institution. 2-8 years post-PhD, 5-year lifespan, up to EUR 1.5M (Starting) or EUR 2M (Consolidating). 2027 call launched 30 Jul 2026; pre-proposals closed 17 Nov 2026; full proposals 16 Feb 2027, 14:00 CET. Apply via the FNR grant system.</summary>
   </entry>
   <entry>
     <title>FNR CORE - Multi-Annual Thematic Research Programme</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lu-fnr-core</id>
     <link href="https://www.fnr.lu/funding-instruments/core/" />
-    <updated>2026-12-24T02:15:13Z</updated>
-    <summary>National Research Fund (FNR) · Luxembourg · deadline 2027-04-20. FNR's central multi-annual thematic research programme, peer-reviewed by international reviewers. Funding range EUR 240,000-780,000 for a three-year project (pro-rata for shorter), 2026 call capped at EUR 2.8M. Bilateral/trilateral projects with DFG, SNF, FWF, FWO, FNRS, GACR, NCN, Formas, NWO under the lead-agency principle. Open-call deadline 20 Apr 2027, 14:00 CET (FNR funding page).</summary>
+    <updated>2026-12-25T00:38:13Z</updated>
+    <summary>National Research Fund (FNR) · Luxembourg · deadline 2027-04-20. FNR central multi-annual thematic research programme, peer-reviewed by international reviewers. 2027 call launched 17 Dec 2026, capped at EUR 29M (FNR funding page); project lifespan 2-3 years (30-36 months as a rule, CORE Junior 24-36). Partner agencies include DFG, SNF, FWF, FWO, FNRS, GA CR, NCN, Formas, NWO and FRQ (Quebec, Canada). Open-call deadline 20 Apr 2027, 14:00 CET (FNR funding page).</summary>
   </entry>
   <entry>
     <title>Innovation Centers Support Program</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ria-innovation-centers-support</id>
     <link href="https://orp.moheri.gov.om/section/innovation?id=innovation_centers" />
-    <updated>2026-12-24T02:15:13Z</updated>
+    <updated>2026-12-25T00:38:13Z</updated>
     <summary>Research and Innovation Authority (RIA) · Oman · deadline rolling. RIA Innovation Centers Support Program establishes new innovation centres and empowers existing ones in higher education institutions. Develops infrastructure/operational capabilities, provides incubation/acceleration/support. Transforms research outputs into knowledge-based startups. Regulatory guide in Arabic. Supports innovators, researchers, entrepreneurs with commercialisation pathway.</summary>
   </entry>
 </feed>

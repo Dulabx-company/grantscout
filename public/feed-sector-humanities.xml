@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — humanities grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:15:13Z</updated>
+  <updated>2026-12-25T00:38:13Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-humanities.xml" rel="self" />
   <entry>
     <title>Resilient Cultural Heritage Partnership: first joint transnational call 2027 (ETAG)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-etag-rch-2027</id>
     <link href="https://etag.ee/en/news/the-resilient-cultural-heritage-partnership-has-launched-its-first-joint-transnational-call/" />
-    <updated>2026-12-24T02:15:13Z</updated>
+    <updated>2026-12-25T00:38:13Z</updated>
     <summary>Estonian Research Council (ETAG), European Partnership for Resilient Cultural Heritage (RCH) · Estonia · deadline 2027-01-11. First RCH joint call 'Foundations for climate-resilient cultural heritage: assessing and managing impact and risk, dealing with damage and loss'. Transnational consortia of at least three entities from three countries; 24-36 months. Pre-proposals by 11/01/2027, full proposals by 16/06/2027. Estonian partners funded by ETAG: up to EUR 150,000 per project (EUR 300,000 for an Estonian coordinator).</summary>
   </entry>
   <entry>
     <title>FRAL 2027: Franco-German call for proposals in Social Sciences and Humanities</title>
     <id>https://dulabx-company.github.io/grantscout/grants/anr-fral-2027</id>
     <link href="https://anr.fr/en/call-for-proposals-details/call/fral-2027-franco-german-call-for-proposals-in-social-sciences-and-humanities/" />
-    <updated>2026-12-24T02:15:13Z</updated>
+    <updated>2026-12-25T00:38:13Z</updated>
     <summary>Agence nationale de la recherche (ANR) and Deutsche Forschungsgemeinschaft (DFG) · EU · deadline 2027-03-09. 21st Franco-German call FRAL in social sciences and humanities: joint research projects involving at least one French and one German team, open to all SSH research areas. Projects need not relate to Franco-German topics. ANR funds French teams, DFG funds German teams. Full proposals by 09/03/2027 to both agencies.</summary>
   </entry>
 </feed>
