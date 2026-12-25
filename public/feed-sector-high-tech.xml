@@ -2,27 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — high-tech grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:15:13Z</updated>
+  <updated>2026-12-25T00:38:13Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-high-tech.xml" rel="self" />
   <entry>
     <title>Deep tech start-up business development support (EIS)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-eis-deep-tech-startup-support</id>
     <link href="https://eis.ee/toetused/iduettevotja-toetus/" />
-    <updated>2026-12-24T02:15:13Z</updated>
+    <updated>2026-12-25T00:38:13Z</updated>
     <summary>Estonian Business and Innovation Agency (EIS / Enterprise Estonia) · Estonia · deadline 2027-06-01. Supports early-stage business development of deep tech start-ups (AI, biotech, quantum, photonics, medtech, space tech). Max grant €100,000, ≥25% self-financing. 2026 round closed; next Q2 2027. For micro/small Estonian companies ≤7 years old, ≥2 FTEs. Covers market validation, internationalisation, investor search, IP analysis, regulatory compliance.</summary>
   </entry>
   <entry>
     <title>Innovation Agency — Digital Europe Programme Call for Proposals</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lt-inovacijuagentura-digital-europe</id>
     <link href="https://www.inovacijuagentura.lt/skaitmenines-europos-programa/kvietimai/" />
-    <updated>2026-12-24T02:15:13Z</updated>
+    <updated>2026-12-25T00:38:13Z</updated>
     <summary>Inovacijų agentūra (Innovation Agency) · Lithuania · deadline 2027-12-31. Open call under the EU Digital Europe Programme managed by the Lithuanian Innovation Agency. Supports high-tech projects, digital skills, AI, cybersecurity, HPC and semiconductors. Applications accepted until 31 Dec 2027. Co-funded by the EU and national budget.</summary>
   </entry>
   <entry>
     <title>Programme Competitiveness and Innovation of Enterprises (PCIE) 2021-2027</title>
     <id>https://dulabx-company.github.io/grantscout/grants/bg-pcie-2021-2027</id>
     <link href="https://www.mi.government.bg/en/general/programme-competitiveness-and-innovation-of-enterprises-2021-2027/" />
-    <updated>2026-12-24T02:15:13Z</updated>
+    <updated>2026-12-25T00:38:13Z</updated>
     <summary>Ministry of Innovation and Growth, European Regional Development Fund (ERDF) · Bulgaria · deadline 2027-12-31. ERDF programme for SMEs continuing the Operational Programme Innovations and Competitiveness, 2021-2027 budget above 1.2B BGN. Priorities: innovation and growth (R&amp;D, modern tech, IP, high-tech), circular economy (resource efficiency, green tech, recycling), and technical assistance inc. digitalisation and cyber security. Apply via UMIS per procedure deadline until 2027; two-stage evaluation.</summary>
   </entry>
 </feed>

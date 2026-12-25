@@ -2,34 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — fellowship grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:15:13Z</updated>
+  <updated>2026-12-25T00:38:13Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-fellowship.xml" rel="self" />
   <entry>
     <title>FNRS Research Associate (Chercheuse qualifiée/Chercheur qualifié - CQ) 2027</title>
     <id>https://dulabx-company.github.io/grantscout/grants/be-fnrs-cq-2027</id>
     <link href="https://www.frs-fnrs.be/en/fundings/research-associate-chercheuse-qualifieechercheur-qualifie-cq-2027" />
-    <updated>2026-12-24T02:15:13Z</updated>
+    <updated>2026-12-25T00:38:13Z</updated>
     <summary>Fonds de la Recherche Scientifique - FNRS (F.R.S.-FNRS) · Belgium · deadline 2027-01-12. The Research Associate (CQ) instrument of the FNRS Grants and Fellowships call awards full-time permanent research fellowships together with an operating credit: EUR 20,000 over the first three years, then EUR 3,000 recurrently. Call opened 8 December 2026 and closes 12 January 2027.</summary>
   </entry>
   <entry>
     <title>FNRS Postdoctoral Researcher (Chargée/Chargé de recherches - CR) 2027</title>
     <id>https://dulabx-company.github.io/grantscout/grants/be-fnrs-cr-2027</id>
     <link href="https://www.fnrs.be/fr/financements/chargeecharge-de-recherches-cr-2027" />
-    <updated>2026-12-24T02:15:13Z</updated>
+    <updated>2026-12-25T00:38:13Z</updated>
     <summary>Fonds de la Recherche Scientifique - FNRS (F.R.S.-FNRS) · Belgium · deadline 2027-01-21. The Chargée/Chargé de recherches (CR) instrument of the FNRS Grants and Fellowships call awards full-time, 3-year fixed-term postdoctoral research fellowships together with an operating credit. Applicants must hold a doctorate; call opened 8 December 2026 and closes 21 January 2027.</summary>
   </entry>
   <entry>
     <title>Incoming Postdoctoral Grant (ETAG)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ee-etag-incoming-postdoctoral-grant</id>
     <link href="https://etag.ee/en/funding/mobility-funding/incoming-postdoctoral-grant/" />
-    <updated>2026-12-24T02:15:13Z</updated>
+    <updated>2026-12-25T00:38:13Z</updated>
     <summary>Estonian Research Council (ETAG) · Estonia · deadline rolling. Funds MSCA Postdoctoral Fellowship projects hosted in Estonia. Unit cost €76,000/year (€60,800 direct + €15,200 overhead); 13.42% co-financing by host institution. Two tracks: for MSCA applicants who chose Estonia (next call early 2027 after MSCA results), and for those transferring unfunded projects to Estonia (open from May 2025). 2026 call closed.</summary>
   </entry>
   <entry>
     <title>Industry Fellowship Programme</title>
     <id>https://dulabx-company.github.io/grantscout/grants/research-ireland-industry-fellowship-programme</id>
     <link href="https://www.researchireland.ie/funding/industry-fellowship/" />
-    <updated>2026-12-24T02:15:13Z</updated>
+    <updated>2026-12-25T00:38:13Z</updated>
     <summary>Research Ireland · Ireland · deadline rolling. Researchers (faculty staff, postdoctoral researchers, late-stage PhD candidates) undertake a fellowship inside a company on a co-developed research project, backed by an Irish research body and an eligible for-profit industry partner. Fellowships last 1-12 months full time or up to 24 months part time; assessments are rolling from 31 March 2027.</summary>
   </entry>
 </feed>

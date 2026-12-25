@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — project-finance grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:15:13Z</updated>
+  <updated>2026-12-25T00:38:13Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-project-finance.xml" rel="self" />
   <entry>
     <title>QDB Agricultural Projects Financing Program</title>
     <id>https://dulabx-company.github.io/grantscout/grants/qdb-agricultural-projects-financing</id>
     <link href="https://www.qdb.qa/financing-and-funding/direct-financing/agriculture-projects" />
-    <updated>2026-12-24T02:15:13Z</updated>
+    <updated>2026-12-25T00:38:13Z</updated>
     <summary>Qatar Development Bank · Qatar · deadline rolling. QDB financing for Qatar-based licensed natural or industrial agriculture companies. Up to 80% of approved project cost, profit rate 1% natural or 3-5% industrial, tenor up to 15 years with up to 3 years grace. Covers equipment, infrastructure, utilities, raw materials and processing.</summary>
   </entry>
   <entry>
     <title>SIDF Project Financing</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sidf-project-financing</id>
     <link href="https://www.sidf.gov.sa/FinancialSolutions/financialSolutionsServices/ProjectFinancing" />
-    <updated>2026-12-24T02:15:13Z</updated>
+    <updated>2026-12-25T00:38:13Z</updated>
     <summary>Saudi Industrial Development Fund (SIDF) · Saudi Arabia · deadline rolling. Long-term financing to support the establishment and expansion of projects in the Kingdom. Open to institutions and companies from within the Kingdom or abroad wishing to establish factories in Saudi Arabia, existing or new clients. Medium to long-term, up to 20 years.</summary>
   </entry>
 </feed>

@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — private equity grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-24T02:15:13Z</updated>
+  <updated>2026-12-25T00:38:13Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-private-equity.xml" rel="self" />
   <entry>
     <title>Coinvestment Fund — EUR 100 million public participation for Greek SME co-investment</title>
     <id>https://dulabx-company.github.io/grantscout/grants/gr-hdbi-coinvestment-fund</id>
     <link href="https://hdbi.gr/en/expression-of-interest/call-for-proposals-coinvestment-fund-en" />
-    <updated>2026-12-24T02:15:13Z</updated>
+    <updated>2026-12-25T00:38:13Z</updated>
     <summary>Hellenic Development Bank of Investments (HDBI) · Greece · deadline rolling. HDBI Coinvestment Fund with EUR 100 million public participation invites VC/PE investment schemes from Greece and abroad to submit proposals for co-investment, in equity or quasi-equity, in SMEs or mid-caps active in the Greek territory.</summary>
   </entry>
   <entry>
     <title>Q-equity — EUR 400 million for VC and private equity schemes investing in Greek enterprises</title>
     <id>https://dulabx-company.github.io/grantscout/grants/gr-hdbi-q-equity</id>
     <link href="https://hdbi.gr/en/expression-of-interest/q-equity-en" />
-    <updated>2026-12-24T02:15:13Z</updated>
+    <updated>2026-12-25T00:38:13Z</updated>
     <summary>Hellenic Development Bank of Investments (HDBI) · Greece · deadline rolling. HDBI Q-equity, the second investment programme under the Equity Platform of the National Recovery and Resilience Plan Greece 2.0, invests EUR 400 million in VC/PE schemes that invest by equity or quasi-equity in enterprises established in the Greek territory at the time of investment.</summary>
   </entry>
 </feed>
