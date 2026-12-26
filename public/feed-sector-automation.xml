@@ -2,20 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — automation grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-25T00:38:13Z</updated>
+  <updated>2026-12-26T00:21:31Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-automation.xml" rel="self" />
+  <entry>
+    <title>OP TAK technologies for LAGs (CLLD), 2nd call</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/cz-optak-technologie-mas-clld-vyzva-ii-2027</id>
+    <link href="https://optak.gov.cz/technologie-pro-mas-clld-vyzva-ii/a-610/" />
+    <updated>2026-12-26T00:21:31Z</updated>
+    <summary>Ministry of Industry and Trade (MPO), Operational Programme Technologies and Applications for Competitiveness (OP TAK) · Czechia · deadline 2027-09-01. Announced 7 April 2026 with a CZK 540 million allocation (CZK 345 million less-developed / CZK 195 million transitional regions). Supports SMEs in CLLD local-action-group areas buying technologies and equipment for automation, digitalisation and robotics; total eligible costs CZK 250,000 to 3 million at a 50% de minimis rate. Applications 1 September 2026 to 1 September 2027.</summary>
+  </entry>
   <entry>
     <title>QDB Technology and Digitalization Solution Financing</title>
     <id>https://dulabx-company.github.io/grantscout/grants/qdb-technology-digitalization-financing</id>
     <link href="https://www.qdb.qa/financing-and-funding/direct-financing/technology-financing" />
-    <updated>2026-12-25T00:38:13Z</updated>
+    <updated>2026-12-26T00:21:31Z</updated>
     <summary>Qatar Development Bank · Qatar · deadline rolling. Financing for Qatar-based SMEs acquiring technology solutions (hardware, software or data) to digitize operations or upgrade machinery. Up to 85% of total project cost, preferential pricing starting from 0% in year 1, and a tenor of up to 15 years including up to 3 years grace. Eligibility follows a digital readiness assessment.</summary>
   </entry>
   <entry>
     <title>Tanafusiya Accelerator Track — Industry 4.0 &amp; Energy Efficiency Financing</title>
     <id>https://dulabx-company.github.io/grantscout/grants/mim-tanafusiya-accelerator</id>
     <link href="https://www.mim.gov.sa/en/initiatives-programs/industrial-sector-initiatives/industrial-sector-support-initiative/Promising-Factories-Initiative" />
-    <updated>2026-12-25T00:38:13Z</updated>
+    <updated>2026-12-26T00:21:31Z</updated>
     <summary>Ministry of Industry and Mineral Resources (MIM) / Saudi Industrial Development Fund (SIDF) · Saudi Arabia · deadline rolling. Financing for brownfield factories adopting automation, digitization, energy efficiency (Industry 4.0). Up to 75% of cost, grace period to 24 months, tenor min 7 years. Requires: active licensed factory, proven tech, feasibility, SIDF Tanafusiya loan, apply via ministry platform. Targets competitiveness via smart machine systems. Must implement within initiative period.</summary>
   </entry>
 </feed>

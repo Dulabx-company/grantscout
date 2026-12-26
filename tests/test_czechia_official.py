@@ -65,7 +65,11 @@ def test_czechia_unique_ids():
 def test_czechia_deadlines_not_stale():
     today = date.today().isoformat()
     # Fixed-date calls already closed; the ExpiredGrants card removes them.
-    known_closed = {"cz-gacr-ncn-lead-agency-2028"}
+    known_closed = {
+        "cz-gacr-ncn-lead-agency-2028",
+        "cz-tacr-dut-call-2026",
+        "cz-tacr-forest-call-2026",
+    }
     for rec in czechia_entries():
         dl = rec["deadline"]
         if dl != "rolling":

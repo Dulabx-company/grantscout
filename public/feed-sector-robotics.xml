@@ -2,20 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — robotics grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-25T00:38:13Z</updated>
+  <updated>2026-12-26T00:21:31Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-robotics.xml" rel="self" />
   <entry>
     <title>Latvia's national stand at XPONENTIAL 2027 (Miami Beach)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lv-liaa-xponential-miami-stand-2027</id>
     <link href="https://liaa.business.gov.lv/en/event/latvias-national-stand-xponential-2027-exhibition" />
-    <updated>2026-12-25T00:38:13Z</updated>
+    <updated>2026-12-26T00:21:31Z</updated>
     <summary>Latvian Investment and Development Agency (LIAA) · Latvia · deadline 2027-01-08. LIAA invites Latvian companies in unmanned systems, robotics and autonomous technologies to the national pavilion at XPONENTIAL 2027, 17-20 May 2027, Miami Beach. The 56 m2 pavilion is limited to 8 participants; eligible companies can receive de minimis support, otherwise participation is paid. Applications until 23:59 on 08.01.2027.</summary>
   </entry>
   <entry>
     <title>France 2030 Defi Flagships call: advanced sub-systems for robotics, drones and smart machines</title>
     <id>https://dulabx-company.github.io/grantscout/grants/fr-france2030-defi-flagships-2027</id>
     <link href="https://presse.economie.gouv.fr/france-2030-lancement-de-lappel-a-projets-defi-flagships-pour-soutenir-le-developpement-de-sous-systemes-innovants-pour-la-robotique-les-drones-et-les-equipements-intelligents/" />
-    <updated>2026-12-25T00:38:13Z</updated>
+    <updated>2026-12-26T00:21:31Z</updated>
     <summary>Bpifrance, for the French State under France 2030 · France · deadline 2027-04-06. France 2030 call operated by Bpifrance for advanced structural, functional or cognitive sub-systems for robotics, drones and smart machines, led by a consortium. Phase 1 grant EUR 50k-100k over 6 months; phase 2 (24-30 months) requires eligible expenses over EUR 4M. Closes 6 April 2027.</summary>
+  </entry>
+  <entry>
+    <title>OP TAK technologies for LAGs (CLLD), 2nd call</title>
+    <id>https://dulabx-company.github.io/grantscout/grants/cz-optak-technologie-mas-clld-vyzva-ii-2027</id>
+    <link href="https://optak.gov.cz/technologie-pro-mas-clld-vyzva-ii/a-610/" />
+    <updated>2026-12-26T00:21:31Z</updated>
+    <summary>Ministry of Industry and Trade (MPO), Operational Programme Technologies and Applications for Competitiveness (OP TAK) · Czechia · deadline 2027-09-01. Announced 7 April 2026 with a CZK 540 million allocation (CZK 345 million less-developed / CZK 195 million transitional regions). Supports SMEs in CLLD local-action-group areas buying technologies and equipment for automation, digitalisation and robotics; total eligible costs CZK 250,000 to 3 million at a 50% de minimis rate. Applications 1 September 2026 to 1 September 2027.</summary>
   </entry>
 </feed>
