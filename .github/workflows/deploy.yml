@@ -19,6 +19,8 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -29,6 +31,8 @@ jobs:
           node-version: 20
       - run: node --test tests/filter.test.mjs
       - run: npx --yes html-validate@8 public/index.html
+      - name: EU feed hygiene (staleness guard)
+        run: python scripts/eu_feed_guard.py
 
   build:
     needs: test

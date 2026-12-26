@@ -20,6 +20,8 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -32,6 +34,8 @@ jobs:
       - run: npx --yes html-validate@8 public/index.html
       - name: Data entries are valid
         run: python scripts/validate.py
+      - name: EU feed hygiene (staleness guard)
+        run: python scripts/eu_feed_guard.py
 
   merge:
     needs: test
