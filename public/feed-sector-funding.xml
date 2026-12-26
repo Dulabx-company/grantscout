@@ -2,34 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — funding grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-25T00:38:13Z</updated>
+  <updated>2026-12-26T00:21:31Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-funding.xml" rel="self" />
   <entry>
     <title>CODE AI Incubator</title>
     <id>https://dulabx-company.github.io/grantscout/grants/mcit-code-ai-incubator</id>
     <link href="https://mcit.gov.sa/index.php/en/node/195885" />
-    <updated>2026-12-25T00:38:13Z</updated>
+    <updated>2026-12-26T00:21:31Z</updated>
     <summary>Center of Digital Entrepreneurship (CODE) / Ministry of Communications and Information Technology (MCIT) · Saudi Arabia · deadline rolling. 4-month AI incubator (first cohort Oct 2025). 15 startups, 30+ mentors, 250+ training hours. Mentorship, funding, technical resources to build market-ready AI products. Demo Day for investors. Part of MCIT's tech entrepreneurship ecosystem efforts.</summary>
   </entry>
   <entry>
     <title>KfW ERP-Förderkredit KMU (365, 366)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/de-kfw-erp-kmu-365-366</id>
     <link href="https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCndung-und-Nachfolge/F%C3%B6rderprodukte/ERP-F%C3%B6rderkredit-KMU-(365-366)/" />
-    <updated>2026-12-25T00:38:13Z</updated>
+    <updated>2026-12-26T00:21:31Z</updated>
     <summary>KfW Bankengruppe (KfW), ERP Fund for Reconstruction · Germany · deadline rolling. ERP loan for small and medium-sized companies, founders, and successors: investments and working capital. Variant 366 is with KfW risk takeover (KfW assumes 50% of the credit risk, requiring at least two full years of financial statements); young companies under 5 years in regional development areas get a preferential rate. Rolling, applied through a financing partner bank.</summary>
   </entry>
   <entry>
     <title>KfW ERP-Gründerkredit – StartGeld (067)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/de-kfw-erp-startgeld-067</id>
     <link href="https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCnden-Nachfolgen/F%C3%B6rderprodukte/ERP-Gr%C3%BCnderkredit-Startgeld-(067)/" />
-    <updated>2026-12-25T00:38:13Z</updated>
+    <updated>2026-12-26T00:21:31Z</updated>
     <summary>KfW Bankengruppe (KfW), ERP Fund for Reconstruction · Germany · deadline rolling. Subsidised loan of up to EUR 200,000 to set up and run a business (foundings, succession, and expansion of companies up to 5 years old): investments and working capital. No own equity required; KfW takes over 80% of the credit risk. Apply through a financing partner bank, not the KfW directly. Not for mid-cap or large companies. Rolling.</summary>
   </entry>
   <entry>
     <title>Scale Up Platform</title>
     <id>https://dulabx-company.github.io/grantscout/grants/uae-scale-up-platform</id>
     <link href="https://www.moet.gov.ae/en/scale-up" />
-    <updated>2026-12-25T00:38:13Z</updated>
+    <updated>2026-12-26T00:21:31Z</updated>
     <summary>Ministry of Economy and Tourism UAE · UAE · deadline rolling. The Scale Up Platform is a one-stop online portal for small and medium-sized enterprises with high growth potential, focused on five pillars: digital transformation, global expansion, joint operation and support services, exports promotion and support, and funding. It provides access to debt and equity funding to accelerate business growth.</summary>
   </entry>
 </feed>

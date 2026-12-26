@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — valorisation grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-25T00:38:13Z</updated>
+  <updated>2026-12-26T00:21:31Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-valorisation.xml" rel="self" />
   <entry>
     <title>SPW Win4SpinOff — researcher spin-off creation in Wallonia</title>
     <id>https://dulabx-company.github.io/grantscout/grants/be-spw-win4spinoff</id>
     <link href="https://recherche.wallonie.be/en/home/nos-aides-1/creer-une-entreprise-innovante-new-enterprise/win4spinoff.html" />
-    <updated>2026-12-25T00:38:13Z</updated>
+    <updated>2026-12-26T00:21:31Z</updated>
     <summary>Service public de Wallonie (SPW) Recherche · Belgium · deadline rolling. Win4Spin-Off supports creating spin-off companies and entrepreneurship training for researchers by developing and validating new products, processes or services for short-term industrial use. Two years of research end with a five-year business plan; the spin-off must keep its headquarters in Wallonia for at least five years.</summary>
   </entry>
   <entry>
     <title>VLAIO Innovation Mandates — postdoctoral valorisation with companies</title>
     <id>https://dulabx-company.github.io/grantscout/grants/be-vlaio-innovatiemandaten</id>
     <link href="https://www.vlaio.be/nl/subsidies-financiering/innovatiemandaten" />
-    <updated>2026-12-25T00:38:13Z</updated>
+    <updated>2026-12-26T00:21:31Z</updated>
     <summary>Agentschap Innoveren &amp; Ondernemen (VLAIO), Flanders · EU · deadline rolling. Consortium of a Flemish company, a Flemish knowledge institution and a postdoctoral researcher (who submits) carrying out a strategic basic research project whose results create added value for the company or a spin-off to be founded. 50 to 100% of the postdoc's personnel and operating costs; aimed at economic valorisation where risk is still too high for a regular R&amp;D project.</summary>
   </entry>
 </feed>

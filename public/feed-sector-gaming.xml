@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — gaming grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-25T00:38:13Z</updated>
+  <updated>2026-12-26T00:21:31Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-gaming.xml" rel="self" />
   <entry>
     <title>CODE Nine66 Game Development Program</title>
     <id>https://dulabx-company.github.io/grantscout/grants/mcit-code-nine66</id>
     <link href="https://mcit.gov.sa/en/code" />
-    <updated>2026-12-25T00:38:13Z</updated>
+    <updated>2026-12-26T00:21:31Z</updated>
     <summary>Center of Digital Entrepreneurship (CODE) / Ministry of Communications and Information Technology (MCIT) · Saudi Arabia · deadline rolling. Game development programme combining Game Jams with project incubation. Empowers developers, artists, designers to create commercial video games and establish game studios. Part of CODE's hub with coworking, business services, incubation, acceleration.</summary>
   </entry>
   <entry>
     <title>SDB Gaming and Esports Financing</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sdb-gaming-esports-financing</id>
     <link href="https://www.sdb.gov.sa/en/facilities-financing/%D9%85%D9%86%D8%AA%D8%AC-%D8%A7%D9%84%D8%A7%D9%84%D8%B9%D8%A7%D8%A8-%D9%88%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9" />
-    <updated>2026-12-25T00:38:13Z</updated>
+    <updated>2026-12-26T00:21:31Z</updated>
     <summary>Social Development Bank (SDB) · Saudi Arabia · deadline rolling. Financing for working capital and capital expansion of existing companies in the gaming and esports sector, in cooperation with the National Development Fund, entirely digital. Ceilings by size: micro (revenue under SAR 3 million) SAR 2 million, small (SAR 3-40 million) SAR 12 million, medium (SAR 40-200 million) SAR 45 million, foreign enterprises SAR 30 million.</summary>
   </entry>
 </feed>

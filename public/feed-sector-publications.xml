@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — publications grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-25T00:38:13Z</updated>
+  <updated>2026-12-26T00:21:31Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-publications.xml" rel="self" />
   <entry>
     <title>FNRS subsidies for scientific publications - 2027 call</title>
     <id>https://dulabx-company.github.io/grantscout/grants/be-fnrs-publications-2027</id>
     <link href="https://www.frs-fnrs.be/fr/news/subsides-pour-publications-scientifiques-lappel-2027-est-ouvert" />
-    <updated>2026-12-25T00:38:13Z</updated>
+    <updated>2026-12-26T00:21:31Z</updated>
     <summary>F.R.S.-FNRS (Fund for Scientific Research, French Community of Belgium) · Belgium · deadline 2027-02-16. The 2027 FNRS call grants subsidies to support the publication of original scientific books and the publication of scientific journals. Applications must be submitted until 16.02.2027.</summary>
   </entry>
   <entry>
     <title>FNR Open Access Fund - Article Processing Charges</title>
     <id>https://dulabx-company.github.io/grantscout/grants/lu-fnr-open-access-fund</id>
     <link href="https://www.fnr.lu/funding-instruments/open-access-fund/" />
-    <updated>2026-12-25T00:38:13Z</updated>
+    <updated>2026-12-26T00:21:31Z</updated>
     <summary>National Research Fund (FNR) · Luxembourg · deadline rolling. FNR Open Access Fund covers article processing charges (APCs) for peer-reviewed Open Access publications reporting results of FNR-funded projects (funding decisions from 1 Jan 2017, plus PRIDE 2016-call exceptions). Submissions are real-time through the ChronosHub platform at fnr.chronoshub.io; there is no fixed call deadline.</summary>
   </entry>
 </feed>

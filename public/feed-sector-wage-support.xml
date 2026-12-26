@@ -2,27 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — wage-support grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-25T00:38:13Z</updated>
+  <updated>2026-12-26T00:21:31Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-wage-support.xml" rel="self" />
   <entry>
     <title>Tamkeen Furas Program</title>
     <id>https://dulabx-company.github.io/grantscout/grants/tamkeen-furas-program</id>
     <link href="https://tamkeen.bh/en/programs/furas-2/" />
-    <updated>2026-12-25T00:38:13Z</updated>
+    <updated>2026-12-26T00:21:31Z</updated>
     <summary>Labour Fund Tamkeen · Bahrain · deadline rolling. Full wage subsidy for the first three months of employment to support enterprises hiring Bahraini jobseekers with no prior work experience, in partnership with the Ministry of Labour. Enterprise must be micro, small or medium with active Commercial Registration; vacancy listed with the Ministry.</summary>
   </entry>
   <entry>
     <title>Tamkeen Qiyada Leadership Program</title>
     <id>https://dulabx-company.github.io/grantscout/grants/tamkeen-qiyada-leadership-program</id>
     <link href="https://tamkeen.bh/en/programs/qiyada/" />
-    <updated>2026-12-25T00:38:13Z</updated>
+    <updated>2026-12-26T00:21:31Z</updated>
     <summary>Labour Fund Tamkeen · Bahrain · deadline rolling. Provides 30 percent wage support for one year to encourage enterprises hiring Bahraini talent into managerial and leadership positions. For small and medium enterprises; employee must be a Bahraini national in a managerial role with minimum salary BD 800. Applied for through Tamkeen portal.</summary>
   </entry>
   <entry>
     <title>Tamkeen Wage Increment Program</title>
     <id>https://dulabx-company.github.io/grantscout/grants/tamkeen-wage-increment-program</id>
     <link href="https://tamkeen.bh/en/programs/wage-inc/" />
-    <updated>2026-12-25T00:38:13Z</updated>
+    <updated>2026-12-26T00:21:31Z</updated>
     <summary>Labour Fund Tamkeen · Bahrain · deadline rolling. Supports enterprises enhancing career progression of Bahraini employees by covering 100 percent of the wage increment in basic salary for 12 months. Increment must be between 5 and 20 percent, at least BHD 30 and at most BHD 300. For micro, small and medium enterprises with active Commercial Registration.</summary>
   </entry>
 </feed>

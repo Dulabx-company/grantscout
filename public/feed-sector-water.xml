@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — water grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-25T00:38:13Z</updated>
+  <updated>2026-12-26T00:21:31Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-water.xml" rel="self" />
   <entry>
     <title>Water4All 2026 call: Sustainable management of water resources</title>
     <id>https://dulabx-company.github.io/grantscout/grants/anr-water4all-2026</id>
     <link href="https://anr.fr/fr/detail/call/water4all-appel-a-projets-2026-gestion-durable-des-ressources-en-eau/" />
-    <updated>2026-12-25T00:38:13Z</updated>
+    <updated>2026-12-26T00:21:31Z</updated>
     <summary>Agence nationale de la recherche (ANR) and 29 partner funding agencies, European Partnership Water4All · EU · deadline 2027-04-06. Transnational joint call of the European Water4All partnership: sustainable water resource management (excl. extreme events, circular economy). 30 partner countries; approx. EUR 27 million budget co-funded by the European Commission. Themes: integrated monitoring, nature-based approaches, smart water infrastructure, systemic governance. Pre-proposals by 10/11/2026; full proposals by 06/04/2027.</summary>
   </entry>
   <entry>
     <title>Water4All 2026: Sustainable water management joint call (UEFISCDI)</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ro-uefiscdi-water4all-2026</id>
     <link href="https://uefiscdi.gov.ro/water4all" />
-    <updated>2026-12-25T00:38:13Z</updated>
+    <updated>2026-12-26T00:21:31Z</updated>
     <summary>Executive Agency for Higher Education, Research, Development and Innovation Funding (UEFISCDI), Water4All Partnership · Romania · deadline 2027-04-06. 2026 joint transnational call on sustainable water management (excluding extreme events and circularity): integrated water-resource management, river-basin and groundwater management, water resilience, monitoring and data use, and water-positive solutions. EUR 1,000,000 allocated for Romania. Pre-proposals by 10/11/2026; full proposals by 06/04/2027, 15:00 CEST.</summary>
   </entry>
 </feed>

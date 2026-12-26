@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>GrantScout — industrial-finance grants</title>
   <id>https://dulabx-company.github.io/grantscout/</id>
-  <updated>2026-12-25T00:38:13Z</updated>
+  <updated>2026-12-26T00:21:31Z</updated>
   <link href="https://dulabx-company.github.io/grantscout/feed-sector-industrial-finance.xml" rel="self" />
   <entry>
     <title>Industrial Bank of Kuwait Industrial Loan</title>
     <id>https://dulabx-company.github.io/grantscout/grants/ibk-industrial-finance</id>
     <link href="https://www.ibkuwt.com/en/industrial-loan/" />
-    <updated>2026-12-25T00:38:13Z</updated>
+    <updated>2026-12-26T00:21:31Z</updated>
     <summary>Industrial Bank of Kuwait · Kuwait · deadline rolling. Industrial loans provided by the Industrial Bank of Kuwait are medium or long-term loans aimed at supporting industrial projects, marine and oil field service sectors and other industrial supportive services.</summary>
   </entry>
   <entry>
     <title>SIDF Project Financing</title>
     <id>https://dulabx-company.github.io/grantscout/grants/sidf-project-financing</id>
     <link href="https://www.sidf.gov.sa/FinancialSolutions/financialSolutionsServices/ProjectFinancing" />
-    <updated>2026-12-25T00:38:13Z</updated>
+    <updated>2026-12-26T00:21:31Z</updated>
     <summary>Saudi Industrial Development Fund (SIDF) · Saudi Arabia · deadline rolling. Long-term financing to support the establishment and expansion of projects in the Kingdom. Open to institutions and companies from within the Kingdom or abroad wishing to establish factories in Saudi Arabia, existing or new clients. Medium to long-term, up to 20 years.</summary>
   </entry>
 </feed>

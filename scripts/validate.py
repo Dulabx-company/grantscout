@@ -15,6 +15,11 @@ ID_RE = re.compile(r"^[a-z0-9-]+$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 REQUIRED = ["id", "title", "funder", "region", "sectors", "deadline", "url", "summary", "source"]
+# Optional fields allowed in addition to the required ones.
+# `closed` marks a dated call whose deadline has passed; the live feed
+# still drops past-deadline entries, so the marker records that state in
+# the data without changing what is published.
+OPTIONAL = {"closed"}
 
 
 def _is_str(value: object) -> bool:
@@ -33,8 +38,12 @@ def validate(entry: dict) -> list[str]:
             problems.append(f"missing required field: {field}")
 
     for key in entry:
-        if key not in REQUIRED:
+        if key not in REQUIRED and key not in OPTIONAL:
             problems.append(f"unexpected field: {key}")
+
+    if "closed" in entry:
+        if not isinstance(entry["closed"], bool):
+            problems.append("closed must be a boolean (true/false)")
 
     if "id" in entry:
         value = entry["id"]
