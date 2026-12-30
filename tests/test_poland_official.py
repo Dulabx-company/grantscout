@@ -65,7 +65,13 @@ def test_poland_ids_match_filenames():
 
 def test_poland_deadlines_not_stale():
     today = date.today().isoformat()
+    # Fixed-date calls already closed; the ExpiredGrants card removes them.
+    known_closed = {"pl-parp-sciezka-smart-br-2026"}
     for rec in poland_entries():
         dl = rec["deadline"]
-        if dl != "rolling":
-            assert dl >= today, (rec["id"], dl)
+        if dl == "rolling":
+            continue
+        if rec["id"] in known_closed:
+            assert dl < today, (rec["id"], dl)
+            continue
+        assert dl >= today, (rec["id"], dl)

@@ -173,7 +173,7 @@ def test_grpt_es_unique_ids_and_filenames():
 def test_grpt_es_deadlines_future_or_rolling():
     today = date.today().isoformat()
     # Fixed-date calls already closed; the ExpiredGrants card removes them.
-    known_closed = {"es-cdti-innteconecta-step-2026"}
+    known_closed = {"es-cdti-innteconecta-step-2026", "pt-compete2030-siid-demonstradores-2026"}
     for region, wanted in BY_REGION.items():
         for rec in eu_entries(region):
             if rec["id"] not in wanted:
