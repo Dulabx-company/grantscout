@@ -1,0 +1,11 @@
+{
+  "id": "de-exist-gruendungsstipendium",
+  "title": "EXIST Gründungsstipendium",
+  "funder": "Bundesministerium für Wirtschaft und Klimaschutz",
+  "region": "Germany",
+  "sectors": ["startup", "entrepreneurship", "university spinout", "deep tech", "student founders"],
+  "deadline": "rolling",
+  "url": "https://exist.de/programm/gruendungsstipendium/",
+  "summary": "EXIST startup grant for students, graduates and researchers at German universities and research institutes. Monthly stipend €1,000–3,000 for 12 months plus material costs up to €30,000. Quarterly submission deadlines: 31 Mar, 31 Aug, 30 Nov. Applications via university/research institute through easy-Online.",
+  "source": "curated"
+}

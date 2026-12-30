@@ -1,0 +1,11 @@
+{
+  "id": "de-exist-forschungstransfer",
+  "title": "EXIST Forschungstransfer",
+  "funder": "Bundesministerium für Wirtschaft und Klimaschutz",
+  "region": "Germany",
+  "sectors": ["deep tech", "research transfer", "university spinout", "high-tech startup", "technology transfer"],
+  "deadline": "rolling",
+  "url": "https://exist.de/programm/forschungstransfer/",
+  "summary": "EXIST research transfer for research-based DeepTech spinouts from German universities and research institutes. Phase I: up to 18 months (max 36), salaries for up to 4 FTEs, material costs up to €250,000. Phase II: up to €180,000 for young tech companies (max 75% funding). Quarterly deadlines: 31 Mar, 31 Aug, 30 Nov. Applications via university/research institute.",
+  "source": "curated"
+}

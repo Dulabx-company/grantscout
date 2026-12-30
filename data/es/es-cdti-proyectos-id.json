@@ -1,0 +1,11 @@
+{
+  "id": "es-cdti-proyectos-id",
+  "title": "CDTI Proyectos de I+D",
+  "funder": "Centro para el Desarrollo Tecnológico y la Innovación",
+  "region": "Spain",
+  "sectors": ["research and development", "innovation", "industrial research", "experimental development", "technology"],
+  "deadline": "rolling",
+  "url": "https://www.cdti.es/ayudas/proyectos-de-i-d",
+  "summary": "CDTI open year-round call for business R&D projects (individual, national cooperation, international cooperation, EU initiatives, dual-use, strategic). Partially repayable aid up to 85% of eligible budget (min €175k), fixed rate 1-year Euribor, 10-15 year repayment with 2-3 year grace. Non-repayable tranche 10-33%. Eligible: companies of any size/sector. FEDER/MRR co-funding possible.",
+  "source": "curated"
+}
