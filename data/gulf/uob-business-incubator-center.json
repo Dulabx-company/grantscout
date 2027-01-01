@@ -1,0 +1,11 @@
+{
+  "id": "uob-business-incubator-center",
+  "title": "University of Bahrain Business Incubator Center",
+  "funder": "University of Bahrain",
+  "region": "Bahrain",
+  "sectors": ["incubator", "university", "workspace", "mentoring", "grants access"],
+  "deadline": "rolling",
+  "url": "https://incubator.uob.edu.bh/application-form/",
+  "summary": "University of Bahrain incubator providing mentoring, workspace, labs, training, and help finding grants and investors for student and graduate startups. Incubation fee of BHD 50/month. Applications via UoB incubator website. Open to UoB students and graduates.",
+  "source": "curated"
+}

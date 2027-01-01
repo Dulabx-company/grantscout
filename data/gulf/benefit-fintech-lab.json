@@ -1,0 +1,11 @@
+{
+  "id": "benefit-fintech-lab",
+  "title": "BENEFIT Fintech Lab",
+  "funder": "BENEFIT (Bahrain Electronic Network for Financial Transactions)",
+  "region": "Bahrain",
+  "sectors": ["fintech", "innovation lab", "payments", "sandbox"],
+  "deadline": "rolling",
+  "url": "https://www.benefit.bh/",
+  "summary": "Bahrain's electronic financial transactions network (CBB-licensed) runs the Benefit Fintech Lab for fintech innovation. Provides testing environment, API access, and ecosystem connections for fintech and payments startups. Terms not published; contact via BENEFIT website.",
+  "source": "curated"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "bahrain-investment-market-bim",
+  "title": "Bahrain Investment Market (BIM)",
+  "funder": "Bahrain Bourse",
+  "region": "Bahrain",
+  "sectors": ["equity", "capital markets", "listing", "sme"],
+  "deadline": "rolling",
+  "url": "https://listinggateway.bahrainbourse.com/",
+  "summary": "Bahrain Bourse's SME listing platform (BIM) enabling small and medium enterprises to raise equity capital via public listing. Simplified listing requirements for SMEs. Applications via Bahrain Bourse listing gateway. No published deadline; open on rolling basis.",
+  "source": "curated"
+}
