@@ -1,0 +1,11 @@
+{
+  "id": "bdb-invoice-discounting",
+  "title": "BDB Invoice Discounting (Supply Chain Financing)",
+  "funder": "Bahrain Development Bank",
+  "region": "Bahrain",
+  "sectors": ["smes", "financing", "supply-chain", "working-capital"],
+  "deadline": "rolling",
+  "url": "https://bdb-bh.com/media-center/news/2024/03/bdb-supply-chain-financing-scheme/",
+  "summary": "Invoice discounting scheme launched March 2024. BDB acts as intermediary between buyers and sellers, facilitating instant payments to SME suppliers for approved invoices. Digital platform via tijara.bh. No capped amount per invoice; buyer-based limits. Eligible sellers: SMEs supplying registered buyers. Improves working capital and cash flow for SMEs in supply chains.",
+  "source": "curated"
+}
