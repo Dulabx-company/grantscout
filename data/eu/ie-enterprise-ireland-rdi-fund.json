@@ -1,0 +1,11 @@
+{
+  "id": "ie-enterprise-ireland-rdi-fund",
+  "title": "Research, Development & Innovation Fund",
+  "funder": "Enterprise Ireland",
+  "region": "Ireland",
+  "sectors": ["rdi", "product-development", "process-innovation", "smes", "large-companies", "startups"],
+  "deadline": "rolling",
+  "url": "https://www.enterprise-ireland.com/en/supports/funding-and-grants",
+  "summary": "Funding to develop new products, services, and processes. Supports capability development for startups, SMEs, and large companies to become more innovative and expand internationally. Part of Enterprise Ireland's innovation funding suite.",
+  "source": "curated"
+}

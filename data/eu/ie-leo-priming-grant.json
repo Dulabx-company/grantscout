@@ -1,0 +1,11 @@
+{
+  "id": "ie-leo-priming-grant",
+  "title": "Priming Grant",
+  "funder": "Local Enterprise Office",
+  "region": "Ireland",
+  "sectors": ["startups", "micro-enterprises", "manufacturing", "internationally-traded-services", "early-stage"],
+  "deadline": "rolling",
+  "url": "https://www.localenterprise.ie/portal/discover-business-supports/financial-supports/",
+  "summary": "Business start-up grant for micro enterprises within first 18 months of start-up, employing up to 10 employees. Maximum grant 50% of investment or €150,000 (whichever is less). For companies with potential to graduate to Enterprise Ireland. Eligible costs: salary, capital items, consultancy, innovation, marketing.",
+  "source": "curated"
+}

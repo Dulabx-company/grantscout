@@ -1,0 +1,11 @@
+{
+  "id": "ie-ida-ireland-capital-grant",
+  "title": "Capital Grant",
+  "funder": "IDA Ireland",
+  "region": "Ireland",
+  "sectors": ["capital-investment", "infrastructure", "buildings", "machinery", "environmental-upgrades", "multinationals"],
+  "deadline": "rolling",
+  "url": "https://www.idaireland.com/doing-business-in-ireland/grants-supports/capital-and-asset-grants",
+  "summary": "Supports IDA client companies to invest in site-specific fixed assets like buildings, machinery, and major environmental or renewable energy upgrades. Grant funding as percentage of eligible costs. Requires claim forms for site/buildings, plant/equipment, and technical certification by accountant.",
+  "source": "curated"
+}

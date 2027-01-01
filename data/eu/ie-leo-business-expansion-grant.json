@@ -1,0 +1,11 @@
+{
+  "id": "ie-leo-business-expansion-grant",
+  "title": "Business Expansion Grant",
+  "funder": "Local Enterprise Office",
+  "region": "Ireland",
+  "sectors": ["smes", "micro-enterprises", "growth-phase", "manufacturing", "internationally-traded-services"],
+  "deadline": "rolling",
+  "url": "https://www.localenterprise.ie/portal/discover-business-supports/financial-supports/",
+  "summary": "Grant for businesses employing up to 10 staff in growth phase after initial 18-month start-up period. Maximum 50% of investment or €50,000 (whichever is lesser), up to €150,000 in exceptional cases for projects demonstrating potential to graduate to Enterprise Ireland or export internationally. Eligible costs: salary, capital, consultancy, innovation, marketing.",
+  "source": "curated"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ie-enterprise-ireland-innovation-voucher",
+  "title": "Innovation Voucher",
+  "funder": "Enterprise Ireland",
+  "region": "Ireland",
+  "sectors": ["innovation", "smes", "research", "collaboration", "knowledge-providers"],
+  "deadline": "rolling",
+  "url": "https://www.enterprise-ireland.com/en/supports/funding-and-grants",
+  "summary": "Voucher to help SMEs explore innovative solutions to business challenges by collaborating with publicly funded knowledge providers. Supports capability development for startups, SMEs, and large companies to become more innovative.",
+  "source": "curated"
+}

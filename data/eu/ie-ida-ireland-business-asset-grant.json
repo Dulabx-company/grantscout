@@ -1,0 +1,11 @@
+{
+  "id": "ie-ida-ireland-business-asset-grant",
+  "title": "Business Asset Grant",
+  "funder": "IDA Ireland",
+  "region": "Ireland",
+  "sectors": ["capital-investment", "equipment", "technology-upgrade", "manufacturing", "multinationals"],
+  "deadline": "rolling",
+  "url": "https://www.idaireland.com/doing-business-in-ireland/grants-supports/capital-and-asset-grants",
+  "summary": "Grant aid up to €250,000 for IDA client companies to replace old equipment with new equipment or upgrade technology. Helps businesses increase capacity and capability to deliver to new and existing markets. Claimable by companies showing how investment increases productivity or improves capability.",
+  "source": "curated"
+}

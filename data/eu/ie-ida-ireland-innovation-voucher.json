@@ -1,0 +1,11 @@
+{
+  "id": "ie-ida-ireland-innovation-voucher",
+  "title": "Innovation Voucher",
+  "funder": "IDA Ireland",
+  "region": "Ireland",
+  "sectors": ["innovation", "smes", "knowledge-providers", "collaboration", "rd&i"],
+  "deadline": "rolling",
+  "url": "https://www.idaireland.com/doing-business-in-ireland/grants-supports/rdi-grants",
+  "summary": "Standard €10,000 voucher helps SMEs access expertise from publicly funded knowledge providers, with a co-funded voucher option available up to €20,000. Builds R&D capacity for SMEs through collaboration with research providers.",
+  "source": "curated"
+}
